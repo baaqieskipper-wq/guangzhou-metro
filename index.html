@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="data:,"><title>下一站，广州｜城市记忆</title>
-<meta name="description" content="看《一条线读懂广州》和《广州地铁为什么要让你绕路？》，从西塱到广州东站，拖动时光车窗，走进坑口、西关、东山口和天河，读街区故事，领一张纪念车票。">
+<meta name="description" content="看《一条线读懂广州》和《广州地铁为什么要让你绕路？》，从西塱到广州东站，在时光车窗里拍一张明信片，走进坑口、西关、东山口和天河，读街区故事，领一张纪念车票。">
 <meta name="theme-color" content="#0c1719">
 
 
@@ -67,9 +67,9 @@ dialog{color:white;background:#142727;border:1px solid #ffffff44;border-radius:1
 
 
 .scenePic:not(.kengkou) img{height:auto;width:405%;max-width:none;top:50%;left:-159%;transform:translateY(-47%)}.scenePic.kengkou img{width:230%;height:auto;max-width:none;left:50%;top:50%;transform:translate(-50%,-49%)}
-#wipe{appearance:none;-webkit-appearance:none;display:block;height:36px;margin:10px 0 -4px;width:100%;max-width:none;border:none;cursor:ew-resize;touch-action:pan-y;background:linear-gradient(to right,var(--gold) 0 var(--at),#607270 var(--at) 100%) center center / 100% 4px no-repeat;padding:0}
-#wipe::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:var(--gold);border:4px solid #142526;outline:2px solid var(--gold);border-radius:50%;width:24px;height:24px}
-#wipe::-moz-range-thumb{background:var(--gold);border:4px solid #142526;outline:2px solid var(--gold);border-radius:50%;width:18px;height:18px}
+
+
+
 .sliderLabels{padding-top:0}
 @media(min-width:961px) and (min-height:680px){body:has(.cinema) #rail{min-height:92px}.cinema{padding-block:18px}.cinema .eyebrow{margin-bottom:4px}.projector{margin:15px auto 7px}.cinemaFoot{padding-top:12px}.cue{margin-top:10px}.chapter{padding-block:clamp(8px,1.35vh,18px)}}
 
@@ -119,6 +119,66 @@ dialog{color:white;background:#142727;border:1px solid #ffffff44;border-radius:1
 #roll{top:auto;left:auto;right:4%;bottom:8%;transform:none;padding:11px 18px}#roll:hover{color:var(--gold)}.screen video:not([controls]){cursor:pointer}
 @media(max-width:600px){#roll{padding:9px 13px;font-size:.85rem}.duoHome .eyebrow{white-space:nowrap}.sideFilm b{text-wrap:balance}.stops a{white-space:nowrap;font-size:clamp(.65rem,3.04vw,.8rem)}}
 @media(max-width:370px){.duoHome .eyebrow .en,.duoHome .eyebrow>i{display:none}.duoHome .lead{font-size:.84rem;letter-spacing:0}.duoHome .sideFilm b{font-size:.8rem}}
+
+
+/* Time window */
+.cabinPage{display:grid;grid-template-columns:minmax(0,2.18fr) minmax(300px,1fr);grid-template-rows:auto auto;align-content:center;column-gap:clamp(28px,4vw,68px);padding-block:clamp(26px,4.8vh,64px);max-width:1680px}
+.cabinIntro,.cabCopy{grid-column:2}
+.cabinIntro{align-self:end}
+.cabKicker{color:var(--gold);font-size:.86rem;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
+.cabKicker i{width:25px;height:1px;background:currentColor}
+.cabKicker .lineNo{width:24px;height:24px;font:700 16px/24px Arial;text-align:center}
+.cabinPage h1{font-size:clamp(1.85rem,2.55vw,3.4rem);margin:18px 0}
+.cabStudio{grid-area:1/1/3/2;align-self:center;min-width:0}
+.cabLens{position:relative;isolation:isolate;overflow:hidden;border-radius:12px;background:#152628;box-shadow:0 16px 46px #0004}
+#cabView{border-radius:0;cursor:ew-resize;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;aspect-ratio:16/9}
+.cabLoad:not([hidden]){position:absolute;inset:0;display:grid;place-items:center;background:#0c1b1f81;font-size:.95rem;z-index:2;pointer-events:none}
+.cabLoad button{pointer-events:auto;background:#142727;padding:10px;border-radius:10px}
+#cabVoice{position:absolute;inset:auto 0 0;pointer-events:none;text-align:center;background:linear-gradient(transparent,#0a1114a6);padding:11% 8px 4.4%;font-size:clamp(.92rem,1.28vw,1.4rem);font-family:"STSong","Songti SC","SimSun",serif;letter-spacing:.065em;text-shadow:0 1px 4px #000;color:#fffaf0}
+.cabControls,.cabStops,.cabTake,.cabStory>div{display:flex;align-items:center}
+.cabControls{gap:15px;padding:15px 0 7px}
+#cabPlay{border-radius:50%;width:42px;height:42px;color:var(--gold);border:1px solid #ffcf4480;flex:none}
+#cabPlay:hover{background:#ffcf4412}
+#cabTime{appearance:none;-webkit-appearance:none;height:40px;min-width:0;padding:0;margin:0;max-width:none;background:linear-gradient(to right,var(--gold) var(--progress),#677776 var(--progress)) center center / 100% 3px no-repeat;border:none;cursor:ew-resize;touch-action:pan-y}
+#cabTime::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:var(--gold);border:3px solid #142526;outline:1px solid var(--gold);border-radius:50%;width:18px;height:18px}
+#cabTime::-moz-range-thumb{background:var(--gold);border:3px solid #142526;outline:1px solid var(--gold);border-radius:50%;width:14px;height:14px}
+.cabClock{flex:none;color:#b2bfbd;font:.85rem monospace}.cabClock b{color:var(--gold);font-weight:500}
+.cabStops{justify-content:space-between}
+.cabStops button{min-height:40px;color:#ced9d8;gap:9px;font-size:.93rem}
+.cabStops i{font: .8rem monospace;opacity:.72}
+.cabStops button:hover,.cabStops button[aria-pressed=true],.cabStory a{color:var(--gold)}
+.cabCopy{align-self:start}
+.cabCopy p{color:#e0e5de;line-height:1.9}
+.cabTake{gap:1.1em;margin:24px 0 10px;flex-wrap:wrap}
+#cabSnap:disabled{opacity:.65;cursor:wait}
+#cabLast{font-size:.88rem;color:var(--gold);min-height:40px}#cabLast[hidden]{display:none}
+.cabCopy .cabTip{font-size:.86rem;color:#bdc8c6;line-height:1.6}
+.cabStory{border-top:1px solid #ffffff33;margin-top:clamp(22px,3.6vh,44px);padding-top:clamp(18px,2.9vh,34px)}
+.cabStory h2{font-size:1.08rem;margin-bottom:8px;letter-spacing:.03em}
+.cabStory p{font-size:.93rem;color:#c7d5d2}
+.cabStory>div{gap:0 18px;margin-top:6px;flex-wrap:wrap}
+.cabStory a,.cabStory .link{font-size:.88rem;font-weight:500;min-height:40px;gap:6px;padding-inline:0}
+#modal:has(#cabPrint){max-width:min(94%,650px);padding:clamp(16px,3vw,26px)}
+#modal:has(#cabPrint) h2{font-size:1.18rem}
+#cabPrint{border-radius:2px;max-height:56svh;-webkit-touch-callout:default;user-select:auto}
+@media(max-width:940px){
+.cabinPage{grid-template-columns:1fr;grid-template-rows:auto auto auto;max-width:740px;padding-block:26px}
+.cabStudio,.cabinIntro,.cabCopy{grid-column:1;grid-row:auto}
+.cabinPage h1{font-size:clamp(1.63rem,4vw,2rem);margin:10px 0 18px}
+.cabCopy{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin-top:16px;align-items:center}
+.cabCopy>p:first-child{grid-column:1/-1;margin-bottom:6px}
+.cabCopy .cabTip{grid-column:1/-1}
+.cabTake{grid-column:1/-1;margin:0}
+.cabStory{grid-column:1/-1;margin-top:12px;padding-top:18px}
+.cabControls{gap:10px;padding:10px 0 0}
+#cabVoice{font-size:clamp(.77rem,3.4vw,1rem);letter-spacing:.015em}
+.cabClock{font-size:.75rem}
+.cabStops button{font-size:.84rem;gap:5px}.cabStops i{font-size:.72rem}
+.cabKicker{font-size:.78rem;gap:8px}
+#cabSnap{padding:11px 21px;min-height:46px;font-size:.95rem}
+}
+@media(max-width:400px){.cabStops button{font-size:.8rem}.cabStops i{font-size:.68rem}.cabCopy p{font-size:.91rem}.cabCopy .cabTip{font-size:.8rem}.cabStory>div{column-gap:12px}.cabStory .link,.cabStory a{font-size:.82rem}#cabVoice{font-size:3.27vw}}
+@media(max-width:355px){.cabStops i{display:none}.cabClock{font-size:.68rem}.cabStory>div{column-gap:8px}.cabStory a,.cabStory .link{font-size:.76rem}.cabCopy>p:first-child{font-size:.83rem}}
 
 </style>
 </head><body>
@@ -223,7 +283,7 @@ window.GZ_MEDIA = {
       [33,"1999　全线贯通","黄线延伸到广州东站，16 座车站把荔湾、越秀和天河串了起来。"],
       [45,"西关、东山口与天河","骑楼、红砖洋楼、体育中心。你想在哪一站下车？"],
       [57,"一条线长成一张网","看公园前、东山口和体育西路，换乘线从这几个站名旁边伸了出去。"],
-      [69,"2026　露天段的变化","从坑口到花地湾，黄色列车迎着光驶来。拖动「时光车窗」，对照隔声屏障出现前后的动画。"],
+      [69,"2026　露天段的变化","从坑口到花地湾，黄色列车迎着光驶来。走进「时光车窗」，从座位上看光和影怎样掠过车厢。"],
       [81,"一座城怎样记住自己","跟着片尾的黄线走进游戏。用这台手机就能点「进入游戏」，不用再扫码。"]
     ],
     cue:{xiguan:45,dongshan:49,tianhe:53,kengkou:69}
@@ -296,7 +356,7 @@ return frame('<div class="theatreHead"><div><a class="eyebrow" href="#films">‹
 }
 function watchLinks(t,detour){
  if(detour)return '<a href="tianhe.html#metro">'+icon('pin')+'读体育西路站的地铁故事 →</a>';
- if(t>=69)return go('拖动坑口时光车窗 →','kengkou','moment','photo');
+ if(t>=69)return go('走进车厢，留住这束光 →','kengkou','moment','photo');
  if(t>=45&&t<57)return [['xiguan','西关'],['dongshan','东山口'],['tianhe','天河']].map(([k,n])=>'<a href="'+k+'.html">'+n+' ↗</a>').join('');
  if(t>=57)return go('下一部 · 体育西路为什么绕行？','detour','moment','play');
  return '<a href="kengkou.html">'+icon('pin')+'探访首通五站之一 · 坑口 →</a>'
@@ -333,25 +393,177 @@ if(!marks.length)document.querySelector('.chapters').hidden=true;
 display(start);if(start>0)showPlay('从 '+clock(start)+' 播放');
 if(requested!==null)play()
 }
+// Source frames 42.10–50.10 s. Time is the 12-second viewing time, independent of the film.
+let leaveCabin=()=>{};
+const cabinChapters=[
+ ['窗外的树','树梢往后跑，阳光坐在我对面。',1.3],
+ ['桥下的影','桥影追上列车，长椅上的光不见了。',8.5],
+ ['光又回来','才一眨眼，阳光又坐回了原来的位置。',11.5]
+];
 function windowScene(){
-return frame(label('坑口至花地湾　/　时光车窗','01:09')+title('你想留住哪一刻？')+
-'<div class="windowGrid"><div><div class="compare" id="comparison"><img id="moment" src="'+shot('open')+'" alt="动画中的列车从坑口至花地湾露天段驶来"></div><input type="range" min="0" max="12" value="0" aria-label="拖动查看列车驶出隧道和屏障合拢的过程" id="wipe"><div class="bar sliderLabels">'+btn('露天轨道','before','link')+'<span class="tiny">拖动回看这 6 秒</span>'+btn('加装屏障','after','link')+'</div></div>'+
-'<div class="lightStory"><h2>同一段路，两边的生活</h2><p>从车窗往外看，隧道口的天光一闪而过。站在沿线居民的窗前，每一趟列车经过，都会带来一阵声响。</p><p>动画里，隔声屏障在轨道上方合拢。为了让沿线住户更安静，一段熟悉的风景也在改变。</p><p class="quiet">如果只能留住一幕，你会记得什么？</p>'+actions(btn('收下这束光','collect','primary','ticket'),'<a class="link" href="kengkou.html">'+icon('map')+'读坑口导览</a>',clipLink('kengkou'))+
-'<div class="sources">画面为动画示意　/　<a href="https://ep.ycwb.com/epaper/ycwb/html/2026-07/13/content_2977_758940.htm" target="_blank" rel="noopener">读《羊城晚报》相关报道</a></div></div></div>','wide windowPage')
+ return frame(`<div class="cabinIntro">
+  <div class="cabKicker"><span class="lineNo">1</span> 广州地铁 1 号线 <i></i> 时光车窗</div>
+  <h1>阳光坐在我对面</h1>
+ </div>
+ <div class="cabStudio">
+  <div class="cabLens">
+   <canvas id="cabView" width="800" height="450" role="img" aria-label="一号线空车厢内，阳光掠过红色座椅和银色扶手。列车经过桥下，光暗下去，又照了进来。"></canvas>
+   <div class="cabLoad" role="status" id="cabLoad">正在打开车窗…</div>
+   <div id="cabVoice" aria-hidden="true"></div>
+  </div>
+  <div class="cabControls">
+   <button id="cabPlay" aria-label="播放车窗动画"></button>
+   <input id="cabTime" type="range" min="0" max="1200" step="1" value="0" aria-label="拖动回看车窗光影">
+   <span class="cabClock"><b id="cabNow">00:00</b> / 00:12</span>
+  </div>
+  <div class="cabStops">${cabinChapters.map(([name,,at],i)=>'<button data-light="'+at+'"><i>0'+(i+1)+'</i>'+name+'</button>').join('')}</div>
+ </div>
+ <div class="cabCopy">
+  <p>望着对面的空座，等列车穿过桥下。<br>那束光，会在什么时候回来？</p>
+  <div class="cabTake"><button class="primary" id="cabSnap" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12H2v-12a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg>拍下这一刻</button><button id="cabLast" hidden>上次拍的</button></div>
+  <p class="cabTip">左右拖动画面，选一帧做成明信片。</p>
+  <div class="cabStory"><h2>轨道旁，还有一扇窗</h2>
+   <p>乘客记得这几秒的阳光，住在沿线的街坊，一天会听见多少趟列车经过？</p>
+   <div><a href="kengkou.html#metro">读坑口街坊的故事 →</a>${clipLink('kengkou')}</div>
+  </div>
+ </div>`,'wide cabinPage')
 }
-function setupWipe(){
- const el=$('wipe');if(!el)return;
- const change=()=>{
-  const i=+el.value;
-  $('moment').src=shot(i===0?'open':i===12?'closed':'step'+i);
-  el.style.setProperty('--at',(100*i/12)+'%');
-  el.setAttribute('aria-valuetext',clock(69.25+i*.465)+'，'+(i<=3?'列车驶出':i<=8?'屏障正在合拢':'屏障逐渐成形'));
+function mountCabin(){
+ const c=$('cabView');if(!c)return;
+ const ctx=c.getContext('2d',{alpha:false}), scrub=$('cabTime'),toggle=$('cabPlay'),snap=$('cabSnap'),old=$('cabLast'),voice=$('cabVoice'),load=$('cabLoad'),stops=Array.from(document.querySelectorAll('[data-light]'));
+ const cache=[],pending=[],memoryKey='gz-cabin-1',clip=(n,a=0,b=1)=>Math.min(b,Math.max(a,n));
+ const format=t=>clock(t)+'.'+Math.min(9,Math.floor(t*10)%10);
+ // Compress stretches of steady light and slow down the crossing of the bridge.
+ function exposure(t){
+  let f=t<4.8?t*76/4.8:t<8.4?76+(t-4.8)*23/3.6:t<10?99+(t-8.4)*13/1.6:112+(t-10)*7.5;
+  return Math.round(clip(f,0,127))
+ }
+ const chapter=t=>t<6.95?0:t<10.33?1:2;
+ let time=0,want=0,active=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!document.hidden,disposed=false,last=0,raf=0,phase=-1,waiting=false,problem=false,previous=null;
+ try{const entry=JSON.parse(localStorage.getItem(memoryKey));if(entry&&Number.isFinite(entry.t)&&entry.src?.startsWith('data:image/jpeg;base64,'))previous=entry}catch{}
+ old.hidden=!previous;
+ const shade=ctx.createRadialGradient(439,219,105,439,219,502);
+ shade.addColorStop(0,'rgba(13,21,19,0)');shade.addColorStop(1,'rgba(9,19,24,.26)');
+ function paintLight(t,n){
+  const f=exposure(t),k=f%16,im=cache[n];
+  ctx.drawImage(im,k%4*800,Math.floor(k/4)*450,800,450,0,0,800,450);
+  ctx.fillStyle=shade;ctx.fillRect(0,0,800,450);
+  const sun=1-clip((f-89)/5)+clip((f-112)/5);
+  if(!sun)return;
+  ctx.save();
+  // A soft pool of reflected light follows the seat divider, fading in the bridge shadow.
+  ctx.globalCompositeOperation='screen';
+  const x=422+10*Math.sin(.78*t),y=284+3*Math.sin(t);
+  const glow=ctx.createRadialGradient(x,y,0,x,y,195);
+  glow.addColorStop(0,'rgba(255,186,88,'+.25*sun+')');glow.addColorStop(1,'rgba(252,160,56,0)');
+  ctx.fillStyle=glow;ctx.fillRect(x-195,y-195,390,390);
+  ctx.fillStyle='#fff4ce';
+  for(let i=0;i<41;i++){
+    const a=i*2.399,dx=Math.sin(a)*116+19*Math.cos(.45*t+a),dy=Math.cos(a*4.68)*81+10*Math.sin(.75*t+a);
+    ctx.globalAlpha=sun*(.22+.22*Math.sin(t*1.23+a))*(1-Math.abs(dx)/140);
+    ctx.beginPath();ctx.arc(x+dx,y+dy-15,.57+i%5*.21,0,Math.PI*2);ctx.fill()
+  }
+  ctx.restore()
+ }
+ const symbol={play:'<path d="M8 5v14l11-7Z" fill="currentColor"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="3.3"/>',again:'<path d="M4 11a8 8 0 1 1 2 6M4 4v7h7"/>'};
+ function controls(){
+  const k=active?'pause':time>=12?'again':'play';
+  toggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24">'+symbol[k]+'</svg>';
+  toggle.setAttribute('aria-label',active?'暂停车窗动画':time>=12?'重新播放车窗动画':'播放车窗动画')
+ }
+ function fetchSheet(n){
+  if(disposed||n<0||n>7||cache[n]||pending[n])return;
+  const im=new Image();pending[n]=im;im.decoding='async';
+  im.onload=()=>{
+   if(disposed)return;pending[n]=null;cache[n]=im;
+   if(n===(exposure(want)>>4)){last=0;show(want);if(active)run()}
+   if(n===0){for(let j=1;j<8;j++)fetchSheet(j)}
+  };
+  im.onerror=()=>{
+    pending[n]=null;if(disposed||n!==(exposure(want)>>4))return;
+    problem=true;pause();load.hidden=false;load.innerHTML='<button>此段加载失败，点此重试</button>';
+    load.querySelector('button').onclick=()=>{problem=false;show(want)}
+  };
+  im.src=window.cabinOffline?.[n]||'cabin-'+n+'.webp'
+ }
+ function show(t){
+  if(disposed)return;
+  want=clip(t,0,12);
+  const n=exposure(want)>>4;
+  scrub.value=Math.round(want*100);scrub.style.setProperty('--progress',want/12*100+'%');
+  $('cabNow').textContent=clock(want);
+  scrub.setAttribute('aria-valuetext',format(want)+' '+cabinChapters[chapter(want)][0]);
+  if(!cache[n]){
+   snap.disabled=true;waiting=true;load.hidden=false;
+   load.textContent='正在打开车窗…';fetchSheet(n);return
+  }
+  waiting=false;problem=false;snap.disabled=false;load.hidden=true;
+  time=want;paintLight(time,n);
+  let next=chapter(time);
+  if(next!==phase){
+   phase=next;voice.textContent=cabinChapters[phase][1];
+   stops.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===phase)));
+   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)voice.animate?.([{opacity:0},{opacity:1}],{duration:310})
+  }
+  if(time>=12)pause()
+ }
+ function tick(ms){
+  raf=0;if(!active||disposed||waiting)return;
+  if(!last)last=ms;
+  if(ms-last>=32){const dt=Math.min(90,ms-last);last=ms;show(time+dt/1000)}
+  run()
+ }
+ function run(){if(!raf&&active&&!disposed&&!waiting)raf=requestAnimationFrame(tick)}
+ function pause(){active=false;cancelAnimationFrame(raf);raf=0;controls()}
+ function flip(){
+  if(active){pause();return}
+  active=true;last=0;show(want>=12?0:want);controls();run()
+ }
+ function seek(v){pause();show(v);controls()}
+ toggle.onclick=flip;
+ scrub.oninput=()=>seek(Number(scrub.value)/100);
+ scrub.onpointerdown=pause;scrub.onfocus=()=>{if(scrub.matches(':focus-visible'))pause()};
+ stops.forEach(b=>b.onclick=()=>seek(+b.dataset.light));
+ let finger=null;
+ c.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  finger={x:e.clientX,t:want,id:e.pointerId,drag:false,go:active};c.setPointerCapture(e.pointerId);pause()
  };
- el.oninput=change;change();
- for(let [id,value] of [['before',0],['after',12]])document.querySelector('[data-do="'+id+'"]').onclick=()=>{el.value=value;change()}
-}
-function rememberMoment(){
- const i=+($('wipe')?.value||0);return i===0?'open':i===12?'closed':'step'+i
+ c.onpointermove=e=>{
+  if(!finger||e.pointerId!==finger.id)return;
+  const delta=e.clientX-finger.x;
+  if(!finger.drag&&Math.abs(delta)<4)return;finger.drag=true;
+  seek(finger.t+12*delta/c.clientWidth)
+ };
+ c.onpointerup=e=>{if(!finger||e.pointerId!==finger.id)return;const a=finger;finger=null;if(!a.drag&&!a.go)flip()};
+ c.onpointercancel=()=>{if(finger?.go&&!finger.drag)flip();finger=null};
+ function postCard(entry){
+  pause();
+  popup('车窗明信片','<img id="cabPrint" alt="广州地铁一号线车厢光影明信片"><div class="btns"><a class="primary" id="cabDownload" download="下一站广州-车窗明信片.jpg">'+icon('save')+'保存明信片</a>'+btn('再拍一张','close','link')+'</div><p class="sub">手机上也可以长按图片保存。只在这台设备上保留最近一张。</p>');
+  $('cabPrint').src=entry.src;$('cabDownload').href=entry.src
+ }
+ old.onclick=()=>{if(previous)postCard(previous)};
+ snap.onclick=()=>{
+  if(waiting||problem)return;pause();
+  const paper=document.createElement('canvas');paper.width=1240;paper.height=980;
+  const g=paper.getContext('2d');g.fillStyle='#faf6eb';g.fillRect(0,0,1240,980);g.drawImage(c,40,40,1160,653);
+  g.fillStyle='#172c2a';g.font='bold 45px "PingFang SC","Microsoft YaHei",sans-serif';g.fillText(cabinChapters[phase][1],52,793,1136);
+  g.fillStyle='#d4c7b0';g.fillRect(52,850,1136,2);g.fillStyle='#f9c439';g.beginPath();g.arc(76,909,24,0,Math.PI*2);g.fill();
+  g.fillStyle='#15312c';g.font='bold 30px Arial';g.fillText('1',68,920);g.font='bold 30px "Microsoft YaHei",sans-serif';g.fillText('下一站，广州    /    时光车窗',117,920);
+  g.textAlign='right';g.font='28px monospace';g.fillText('GZ  LINE 01    '+format(time),1188,920);
+  try{previous={src:paper.toDataURL('image/jpeg',.93),t:time}}catch{message('请通过网站链接打开车窗，再拍下这一刻。');return};old.hidden=false;
+  try{localStorage.setItem(memoryKey,JSON.stringify(previous))}catch{message('本次可保存图片，设备未能记住这张明信片。')}
+  postCard(previous)
+ };
+ const hidden=()=>{if(document.hidden)pause()};
+ document.addEventListener('visibilitychange',hidden);
+ leaveCabin=()=>{disposed=true;cancelAnimationFrame(raf);document.removeEventListener('visibilitychange',hidden);pending.forEach(im=>{if(im)im.onload=im.onerror=null});leaveCabin=()=>{}};
+ controls();
+ if(location.protocol==='file:'&&!window.cabinOffline){
+  const preload=document.createElement('script');
+  preload.src='local-cabin.js';preload.onload=preload.onerror=()=>{if(!disposed)show(want)};
+  document.head.appendChild(preload)
+ }else show(0)
 }
 
 let data={branch:'',seen:[],draft:'',final:null};
@@ -425,7 +637,7 @@ function write(){
 let ideas=b()?.ideas||['抬头看一眼列车驶出隧道时的光。','告诉我，你的第一趟地铁是在哪一站坐的。'];
 return frame('<div>'+label('写给下一位乘客','YOUR MESSAGE')+'<h1>出站以后，请你……</h1><p class="lead">'+(b()?'把'+b().name+'的「'+b().clue+'」写给下一位乘客。':'如果朋友明天来广州，你会请他做什么？')+'</p><input id="words" maxlength="32" placeholder="写下后半句，或选一句喜欢的" aria-label="车票留言" autocomplete="off"><div class="bar"><small class="tiny" id="count"></small><button class="link" data-do="erase">清空</button></div><div class="ideas">'+ideas.map(s=>btn(s,'idea','')).join('')+'</div>'+actions(btn('生成纪念票','issue','primary','ticket'),go('返回街区','streets','link'))+'<p class="sub">留言只保存在本机，可以留空。</p></div>'+ticketEl,'split')}
 function finish(){return frame('<div>'+label('广州纪念票','GUANGZHOU')+title('你记住了怎样的广州？','动画从五座车站讲起。你给下一位乘客留下了'+(choice(data.final.branch,data.final.moment)?.clue||'一张广州车票')+'。')+actions(btn('保存车票','download','primary','save'),btn('修改留言','edit','link','edit'))+actions(go('再逛一条街','streets','link','map'),go('回看这条线','film','link','film'))+'</div>'+ticketEl,'split')}
-function archive(){return frame(label('记忆馆','PHOTO ARCHIVE')+title('沿线摄影手记','四个镜头，留住从站台走到街上的一小段路。')+'<div class="gallery album">'+photos.map(([p,n,t],i)=>card(i,n,t,'实拍','photo','!photo'+i)).join('')+'</div>'+actions(go('写下我的报站词','write','primary','edit'),go('拖动时光车窗','kengkou','link'),go('回到首页','home','link')))}
+function archive(){return frame(label('记忆馆','PHOTO ARCHIVE')+title('沿线摄影手记','四个镜头，留住从站台走到街上的一小段路。')+'<div class="gallery album">'+photos.map(([p,n,t],i)=>card(i,n,t,'实拍','photo','!photo'+i)).join('')+'</div>'+actions(go('写下我的报站词','write','primary','edit'),go('去时光车窗拍一张','kengkou','link'),go('回到首页','home','link')))}
 
 const stamps={};
 function paint(canvas,who='',words='',moment='open'){
@@ -475,6 +687,7 @@ let f=data.final;popup('我的车票','<canvas width="1400" height="780" id="pre
 function navigate(to){if(location.hash==='#'+to)render();else location.hash=to}
 function update(){data.draft=$('words').value;$('count').textContent=Array.from(data.draft).length+' / 32';save();renderTicket()}
 function render(){
+leaveCabin();
 if($('modal').open)$('modal').close();
 const oldVideo=$('embed');if(oldVideo?.tagName==='VIDEO'){oldVideo.pause();oldVideo.onerror=null;oldVideo.removeAttribute('src');oldVideo.load()}
 page=location.hash.slice(1)||'home';
@@ -493,7 +706,7 @@ if(page==='collected'&&!b())page='streets';
 if(page==='finish'&&!data.final)page='write';
 layout();$('app').innerHTML=pages[page]();
 if($('words')){$('words').value=data.draft;$('words').oninput=update;$('words').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)issue()};update()}
-renderTicket();document.fonts.ready.then(renderTicket);setupWipe();
+renderTicket();document.fonts.ready.then(renderTicket);mountCabin();
 if(page==='ride'&&cfg.game){$('embed').onload=()=>{$('loadtip')?.remove()};$('embed').src=cfg.game;$('outside').href=cfg.game}
 if($('embed')?.tagName==='VIDEO'){
 let v=$('embed'),key=page==='intro'?'animation':page==='doc'?'documentary':page==='film'?'animation':page.split('-')[0],s=cfg[key];
@@ -511,7 +724,7 @@ scrollTo(0,0);$('app').focus({preventScroll:true})
 function issue(){update();data.final={branch:data.branch,moment:data.moment,words:data.draft.trim()};save();navigate('finish')}
 document.addEventListener('click',async e=>{
 const target=e.target.closest('button,a');if(!target)return;
-if(target.tagName==='A'){if($('modal').open)$('modal').close();if(target.hash===location.hash)$('topnav').classList.remove('open');return}
+if(target.tagName==='A'){if(target.hasAttribute('download'))return;if($('modal').open)$('modal').close();if(target.hash===location.hash)$('topnav').classList.remove('open');return}
 let action=target.dataset.do;if(!action)return;
 if(action.startsWith('clip-')){jumpTo=film.cue[action.slice(5)];navigate('film');return}
 if(action.startsWith('photo')){showPhoto(Number(action.slice(5)));return}
@@ -519,7 +732,7 @@ switch(action){
 case 'menu':{let open=$('topnav').classList.toggle('open');$('menu').setAttribute('aria-expanded',open);$('menu').innerHTML=icon(open?'close':'menu');break}
 case 'close':$('modal').close();break;
 case 'my':my();break;
-case 'collect':{keepStation('kengkou',rememberMoment());navigate('collected');break}
+
 case 'idea':case 'erase':$('words').value=action==='erase'?'':target.textContent;update();$('words').focus();break;
 case 'issue':issue();break;
 case 'edit':if(data.final){data.draft=data.final.words;data.branch=data.final.branch;data.moment=data.final.moment;save()}navigate('write');break;
