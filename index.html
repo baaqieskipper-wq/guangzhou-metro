@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="data:,"><title>下一站，广州｜城市记忆</title>
-<meta name="description" content="看动画《一条线读懂广州》，从西塱到广州东站，拖动时光车窗，走进坑口、西关、东山口和天河，读街区故事，领一张纪念车票。">
+<meta name="description" content="看《一条线读懂广州》和《广州地铁为什么要让你绕路？》，从西塱到广州东站，拖动时光车窗，走进坑口、西关、东山口和天河，读街区故事，领一张纪念车票。">
 <meta name="theme-color" content="#0c1719">
 
 
@@ -96,6 +96,29 @@ dialog{color:white;background:#142727;border:1px solid #ffffff44;border-radius:1
 .dirRow svg{height:18px;width:18px}.dirText p{font-size:.855rem;line-height:1.56;letter-spacing:0}.dirCredit{font-size:.75rem;margin-top:14px}
 }
 @media(max-width:357px){.directory .dirText{padding:10px 8px}.dirGrid{gap:8px}.dirLabel{font-size:.72rem}.dirText p{font-size:.8rem}.dirImage{aspect-ratio:1.36}.dirRow h2{font-size:1.39rem}}
+
+
+.duoHome{display:grid;grid-template-columns:minmax(0,1fr) min(28vw,390px);align-items:center;gap:3vw;padding-block:clamp(54px,10vh,145px)}
+.sideFilm{display:grid;grid-template-columns:1fr auto;background:#0a1c1deb;border:1px solid #ffffff51;border-radius:14px;overflow:hidden;gap:0;align-self:end;box-shadow:0 12px 32px #0005}
+.sideFilm img{grid-column:1/-1;width:100%;display:block}.sideFilm span{padding:16px}.sideFilm small,.pair small{color:var(--gold);letter-spacing:.08em;font-size:.78rem}.sideFilm b{display:block;margin-top:6px;font-size:clamp(.96rem,1.15vw,1.22rem);line-height:1.55}.sideFilm svg{color:var(--gold);width:33px;height:33px;margin-right:17px}.sideFilm:hover,.filmPick:hover{border-color:var(--gold);transform:translateY(-3px)}
+.duoHome .primary svg{width:25px;height:25px}.duoHome .btns{gap:16px}
+.filmHub{padding-block:32px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:24px 0}
+.filmPick{display:block;background:#122729;border:1px solid #ffffff38;overflow:hidden;border-radius:14px;padding-bottom:20px}
+.filmPick div{position:relative;margin-bottom:18px}.filmPick img{width:100%;aspect-ratio:16/9;display:block;object-fit:cover}.filmPick span{display:flex;align-items:center;gap:8px;position:absolute;right:14px;bottom:12px;padding:7px 12px;border-radius:50px;background:#081619df;color:#fff;font-size:.9rem}
+.filmPick small,.filmPick p,.filmPick h2{display:block;margin:0 22px}.filmPick p{font-size:1rem;line-height:1.65;color:#d2dede}.filmPick h2{font-size:clamp(1.22rem,1.65vw,1.75rem);margin-block:9px}
+.docLink{font-size:.94rem;color:#d4e1de;padding:9px 0}
+#momentLink{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;color:var(--gold);margin-top:4px}
+#momentLink a{min-height:35px}.theatreHead .eyebrow{justify-content:flex-start}
+.cue{min-height:3.4em}.screen video{display:block}
+.cinema .bar h2{font-size:1.08rem}
+@media(min-width:961px){.cinema{padding-block:26px}.chapter{padding:clamp(9px,1.35vh,17px) 8px}.projector{margin-top:17px}}
+@media(max-width:960px){.duoHome{display:block;padding:12vh var(--side) 38px}.sideFilm{max-width:470px;margin-top:32px;grid-template-columns:32% 1fr auto}.sideFilm img{grid-column:1;object-fit:cover;height:100%}.sideFilm span{padding:12px}.sideFilm b{font-size:.96rem}.sideFilm svg{margin-right:12px;width:26px;height:26px}.duoHome .pin{top:4%;bottom:auto}.pair{gap:16px}.cinema .cue{margin:11px 0 0;min-height:0}.cinema .chapters{margin-top:9px}}
+@media(max-width:680px){.duoHome{padding-top:clamp(114px,22svh,220px);padding-bottom:34px}.duoHome .btns{gap:12px;margin-top:24px}.duoHome .primary,.duoHome .ghost{font-size:.94rem;letter-spacing:0;padding:10px 16px;min-height:46px;gap:7px}.sideFilm{margin-top:24px;grid-template-columns:27% 1fr auto}.sideFilm img{object-position:67% center}.sideFilm span{padding:12px 9px}.sideFilm b{font-size:.9rem;line-height:1.55}.sideFilm small{font-size:.71rem}.filmHub h1{font-size:1.7rem}.pair{grid-template-columns:1fr;margin:18px 0 9px}.filmPick small,.filmPick p,.filmPick h2{margin-inline:16px}.filmPick div{margin-bottom:12px}.filmPick p{font-size:.9rem}.filmPick h2{margin-block:6px}.filmPick{padding-bottom:14px}.docLink{font-size:.85rem;line-height:1.6}.cinema .theatreHead{display:grid;grid-template-columns:1fr auto;position:relative}.cinema .theatreHead>div{grid-column:1/-1}.cinema .theatreHead button{position:absolute;top:-6px;right:0}.cinema .eyebrow{letter-spacing:0;font-size:.78rem}.cinema h1{font-size:clamp(1.22rem,5.5vw,1.56rem);margin-top:10px}.cinemaFoot .btns{gap:12px}#momentLink{font-size:.85rem;gap:16px}.duoHome .lead{font-size:.94rem;letter-spacing:.02em}}
+@media(max-width:370px){.duoHome .btns{gap:8px}.duoHome .btns .primary,.duoHome .btns .ghost{padding-inline:10px;font-size:.83rem}.sideFilm svg{display:none}.cinema .eyebrow{font-size:.7rem}.cinema .theatreHead button svg{display:none}.cinema .chapter b{font-size:.85rem}.cinema .btns .primary,.cinema .btns .ghost{font-size:.82rem;padding-inline:7px}}
+
+#roll{top:auto;left:auto;right:4%;bottom:8%;transform:none;padding:11px 18px}#roll:hover{color:var(--gold)}.screen video:not([controls]){cursor:pointer}
+@media(max-width:600px){#roll{padding:9px 13px;font-size:.85rem}.duoHome .eyebrow{white-space:nowrap}.sideFilm b{text-wrap:balance}.stops a{white-space:nowrap;font-size:clamp(.65rem,3.04vw,.8rem)}}
+@media(max-width:370px){.duoHome .eyebrow .en,.duoHome .eyebrow>i{display:none}.duoHome .lead{font-size:.84rem;letter-spacing:0}.duoHome .sideFilm b{font-size:.8rem}}
 
 </style>
 </head><body>
@@ -191,10 +214,10 @@ window.GZ_COVERS={"kengkou":"data:image/webp;base64,UklGRizkAABXRUJQVlA4ICDkAABQ
 window.GZ_MEDIA = {
   game:"https://chambing1124.github.io/GZMTL1/",
   animation:{
-    title:"一条线读懂广州", edition:"90 秒预览版", note:"无声动画，画面含字幕",
+    title:"一条线读懂广州", edition:"90 秒", note:"无声动画，画面含字幕",
     src:"line1-90s.mp4", sub:"",
     chapters:[
-      [0,"一条黄线，五个站","从西塱沿着黄线往前走，最初的终点是黄沙。"],
+      [0,"从一条黄线出发","从西塱到广州东站，为什么最初只通了五个站？"],
       [10,"1993　破土动工","地图上的虚线走进地下。留意盾构机后面，一座座车站如何成形。"],
       [22,"1997　首段通车","西塱、坑口、花地湾、芳村、黄沙。第一段旅程只有 5.4 公里。"],
       [33,"1999　全线贯通","黄线延伸到广州东站，16 座车站把荔湾、越秀和天河串了起来。"],
@@ -204,6 +227,20 @@ window.GZ_MEDIA = {
       [81,"一座城怎样记住自己","跟着片尾的黄线走进游戏。用这台手机就能点「进入游戏」，不用再扫码。"]
     ],
     cue:{xiguan:45,dongshan:49,tianhe:53,kengkou:69}
+  },
+  detour:{
+    title:"广州地铁为什么要让你绕路？", edition:"90 秒", note:"无声动画，画面含字幕",
+    src:"detour-90s.mp4", sub:"",
+    chapters:[
+      [0,"扶梯就在眼前","跟着黄衣乘客在体育西路换乘。扶梯明明就在前方，脚下的黄线却拐了弯。"],
+      [9,"两条线在这里相遇","1 号线东西向，3 号线南北向。试着从地图上找到两条线的交点。"],
+      [14,"一天多少人换乘？","广州地铁 2024 年 9 月公布的数据中，体育西路站日均换乘约 49.6 万人次。"],
+      [25,"如果大家都走直线","你赶着换乘，另一队人正要出站。留意两条动线在哪里相交。"],
+      [30,"铁马分出三条路","活动护栏把两股人流分开，刚从扶梯上来的乘客也有了出站的通道。"],
+      [46,"闸机外也要绕？","站台空间有限。客流集中时，延长进站路线或分批放行，可以让人慢一点抵达站台。"],
+      [69,"抬头，找一圈光","体育西路站的环形导向屏可以从多个方向看见。实际通行请留意现场广播和指引。"],
+      [80,"多走的这几步","换乘绕行让人流分开，进站绕行给站台留出空间。现在走出车站，去看天河的另一面。"]
+    ]
   },
   documentary:{src:"",sub:""}
 };
@@ -250,36 +287,47 @@ const film=cfg.animation, shot=k=>files['still-'+k],clock=t=>String(Math.floor(t
 let jumpTo=null;
 function clipLink(k){let t=film.cue[k];return Number.isFinite(t)?btn('回看动画 '+clock(t),'clip-'+k,'link','play'):go('回看动画','film','link','play')}
 function reel(){
-let marks=film.chapters.map(([t,text],i)=>'<button data-do="seek-'+i+'" class="chapter"><span>'+clock(t)+'</span><b>'+text+'</b></button>').join('');
-return frame('<div class="theatreHead"><div>'+label('1 号线动画　/　'+film.edition)+title(film.title)+'</div>'+btn('全屏播放','full','link','expand')+'</div><div class="projector"><div class="viewing"><div class="screen"><video id="embed" controls playsinline webkit-playsinline preload="none" aria-label="'+film.title+'" poster="'+shot('open')+'"></video><button type="button" id="roll" data-do="playFilm" aria-label="播放动画">'+icon('play')+'<span>播放动画</span></button></div><div class="cue">'+
-'<span class="accent" id="cueTime">00:00</span><p id="caption">从最初的五座车站，看到一座城市的变化。</p></div></div><div class="chapters"><div class="bar"><h2>沿线选段</h2><span class="tiny">点击跳转</span></div><div id="marks">'+marks+'</div></div></div>'+
-'<div class="cinemaFoot"><div><span class="tiny" id="status">'+film.note+'</span>　<a class="tiny" href="'+film.src+'" target="_blank" rel="noopener">单独打开视频</a></div><div class="btns">'+go('时光车窗','kengkou','link','photo')+go('进入游戏',cfg.game?'ride':'game','primary','train')+go('选街区','streets','ghost')+'</div></div>','wide cinema')
+const isD=page==='detour', f=isD?cfg.detour:film;
+const marks=f.chapters.map(([time,text],i)=>'<button data-do="seek-'+i+'" class="chapter"><span>'+clock(time)+'</span><b>'+text+'</b></button>').join('');
+const endLinks=isD?'<a class="primary" href="tianhe.html">'+icon('pin')+'出站逛天河</a>'+go('选街区','streets','ghost')+go('看 1 号线','film','link','play'):go('进入游戏',cfg.game?'ride':'game','primary','train')+go('看换乘动画','detour','ghost','play')+go('选街区','streets','link');
+return frame('<div class="theatreHead"><div><a class="eyebrow" href="#films">‹ 影像馆　/　'+(isD?'02　体育西路站':'01　广州地铁 1 号线')+'　·　'+f.edition+'</a>'+title(f.title)+'</div>'+btn('全屏播放','full','link','expand')+'</div><div class="projector"><div class="viewing"><div class="screen"><video id="embed" playsinline webkit-playsinline preload="none" aria-label="'+f.title+'" poster="'+(isD?'shot-around.webp':'shot-line.webp')+'"></video><button type="button" id="roll" data-do="playFilm" aria-label="播放动画">'+icon('play')+'<span>播放动画</span></button></div><div class="cue"><span class="accent" id="cueTime">00:00</span><p id="caption"></p></div><div id="momentLink"></div></div>'+
+'<div class="chapters"><div class="bar"><h2>动画选段</h2><span class="tiny">点击跳转</span></div><div id="marks">'+marks+'</div></div></div>'+
+'<div class="cinemaFoot"><div><span class="tiny" id="status">'+f.note+'</span>　<a class="tiny" href="'+f.src+'" target="_blank" rel="noopener">单独打开视频</a></div><div class="btns">'+endLinks+'</div></div>','wide cinema')
 }
-function startReel(v){
+function watchLinks(t,detour){
+ if(detour)return '<a href="tianhe.html#metro">'+icon('pin')+'读体育西路站的地铁故事 →</a>';
+ if(t>=69)return go('拖动坑口时光车窗 →','kengkou','moment','photo');
+ if(t>=45&&t<57)return [['xiguan','西关'],['dongshan','东山口'],['tianhe','天河']].map(([k,n])=>'<a href="'+k+'.html">'+n+' ↗</a>').join('');
+ if(t>=57)return go('下一部 · 体育西路为什么绕行？','detour','moment','play');
+ return '<a href="kengkou.html">'+icon('pin')+'探访首通五站之一 · 坑口 →</a>'
+}
+
+function startReel(v,film){
+const isD=page==='detour';
 const marks=Array.from(document.querySelectorAll('.chapter')), key=storeKey+'-movie-'+film.src;
 let resume=0,prev=-1,record=-1,requested=jumpTo; jumpTo=null;
 try{resume=+localStorage.getItem(key)||0}catch{}
-let start=requested!==null?requested:resume;
+let start=requested!==null?requested:resume;if(!Number.isFinite(start)||start<0||start>=89)start=0;
 let display=t=>{
  let i=film.chapters.reduce((a,c,j)=>t>=c[0]?j:a,-1);
  if(i<0||prev===i||!v.isConnected)return;
  prev=i;marks.forEach((m,j)=>{m.setAttribute('aria-current',j===i?'true':'false')});
- $('cueTime').textContent=clock(film.chapters[i][0]);$('caption').textContent=film.chapters[i][2];
+ $('cueTime').textContent=clock(film.chapters[i][0]);$('caption').textContent=film.chapters[i][2];$('momentLink').innerHTML=watchLinks(t,isD);
 };
 function showPlay(label){if(!v.isConnected)return;$('roll').hidden=false;$('roll').querySelector('span').textContent=label}
 function seek(sec){if(!v.readyState)start=sec;else v.currentTime=sec;display(sec)}
 function play(){
  if(!v.isConnected)return;
- if(v.ended){prev=-1;seek(0)}
- $('roll').hidden=true;
+ if(v.ended&&!v.seeking){prev=-1;seek(0)}
+ $('roll').hidden=true;v.controls=true;
  v.play().catch(e=>{if(v.isConnected&&!v.error&&e.name!=='AbortError')showPlay('点击播放')})
 }
 v.onloadedmetadata=()=>{if(start>0&&start<v.duration-1)v.currentTime=start;start=0};
 v.ontimeupdate=()=>{if(!v.isConnected)return;display(v.currentTime);let sec=Math.floor(v.currentTime);if(sec!==record){record=sec;try{localStorage.setItem(key,v.ended||sec>=v.duration-1?0:sec)}catch{}}};
-v.onplaying=()=>{if(v.isConnected){$('roll').hidden=true;$('status').textContent=film.note}};
-v.onended=()=>{if(v.isConnected){showPlay('重播动画');$('caption').textContent='黄线走到了片尾。下一段路，由你选。';$('status').textContent='可以直接进入游戏，也可以先去片中街区。'}};
+v.onwaiting=()=>{if(v.isConnected)$('status').textContent='正在缓冲…'};v.onplaying=()=>{if(v.isConnected){$('roll').hidden=true;$('status').textContent=film.note}};
+v.onended=()=>{if(v.isConnected){showPlay('重播动画');$('caption').textContent=isD?'当你走出体育西路站，运动员村和天河商圈的故事才刚开始。':'走进游戏亲自乘一次车，或到体育西路看看，为什么换乘有时要绕路。';$('status').textContent='放映结束 · 可直接点选下一站';}};
 v.onerror=()=>{if(v.isConnected){$('status').textContent='视频未能加载，可单独打开或继续浏览。';showPlay('重试播放')}};
-$('roll').onclick=()=>{if(v.error)v.load();play()};
+v.addEventListener('click',()=>{if(!v.controls)$('roll').click()});$('roll').onclick=()=>{if(v.error)v.load();play()};
 marks.forEach((button,i)=>{button.onclick=()=>{seek(film.chapters[i][0]);play()}});
 if(!marks.length)document.querySelector('.chapters').hidden=true;
 display(start);if(start>0)showPlay('从 '+clock(start)+' 播放');
@@ -312,11 +360,11 @@ const save=()=>{try{localStorage.setItem(storeKey,JSON.stringify(data))}catch{}}
 const b=()=>choice(data.branch,data.moment);
 let page='',tm;
 const sections=[['首页','home'],['地铁漫游','game'],['时光车窗','kengkou'],['街区导览','streets'],['影像馆','films'],['记忆馆','archive']];
-const route=[['领票进站','ticket'],['动画序章','intro'],['地铁漫游','game'],['出站探索','streets'],[cfg.documentary.src?'纪录短片':'摄影手记','doc'],['纪念车票','write']];
+const route=[['一号线','film'],['地铁漫游','game'],['换乘之谜','detour'],['出站探索','streets'],[cfg.documentary.src?'纪录短片':'摄影手记','doc'],['纪念车票','write']];
 function layout(){
-let active=page==='kengkou'?'kengkou':page==='ride'?'game':branches[page]||page==='collected'?'streets':['doc','film','intro'].includes(page)?'films':page==='home'?'home':page;
+let active=page==='kengkou'?'kengkou':page==='ride'?'game':branches[page]||page==='collected'?'streets':['doc','film','intro','detour'].includes(page)?'films':page==='home'?'home':page;
 $('header').innerHTML='<a class="logo" href="#home" aria-label="城市记忆首页">'+icon('train')+'<div><b>城市记忆</b><span>CITY MEMORIES</span></div></a><nav id="topnav" class="nav">'+sections.map(([nm,key])=>go(nm,key,key===active?'current':'')).join('')+'</nav><div class="tools">'+btn('我的车票','my','my','ticket')+'<button id="menu" aria-label="展开导航" aria-expanded="false" data-do="menu">'+icon('menu')+'</button></div>';
-let n=({home:0,ticket:0,intro:1,film:1,game:2,ride:2,streets:3,collected:3,doc:4,write:5,finish:5})[page]??(branches[page]?3:-1);
+let n=({home:0,ticket:0,intro:0,film:0,game:1,ride:1,detour:2,streets:3,collected:3,doc:4,write:5,finish:5})[page]??(branches[page]?3:-1);
 $('rail').innerHTML='<span class="railname">'+icon('map')+'旅程路线</span><div class="stops"><div class="passed" style="width:calc((100% - 4.1em)*'+Math.max(0,n)/5+')"></div>'+route.map(([nm,key],i)=>'<a href="#'+(key==='write'&&data.final?'finish':key)+'" '+(n===i?'aria-current="step"':'')+' class="'+(n===i?'here':n>i?'done':'')+'"><i class="dot"></i>'+nm+'</a>').join('')+'</div>'
 }
 function frame(html,cls='wide',bg='station',soft=true){return '<div class="backdrop '+(soft?'soft':'')+'"><img src="'+files[bg]+'" alt=""></div><div class="frame '+cls+'">'+html+'</div>'}
@@ -326,13 +374,20 @@ function card(i,name,sub,tag,ic,to,street=false){
 let p=photos[i],href=to[0]==='!'?'data-do="'+to.slice(1)+'"':'href="#'+to+'"',t=to[0]==='!'?'button':'a';
 return '<'+t+' class="coverpic" '+href+'><img src="'+files[p[0]]+'" alt="" class="'+['front','track','','sun'][i]+'"><span class="chip">'+icon(ic)+tag+'</span><div><b class="'+(street?'street':'')+'">'+name+'</b><p>'+sub+'</p></div><span class="circle">'+icon(street?'pin':'play')+'</span></'+t+'>'
 }
-function home(){return frame('<div class="eyebrow"><span class="lineNo">1</span>广州地铁 1 号线<i></i><span class="en">GUANGZHOU METRO</span></div><h1>下一站<span>，</span><strong>广州</strong></h1><p class="lead">从西塱到广州东站，哪一站藏着你的广州？<br>沿着一条黄线，看看这座城怎样记住自己。</p>'+actions(go('领取车票','ticket','primary','ticket'),go('看动画　'+film.edition,'film','link','play'))+
-'<a class="trailer" aria-label="观看动画《一条线读懂广州》" href="#film"><div><img src="'+shot('open')+'" alt="动画中的黄色列车驶出隧道">'+icon('play')+'</div><span>一条线读懂广州</span></a>'+btn('西塱站 <span class="en">XILANG</span>','photo0','pin','pin'),'home','station',false)}
+function home(){
+return frame('<div class="heroText">'+label('<span class="lineNo">1</span>广州地铁 1 号线','GUANGZHOU METRO')+'<h1>下一站<span>，</span><strong>广州</strong></h1><p class="lead">你熟悉每个站名，认识站外的广州吗？<br>从西塱到广州东站，沿一条黄线出发。</p>'+actions(go('看 1 号线的故事','film','primary','play'),go('直接选街区','streets','ghost','map'))+'</div>'+
+'<a class="sideFilm" href="#detour"><img src="shot-around.webp" alt=""><span><small>体育西路站　/　90 秒动画</small><b>扶梯就在眼前，怎么还要绕？</b></span>'+icon('play')+'</a>'+btn('西塱站 <span class="en">XILANG</span>','photo0','pin','pin'),'home duoHome','station',false)
+}
+
 const ticketEl='<div class="ticket"><canvas id="ticket" role="img" aria-label="广州城市记忆纪念票" width="1400" height="780"></canvas></div>';
 function ticketPage(){return frame('<div>'+label('西塱站　/　进站','BOARDING')+title('一张没写完的车票','1997 年，从西塱到黄沙只有五座站。今天，带着这张票上车，选一个你想留住的瞬间，写给下一位乘客。')+actions(go('刷票看动画','intro','primary','ticket'),go('直接去站台','game','link','train'))+'</div>'+ticketEl,'split')}
-function films(){return frame(label('影像馆','SCREENING ROOM')+title('从一条线，到一座城')+'<div class="gallery">'+
-'<a class="coverpic filmcard" href="#film"><img src="'+shot('network')+'" alt=""><span class="chip">'+icon('film')+'动画 · '+film.edition+'</span><div><b>'+film.title+'</b><p>从五座车站，到一张地铁网。</p></div><span class="circle">'+icon('play')+'</span></a>'+
-card(0,'同一条线上的人','谁在这条线上，走过了自己的日常？',cfg.documentary.src?'纪录片':'纪录片待映 · 摄影手记','photo','doc')+'</div>'+actions(go('对照动画里的露天段','kengkou','link','photo')))}
+function films(){
+const pick=(key,tag,poster,title,desc)=>'<a href="#'+key+'" class="filmPick"><div><img src="'+poster+'" alt=""><span>'+icon('play')+' 01:30</span></div><small>'+tag+'</small><h2>'+title+'</h2><p>'+desc+'</p></a>';
+return frame(label('影像馆','SCREENING ROOM')+title('一条线，一次换乘')+
+'<div class="pair">'+pick('film','01　沿线往事','shot-line.webp',film.title,'从首通的五个站出发，看一条黄线怎样长成一张网。')+pick('detour','02　站内观察','shot-around.webp',cfg.detour.title,'跟着黄衣乘客走进体育西路，解开扶梯前的绕行之谜。')+'</div>'+
+'<a class="docLink" href="#doc">'+icon('photo')+'同一条线上的人　·　'+(cfg.documentary.src?'观看纪录片':'摄影手记，纪录片待映')+'　→</a>','wide filmHub')
+}
+
 function movie(){
 if(page!=='doc')return reel();
 if(cfg.documentary.src)return player(cfg.documentary,'同一条线上的人',go('写下我的报站词','write')+go('回影像馆','films','link'));
@@ -342,8 +397,8 @@ return frame('<div>'+label('纪录片待映　/　摄影手记')+title('同一�
 function player(s,heading,links){
 return frame('<div class="bar"><h1>'+heading+'</h1>'+btn('全屏播放','full','link','expand')+'</div><video id="embed" controls playsinline preload="metadata"></video><div class="bar"><p id="status" class="tiny">可随时暂停，继续你的旅程。</p><div class="btns">'+links+'</div></div>','game')}
 function game(){
-if(page==='ride'&&cfg.game)return frame('<div class="bar"><h1>1 号线地铁漫游</h1><div class="gamebar">'+btn('全屏','full','link','expand')+'<a id="outside" class="link" target="_blank" rel="noopener">新窗口打开初版</a></div></div><div class="framebox"><span id="loadtip" class="chip">正在连接游戏初版…</span><iframe id="embed" allow="fullscreen; autoplay" title="广州地铁游戏初版"></iframe></div><div class="bar"><p class="tiny">体验结束后，按 Esc 退出全屏或释放鼠标。加载不畅可直接选街区。</p>'+go('选择街区','streets','primary','map')+'</div>','game');
-return frame('<div>'+label('地铁漫游','LINE 1')+title('地图上的黄线，脚下的站台。','现在换你上车。进入游戏，从西塱出发，试着找到动画里的陈家祠、东山口或体育西路。回到这里，选一站出发，读一段真实的街区往事。')+actions(cfg.game?go('体验游戏初版','ride','primary','train'):'',go('直接选街区','streets',cfg.game?'ghost':'primary','map'),go('看时光车窗','kengkou','link'))+'<p class="sub">'+(cfg.game?'点击后联网加载。游戏印章与纪念票独立保存，游玩后可手动选择街区。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
+if(page==='ride'&&cfg.game)return frame('<div class="bar"><h1>1 号线地铁漫游</h1><div class="gamebar">'+btn('全屏','full','link','expand')+'<a id="outside" class="link" target="_blank" rel="noopener">新窗口打开初版</a></div></div><div class="framebox"><span id="loadtip" class="chip">正在连接游戏初版…</span><iframe id="embed" allow="fullscreen; autoplay" title="广州地铁游戏初版"></iframe></div><div class="bar"><p class="tiny">体验结束后，按 Esc 退出全屏或释放鼠标。加载不畅可直接选街区。</p>'+'<div class="gamebar">'+go('换乘之谜','detour','link','play')+go('选择街区','streets','primary','map')+'</div>'+'</div>','game');
+return frame('<div>'+label('地铁漫游','LINE 1')+title('地图上的黄线，脚下的站台。','现在换你上车。进入游戏，从西塱出发，试着找到动画里的陈家祠、东山口或体育西路。回到这里，选一站出发，读一段真实的街区往事。')+actions(cfg.game?go('体验游戏初版','ride','primary','train'):'',go('直接选街区','streets',cfg.game?'ghost':'primary','map'),go('体育西路为什么绕行？','detour','link','play'))+'<p class="sub">'+(cfg.game?'游戏需联网加载。到达体育西路后，看看换乘的人为什么多走了几步。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
 function streets(){
 const list=Object.entries(guidePlaces).map(([key,s])=>
 '<a class="dirCard" href="'+key+'.html" aria-label="阅读'+s.name+'导览，'+s.stop+'站">'+
@@ -415,7 +470,7 @@ let d=$('modal');d.innerHTML='<div class="bar"><h2>'+title+'</h2><button aria-la
 }
 function showPhoto(i){let [p,n,t,txt]=photos[i];popup(n,'<img src="'+files[p]+'" alt="'+n+'"><p class="lead">'+txt+'</p>'+actions(btn('继续旅程','close'),btn('下一张','photo'+(i+1)%4,'ghost')))}
 function my(){
-let f=data.final;popup('我的车票','<canvas width="1400" height="780" id="preview" role="img"></canvas>'+actions(f?btn('保存车票','download','primary','save'):go('写下报站词','write','primary','edit'),f?btn('修改留言','edit','link','edit'):go('开始旅程','ticket','link','ticket'))+'<p class="sub">'+(f?'显示这台设备上最近生成的车票。':'你还没有生成纪念票，先带着半句话出发吧。')+'</p>');paint($('preview'),f?f.branch:data.branch,f?f.words:data.draft,f?f.moment:data.moment)
+let f=data.final;popup('我的车票','<canvas width="1400" height="780" id="preview" role="img"></canvas>'+actions(f?btn('保存车票','download','primary','save'):go('写下报站词','write','primary','edit'),f?btn('修改留言','edit','link','edit'):go('选一个街区','streets','link','map'))+'<p class="sub">'+(f?'显示这台设备上最近生成的车票。':'可以先选街区，再把喜欢的画面印在纪念票上。')+'</p>');paint($('preview'),f?f.branch:data.branch,f?f.words:data.draft,f?f.moment:data.moment)
 }
 function navigate(to){if(location.hash==='#'+to)render();else location.hash=to}
 function update(){data.draft=$('words').value;$('count').textContent=Array.from(data.draft).length+' / 32';save();renderTicket()}
@@ -431,9 +486,9 @@ if(page.startsWith('stamp-')&&Object.hasOwn(guidePlaces,page.slice(6))){
  keepStation(page.slice(6),'guide');page='collected';
  try{history.replaceState(null,'','#collected')}catch{}
 }
-let pages={kengkou:windowScene,home,ticket:ticketPage,intro:movie,film:movie,doc:movie,game,ride:game,streets,collected,films,archive,write,finish};
+let pages={kengkou:windowScene,home,ticket:ticketPage,intro:movie,film:movie,detour:movie,doc:movie,game,ride:game,streets,collected,films,archive,write,finish};
 if(!Object.hasOwn(pages,page))page='home';
-document.title=page==='streets'?'选街区｜下一站，广州':page==='kengkou'?'时光车窗｜下一站，广州':'下一站，广州｜城市记忆';
+document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'||page==='intro'?film.title+'｜下一站，广州':page==='streets'?'选街区｜下一站，广州':page==='kengkou'?'时光车窗｜下一站，广州':'下一站，广州｜城市记忆';
 if(page==='collected'&&!b())page='streets';
 if(page==='finish'&&!data.final)page='write';
 layout();$('app').innerHTML=pages[page]();
@@ -444,7 +499,7 @@ if($('embed')?.tagName==='VIDEO'){
 let v=$('embed'),key=page==='intro'?'animation':page==='doc'?'documentary':page==='film'?'animation':page.split('-')[0],s=cfg[key];
 v.src=s.src;
 if(s.sub){let track=document.createElement('track');Object.assign(track,{src:s.sub,kind:'subtitles',srclang:'zh',label:'中文',default:true});v.appendChild(track)}
-if(key==='animation'){startReel(v)}else{
+if(key==='animation'||key==='detour'){startReel(v,s)}else{
 v.onended=()=>{$('status').textContent='放映结束。下一段旅程，由你决定。'};
 v.onerror=()=>{$('status').textContent='暂时无法播放，可直接继续旅程。'};
 v.onloadedmetadata=()=>{try{let sec=Number(localStorage.getItem(storeKey+v.src));if(sec>1&&sec<v.duration-3)v.currentTime=sec}catch{}};
@@ -469,7 +524,7 @@ case 'idea':case 'erase':$('words').value=action==='erase'?'':target.textContent
 case 'issue':issue();break;
 case 'edit':if(data.final){data.draft=data.final.words;data.branch=data.final.branch;data.moment=data.final.moment;save()}navigate('write');break;
 case 'download':{let stamp=stamps[data.final?.moment==='guide'?'guide-'+data.final?.branch:data.final?.moment||data.final?.branch];if(stamp&&!stamp.complete)await stamp.decode().catch(()=>{});let a=document.createElement('a');a.href=($('preview')&&$('modal').open?$('preview'):$('ticket')).toDataURL('image/png');a.download='下一站广州-纪念车票.png';a.click();break}
-case 'full':{let m=$('embed');if(m.requestFullscreen)m.requestFullscreen().catch(()=>message('当前浏览器无法进入全屏'));else if(m.webkitEnterFullscreen)m.webkitEnterFullscreen();else message('请使用浏览器的全屏功能');break}
+case 'full':{let m=$('embed');if(m.tagName==='VIDEO'&&$('roll')&&!$('roll').hidden)$('roll').click();if(m.requestFullscreen)m.requestFullscreen().catch(()=>message('当前浏览器无法进入全屏'));else if(m.webkitEnterFullscreen){try{m.webkitEnterFullscreen()}catch{message('请使用播放器的全屏按钮')}}else message('请使用浏览器的全屏功能');break}
 }
 });
 $('modal').onclick=e=>{if(e.target===$('modal')&&!e.target.querySelector(':hover'))$('modal').close()};
