@@ -1210,14 +1210,26 @@ function setupRoute({deck,city,reduced,end,choose}){
   if(v.hasAttribute('src')){v.removeAttribute('src');v.load()}
   if(v._objectSrc){URL.revokeObjectURL(v._objectSrc);v._objectSrc=null}
  }
- async function readyFile(v,asset,attach,fallback=asset){
+ async function readyFile(v,asset,attach,fallback=asset,report){
   if(location.protocol==='file:'||!window.fetch||!window.AbortController||!URL.createObjectURL){attach(fallback);return}
   const request=v._loadAbort=new AbortController();
-  const slow=setTimeout(()=>request.abort(),23500);
+  let slow;
+  const guard=()=>{clearTimeout(slow);slow=setTimeout(()=>request.abort(),42000)};
+  guard();
   try{
    const response=await fetch(asset,{signal:request.signal});
    if(!response.ok)throw Error('media');
-   const file=await response.blob();
+   let file;
+   if(response.body?.getReader){
+    const reader=response.body.getReader(),parts=[],total=Number(response.headers.get('Content-Length'));
+    let bytes=0;
+    while(true){
+     const chunk=await reader.read();if(chunk.done)break;
+     guard();parts.push(chunk.value);bytes+=chunk.value.byteLength;
+     if(total&&v._loadAbort===request)report?.(Math.min(99,Math.round(100*bytes/total)))
+    }
+    file=new Blob(parts,{type:'video/mp4'})
+   }else file=await response.blob();
    if(disposed||!v.isConnected||v._loadAbort!==request)return;
    v._objectSrc=URL.createObjectURL(file);
    attach(v._objectSrc)
@@ -1241,11 +1253,13 @@ function setupRoute({deck,city,reduced,end,choose}){
   v.parentNode.style.backgroundImage='url("'+poster+'")';
   v.dataset.file='trace-'+name+'.mp4';
  }
- function excerpt(v,r,lo,hi,label){
-  let t=bounded(r);
+ function preloadClip(v){
   if(!v.hasAttribute('src')&&!v._loadAbort&&!reduced&&!navigator.connection?.saveData){
    v.muted=true;v.preload='auto';readyFile(v,v.dataset.file,url=>{v.src=url;v.load()})
   }
+ }
+ function excerpt(v,r,lo,hi,label){
+  let t=bounded(r);preloadClip(v);
   clips.set(v,t);keepTime(v);
   label.textContent=clock(lo+(hi-lo)*t);
   v.closest('figure').style.setProperty('--played',t)
@@ -1326,6 +1340,7 @@ function setupRoute({deck,city,reduced,end,choose}){
    if(!opened&&p>=2.76)answer(true,p>3.34);
    else if(opened&&p<2.68)answer(false,true)
   }
+  if(state.p>.002&&p<1.3)preloadClip(map);
   if(!onscreen)return;
   run.style.setProperty('--appear',a);stage.style.setProperty('--onboard',b);stage.style.setProperty('--door',c);stage.style.setProperty('--depart',d);
   stage.style.setProperty('--look',bounded((p-1.23)/.82));
@@ -1396,7 +1411,7 @@ function setupRoute({deck,city,reduced,end,choose}){
   shell.className=game?'playHere':'filmHere';
   const note=game?s.tip:sec?'从 '+clock(sec)+' 进入，片长 01:30':'无声动画 · 画面含字幕';
   shell.innerHTML=`<div class="playerBar"><strong id="inPlaceName">${label}</strong>
-  <a href="${source}" target="_blank" rel="noopener">单独打开 ${arrow}</a><button id="shutHere" aria-label="关闭，回到原位置">${icon('close')}</button></div>
+  <a href="${source}" target="_blank" rel="noopener">${game?'单独打开':'高清原片'} ${arrow}</a><button id="shutHere" aria-label="关闭，回到原位置">${icon('close')}</button></div>
   <div class="hereMedia">${game?'<span id="gameHint">正在连接游戏…</span><iframe title="1 号线城市记忆游戏" allow="fullscreen; autoplay" allowfullscreen></iframe>':'<video controls playsinline webkit-playsinline preload="metadata" aria-label="'+label+'"></video>'}</div>
   <div class="hereFoot"><div><p id="hereNote">${note}</p>${sec?'<button id="startHere">从头播放</button>':''}</div><button class="stationBtn" id="resumeStory">${game?'走进'+st.name:first?'去乘车':which==='opening'?'选一站':'下一站'} ${arrow}</button></div>`;
   document.documentElement.classList.add('inTrip');shell.showModal();
@@ -1418,7 +1433,7 @@ function setupRoute({deck,city,reduced,end,choose}){
    v.onerror=()=>{if(v.isConnected)$('hereNote').textContent='播放遇到问题，可以单独打开或继续旅程。'};
    if(sec)$('startHere').onclick=()=>{offset=0;if(!v.hasAttribute('src')){caption.textContent='正在加载片头…';return}v.currentTime=0;caption.textContent=originalNote;play()};
    const attach=url=>{v.src=url;play()};
-   if(light)readyFile(v,light,attach,source);else attach(source)
+   if(light)readyFile(v,light+'?v=small1',attach,source,percent=>{caption.textContent='正在加载动画　'+percent+'%'});else attach(source)
   }
  }
  deck.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=e=>{e.preventDefault();openSection(btn.dataset.open,btn)});
