@@ -1202,6 +1202,29 @@ function setupRoute({deck,city,reduced,end,choose}){
  let active=-1,key,st,s,manual=false,opened=false,disposed=false,homeFocus=null;
  const clips=new Map,marker=stage.querySelector('.scaleTrack b');
  const fallback={kengkou:'kengkou',xiguan:'xiguan',dongshan:'dongshan',tianhe:'tianhe'};
+ // A short loop can issue many Range requests during a single swipe. Give its decoder a
+ // complete local URL. Release both the URL and any in-flight fetch when a stop changes.
+ function unload(v){
+  v._loadAbort?.abort();v._loadAbort=null;v.pause();
+  v.onloadeddata=v.onloadedmetadata=v.onseeked=v.onplaying=v.onended=v.onerror=null;
+  if(v.hasAttribute('src')){v.removeAttribute('src');v.load()}
+  if(v._objectSrc){URL.revokeObjectURL(v._objectSrc);v._objectSrc=null}
+ }
+ async function readyFile(v,asset,attach,fallback=asset){
+  if(location.protocol==='file:'||!window.fetch||!window.AbortController||!URL.createObjectURL){attach(fallback);return}
+  const request=v._loadAbort=new AbortController();
+  const slow=setTimeout(()=>request.abort(),23500);
+  try{
+   const response=await fetch(asset,{signal:request.signal});
+   if(!response.ok)throw Error('media');
+   const file=await response.blob();
+   if(disposed||!v.isConnected||v._loadAbort!==request)return;
+   v._objectSrc=URL.createObjectURL(file);
+   attach(v._objectSrc)
+  }catch{
+   if(!disposed&&v.isConnected&&v._loadAbort===request)attach(fallback)
+  }finally{clearTimeout(slow)}
+ }
  const keepTime=v=>{
   if(disposed||!v.duration||v.seeking||v.error)return;
   const sec=clips.get(v);
@@ -1210,18 +1233,18 @@ function setupRoute({deck,city,reduced,end,choose}){
   if(Math.abs(v.currentTime-target)>.053){try{v.currentTime=target}catch{}}
  };
  function photoClip(v,name,poster){
+  unload(v);
   v.onloadeddata=()=>{if(!disposed){v.classList.add('hasShot');keepTime(v)}};
   v.onseeked=()=>keepTime(v);
   v.onerror=()=>{v.classList.remove('hasShot')};
   v.classList.remove('hasShot');v.poster=poster;
   v.parentNode.style.backgroundImage='url("'+poster+'")';
-  if(v.hasAttribute('src')){v.removeAttribute('src');v.load()}
   v.dataset.file='trace-'+name+'.mp4';
  }
  function excerpt(v,r,lo,hi,label){
   let t=bounded(r);
-  if(!v.hasAttribute('src')&&!reduced&&!navigator.connection?.saveData){
-   v.muted=true;v.preload='auto';v.src=v.dataset.file;v.load()
+  if(!v.hasAttribute('src')&&!v._loadAbort&&!reduced&&!navigator.connection?.saveData){
+   v.muted=true;v.preload='auto';readyFile(v,v.dataset.file,url=>{v.src=url;v.load()})
   }
   clips.set(v,t);keepTime(v);
   label.textContent=clock(lo+(hi-lo)*t);
@@ -1344,7 +1367,7 @@ function setupRoute({deck,city,reduced,end,choose}){
  const shell=$('watchHere');let nextStep=null,pushed=false;
  function shut(go,fromHistory=false){
   if(!shell.open)return;
-  const v=shell.querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()}
+  const v=shell.querySelector('video');if(v)unload(v)
   shell.close();shell.replaceChildren();document.documentElement.classList.remove('inTrip');
   homeFocus?.focus({preventScroll:true});
   const back=pushed&&!fromHistory&&history.state?.tripLayer;
@@ -1383,17 +1406,25 @@ function setupRoute({deck,city,reduced,end,choose}){
    const f=shell.querySelector('iframe');f.onload=()=>{$('gameHint')?.remove()};f.src=source;
   }else{
    const v=shell.querySelector('video');let offset=sec;
+   const light=({'line1-90s.mp4':'line1-web.mp4','detour-90s.mp4':'detour-web.mp4'})[source];
+   const caption=$('hereNote'),originalNote='无声动画 · 画面含字幕';
+   v.poster=which==='opening'?'shot-line.webp':first?map.poster:cross.poster;
+   caption.textContent='正在加载动画…';
+   v.controls=false;v.muted=!!light;
+   const play=()=>v.play().catch(()=>{if(v.isConnected){v.controls=true;caption.textContent='点播放键，继续观看。'}});
+   v.onplaying=()=>{v.controls=true;caption.textContent=offset?note:originalNote};
    v.onloadedmetadata=()=>{if(offset&&offset<v.duration)v.currentTime=offset};
    v.onended=()=>{if($('hereNote'))$('hereNote').textContent='看完了，继续这趟旅程。'};
    v.onerror=()=>{if(v.isConnected)$('hereNote').textContent='播放遇到问题，可以单独打开或继续旅程。'};
-   if(sec)$('startHere').onclick=()=>{offset=0;v.currentTime=0;$('hereNote').textContent='无声动画 · 画面含字幕';v.play().catch(()=>{})};
-   v.src=source;v.play().catch(()=>{})
+   if(sec)$('startHere').onclick=()=>{offset=0;if(!v.hasAttribute('src')){caption.textContent='正在加载片头…';return}v.currentTime=0;caption.textContent=originalNote;play()};
+   const attach=url=>{v.src=url;play()};
+   if(light)readyFile(v,light,attach,source);else attach(source)
   }
  }
  deck.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=e=>{e.preventDefault();openSection(btn.dataset.open,btn)});
  function cleanup(){
   disposed=true;window.removeEventListener('popstate',pop);shut(false,true);
-  [map,cross].forEach(v=>{v.onseeked=v.onloadeddata=v.onerror=null;v.removeAttribute('src');v.load()});clips.clear()
+  [map,cross].forEach(unload);clips.clear()
  }
  return {trackStop,animate,cleanup,refresh,get within(){return state.p>=.68}}
 }
