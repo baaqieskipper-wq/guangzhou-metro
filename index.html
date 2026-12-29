@@ -1610,6 +1610,111 @@ body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-se
 }
 
 #historyLayer .unit:after{width:100%;transform-origin:left;transform:scaleX(var(--portion,.26667))}
+
+/* The four photographs share a horizon and a single, continuous rail. */
+#experience .lineOverview{background:#050506}
+#experience .lineOverview:before{display:none}
+#city .stationStrip{position:absolute;inset:0 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));isolation:isolate;height:58%;z-index:1}
+.stationStrip .pickStop{display:flex;position:relative;isolation:isolate;align-items:flex-end;justify-content:center;color:white;min-width:0;cursor:pointer}
+.lineOverview .pickStop img,.lineOverview .pickStop:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.lineOverview .pickStop img{filter:saturate(.89);transition:filter .48s ease}
+.lineOverview .pickStop:before{content:"";z-index:-1;background:linear-gradient(0deg,#050506 0%,#060608a9 23%,transparent 63%,#0001)}
+.lineOverview .pickStop:first-child img{object-position:71% center}
+.lineOverview .pickStop:nth-child(2) img{object-position:52% center}
+.lineOverview .pickStop:nth-child(3) img{object-position:44% center}
+.lineOverview .pickStop:last-child img{object-position:53% center}
+.lineOverview .pickStop+.pickStop{border-left:1px solid #0c0c0d}
+.stationStrip:after,.stationStrip:before{content:"";position:absolute;inset:auto 0 0;height:2px;pointer-events:none;z-index:2;background:#ffffff36}
+.stationStrip:after{transform-origin:left;background:var(--gold);transform:scaleX(var(--toward,1));box-shadow:0 0 10px #ffcf3142}
+.pickStop i{position:absolute;display:block;width:14px;height:14px;background:#080808;border:3px solid var(--gold);border-radius:50%;left:50%;bottom:1px;transform:translate(-50%,50%);z-index:3;opacity:var(--show);transition:box-shadow .35s,background .35s}
+.stationStrip .nodeWords{display:flex;align-items:center;flex-direction:column;gap:8px;margin:0 0 clamp(22px,4svh,56px);opacity:var(--show);transition:transform .48s cubic-bezier(.2,.8,.15,1)}
+.stationInk{display:flex;align-items:center;gap:10px;font-size:clamp(24px,min(3.4vw,5svh),66px);font-weight:650;letter-spacing:-.036em;line-height:1.16}
+.stationInk small{color:var(--gold);font-size:.4em;font-weight:580;font-variant-numeric:tabular-nums;align-self:flex-start;margin-top:.32em;letter-spacing:.03em}
+.subStop{display:flex;align-items:center;gap:3px;font-size:clamp(13px,1.2vw,18px);color:#eeeeef;font-weight:450}
+.subStop svg,.backToLine svg{height:1em;width:1em;stroke:currentColor;stroke-width:1.9;fill:none}
+#experience .lineOverview .entryText{height:42%;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:25px;max-width:1520px}
+#experience .lineOverview #where{color:#e1e1e4;gap:10px;font-size:clamp(13px,1.2vw,19px)}
+#experience .lineOverview #where b{display:grid;place-items:center;border-radius:50%;height:1.5em;width:1.5em;font:700 .86em/1 Arial;color:black;background:var(--gold);padding:0}
+.lineEnds{font:normal 1.2em/1 Arial;color:var(--gold)}
+#experience .lineOverview #destination{font-size:clamp(34px,min(5.4vw,8svh),104px);line-height:1.19;margin:2.1svh 0 1.5svh -.04em;letter-spacing:-.048em}
+#experience .lineOverview #ask{font-size:clamp(15px,min(1.48vw,2.35svh),23px);color:#b1b1b6;font-weight:400;line-height:1.55}
+#experience .lineOverview .goExplore{gap:14px;flex-shrink:0;margin:0}
+#experience .stopOverview:before{background:linear-gradient(0deg,#000f,#0506067f 42%,transparent 70%,#000c),linear-gradient(90deg,#0007,#0000 79%)}
+#city.stopOverview .stationStrip{height:clamp(64px,11svh,108px);width:min(62%,690px);left:var(--edge);opacity:var(--show)}
+.stopOverview .stationStrip:before,.stopOverview .stationStrip:after{left:12.5%;right:12.5%}
+.stopOverview .stationStrip:after{transform:scaleX(var(--stop,0));transition:transform .72s cubic-bezier(.25,.7,.15,1)}
+.stopOverview .stationStrip .stationInk{font-size:clamp(15px,1.44vw,22px);font-weight:500;letter-spacing:0;text-shadow:0 1px 6px #0008}
+.stopOverview .stationStrip .nodeWords{margin-bottom:19px}
+.stopOverview .stationInk small{display:none}
+.stopOverview .stationStrip a[aria-current] .stationInk{color:var(--gold)}
+.stopOverview .stationStrip i{width:10px;height:10px;border-width:2px}
+.stationStrip a[aria-current] i,.stationStrip a:focus-visible i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c38,0 0 18px #ffda58ad}
+.stopOverview .cityRoute{display:flex;align-items:center;justify-content:space-between}
+.stopOverview .backToLine{display:flex;align-items:center;padding:10px 0;gap:5px;font-size:14px}
+.backToLine svg{transform:rotate(180deg)}
+#experience .stopOverview .credits{margin:0}
+#experience .localRoute .rideHud{justify-content:flex-start;gap:10px;pointer-events:none}
+@media(hover:hover){
+ .lineOverview .stationStrip:has(.pickStop:hover) .pickStop:not(:hover) img{filter:saturate(.7) brightness(.69)}
+ .stationStrip .pickStop:hover .nodeWords{transform:translateY(-5px)}
+ .stationStrip .pickStop:hover i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c38,0 0 18px #ffda5880}
+ .stationStrip .pickStop:hover .stationInk,.backToLine:hover{color:var(--gold)}
+}
+@media(max-width:830px) and (min-height:521px){
+ #city.lineOverview .stationStrip{height:55%}
+ #experience .lineOverview .entryText{height:45%;justify-content:center;align-items:center;flex-direction:column;text-align:center;gap:clamp(18px,3.8svh,44px)}
+ #experience .lineOverview #where{justify-content:center}
+ #experience .lineOverview #destination{font-size:min(9.2vw,6svh);margin:2svh -.24em 1.8svh 0}
+ #experience .lineOverview #ask{font-size:clamp(12px,3.5vw,16px)}
+ #city.stopOverview .stationStrip{width:86%;left:7%}
+}
+@media(max-width:690px){
+ .stationInk{font-size:clamp(17px,5.2vw,29px);flex-direction:column;gap:6px}
+ .stationInk small{align-self:center;font-size:11px;line-height:1.3}
+ .subStop{font-size:clamp(11px,2.97vw,14px);gap:1px}
+ .pickStop i{width:12px;height:12px;border-width:2.5px}
+ #experience .stopOverview .entryText{margin-bottom:7svh}
+ #experience .stopOverview .credits a{font-size:10px}
+ .stopOverview .backToLine{font-size:13px}
+ .stopOverview .stationStrip .stationInk{font-size:14px}
+}
+@media(max-height:520px){
+ #city.lineOverview .stationStrip{height:56%}
+ #experience .lineOverview .entryText{height:44%;gap:4px}
+ .stationStrip .nodeWords{margin-bottom:16px;gap:4px}
+ .stationInk{flex-direction:row;font-size:5.4svh;gap:5px}
+ .stationInk small,.subStop{font-size:11px}
+ #experience .lineOverview #destination{font-size:min(5.4vw,7.3svh)}
+ #experience .lineOverview #ask,#experience .lineOverview #where{font-size:12px}
+ #experience .lineOverview .goExplore{gap:8px}
+ #city.stopOverview .stationStrip{height:40px;left:var(--edge);width:65%}
+ .stopOverview .stationStrip .nodeWords{margin-bottom:11px}
+ #experience .stopOverview .entryText{margin-bottom:1.6svh}
+ #experience .stopOverview .cityRoute{padding-bottom:0}
+}
+@media(max-width:610px) and (max-height:520px){
+ #experience .lineOverview #where,#experience .lineOverview #ask,.lineOverview small{display:none}
+ #experience .lineOverview .entryText{flex-direction:column;justify-content:center}
+ #experience .lineOverview #destination{font-size:clamp(20px,6svh,27px);margin:0}
+}
+@media(prefers-reduced-motion:reduce){.stationStrip *,.stopOverview .stationStrip:after{transition:none!important}}
+
+#city .stationStrip .pickStop{isolation:auto}
+#city .stationStrip .pickStop i{z-index:4}
+#city.lineOverview .stationStrip .pickStop img{z-index:-2}
+#city.lineOverview .stationStrip .pickStop:before{z-index:-1}
+.stopOverview .stationStrip:after{display:none}
+.alongTrack,.alongRunner{position:absolute;inset:auto 12.5% 0;height:2px;pointer-events:none;z-index:3}
+.alongTrack{background:var(--gold);transform-origin:left;transform:scaleX(var(--stop,0))}
+.alongRunner{transform:translateX(calc(var(--stop,0)*100%));z-index:5}
+.alongRunner:before{content:'';position:absolute;width:10px;height:10px;top:-4px;left:-5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #ffcd3c36,0 0 15px #ffda5880}
+#city.stopOverview .pickStop[aria-current] i{background:#151515;box-shadow:none}
+#city .cityImages .departing{opacity:1}
+#experience .mapPass .passActions{justify-content:flex-start}
+.isSix .sixLine .walkRail{position:absolute;inset:12px 8.3333% auto;height:2px;transform-origin:left;transform:scaleX(calc(var(--stop-index,0) / 5));background:var(--gold);transition:transform .66s cubic-bezier(.24,.75,.16,1)}
+.isSix .sixLine:after{background:var(--gold);box-shadow:0 0 0 4px #151515,0 0 0 5px var(--gold),0 0 20px #ffc830aa;transition:left .66s cubic-bezier(.24,.75,.16,1)}
+.isSix .sixLine button[aria-pressed=true]{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.isSix .sixLine .walkRail,.isSix .sixLine:after{transition:none}}
 </style>
 </head><body>
 <header><div id="header"></div></header>
@@ -6181,7 +6286,7 @@ function approach(ride,reduced){
    canvas.dataset.renderer='webgl';
    canvas.addEventListener('webglcontextlost',lose);
    ro.observe(canvas);
-   if(active)paint();else cabin.draw(1.01,key||'下一站　陈家祠站')
+   if(active)paint();else cabin.draw(1.01,key||'开往　广州东站')
   }catch{fallback()}
  }
  function warm(){
@@ -6203,8 +6308,12 @@ function approach(ride,reduced){
 
 // The current stop follows the visitor through the illustrated film, the group game and the street.
 const stories={
+ overview:{
+  cue:33,range:[33.12,40.93],film:'一条黄线，<br>十六座车站。',focus:'最初只有五站的 1 号线，怎样从黄沙一路延伸到广州东站？',
+  ride:'车门开了，<br>你想去哪儿？',task:'走进游戏，选一座站台，去街上找藏在建筑里的广州故事。',tip:'在游戏里选择出发站，跟着黄色指引探索街区。'
+ },
  xiguan:{
-  cue:45,range:[44.22,48.76],film:'一条黄线，<br>穿过广州。',focus:'动画里，西关只有四秒。在陈家祠下车，多留一会儿。',
+  cue:45,range:[44.22,48.76],film:'走进西关，<br>先看屋脊。',focus:'动画里的西关掠过一排屋顶。到陈家祠下车，看看屋脊上藏着哪些人物。',
   ride:'陈家祠到了，<br>下车看看。',task:'在陈氏书院，找一束穿过木雕凤凰尾羽的光。',tip:'跟黄色指引到陈氏书院，找凤凰木雕。',
  },
  dongshan:{
@@ -6239,9 +6348,9 @@ function tripMarkup(){
   <section class="passage mapPass" id="mapPass">
    <div class="runFrame">
     <div class="passWords"><h2 id="mapHead"></h2><p id="mapLead"></p>
-     <button class="stationBtn" data-open="first" aria-label="从本站开始看动画">${playMark} 看动画选段</button>
+     <div class="passActions"><button class="stationBtn" data-open="first" aria-label="从这里开始看动画">${playMark} 看动画选段</button><button class="passLink" data-jump="-1">${wholeLine()?'选站':'换一站'} ${arrow}</button></div>
     </div>
-    <figure class="projection"><button data-open="first" aria-label="从这一站播放动画"><video id="mapClip" muted preload="none" playsinline webkit-playsinline disablepictureinpicture></video></button>
+    <figure class="projection"><button data-open="first" aria-label="播放当前动画片段"><video id="mapClip" muted preload="none" playsinline webkit-playsinline disablepictureinpicture></video></button>
      <figcaption><span>一条线读懂广州</span><span id="mapSec"></span></figcaption><i></i></figure>
    </div>
    <svg class="mapWire" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-5 36H460Q492 36 512 56L572 116Q593 137 625 137H1460"/><circle cx="268" cy="36" r="9"/><circle cx="942" cy="137" r="9"/></svg>
@@ -6267,7 +6376,7 @@ function tripMarkup(){
     <div class="passActions"><button class="stationBtn" data-open="second">${playMark} 看换乘动画</button><button class="passLink" data-jump="${sectionNames.length}">沿线实拍 ${arrow}</button></div>
    </div></div>
   </section>
-  <div class="rideHud"><span id="travelTag"></span>${direct?'<div id="routeHandoff" aria-hidden="true"><i></i><em>体育西路站</em><b>3</b></div>':''}</div>
+  <div class="rideHud"><span id="travelTag"></span><div id="routeHandoff" aria-hidden="true"><i></i><em>体育西路站</em><b>3</b></div></div>
   <nav class="rideScale" aria-label="本站旅程"><div class="scaleTrack"><b></b></div>${sectionNames.map((n,i)=>'<button data-jump="'+i+'"><i></i>'+n+'</button>').join('')}</nav>
  </div>
  </div>`
@@ -6282,7 +6391,7 @@ function finale(){
   </section><section class="epilogue">
    <div class="souvenir"><div><p>下一站，广州</p><h2>我们记住一座城市，<br>往往从一站开始。</h2></div>
    <div class="miniTrain"><img loading="lazy" src="cabin-1.webp?v=${tramVersion}" alt="广州地铁一号线的黄车"></div></div>
-   <footer><a href="#about">关于作品</a><a href="#streets">四站民生</a><button id="toTop">回到顶部 ${down}</button></footer>
+   <footer><a href="#about">关于作品</a><a href="#streets">民生</a><button id="toTop">回到顶部 ${down}</button></footer>
   </section></div>`
 }
 function setupRoute({deck,city,reduced,end}){
@@ -6293,7 +6402,7 @@ function setupRoute({deck,city,reduced,end}){
  let active=-1,key,st,s,manual=false,opened=false,disposed=false,homeFocus=null;
  const interior=approach($('ridePass'),reduced);
  const clips=new Map,marker=stage.querySelector('.scaleTrack b');
- const fallback={kengkou:'kengkou',xiguan:'xiguan',dongshan:'dongshan',tianhe:'tianhe'};
+ const fallback={overview:'overview',kengkou:'kengkou',xiguan:'xiguan',dongshan:'dongshan',tianhe:'tianhe'};
  // A short loop can issue many Range requests during a single swipe. Give its decoder a
  // complete local URL. Release both the URL and any in-flight fetch when a stop changes.
  function unload(v){
@@ -6384,6 +6493,10 @@ function setupRoute({deck,city,reduced,end}){
  function trackStop(name){
   if(key===name)return;
   key=name;st=guidePlaces[name];s=stories[name];
+  const whole=name==='overview';
+  const direction=whole?'开往　广州东站':(name==='kengkou'?'途经':'下一站')+'　'+st.stop+'站';
+  stage.dataset.direction=direction;
+  $('routeHandoff').querySelector('em').textContent=name==='tianhe'?'换乘':'体育西路站';
   $('mapHead').innerHTML=s.film;$('mapLead').textContent=s.focus;
   $('rideHead').innerHTML=s.ride;$('taskLead').textContent=s.task;
   if(artifact){
@@ -6391,18 +6504,18 @@ function setupRoute({deck,city,reduced,end}){
     $('walkFull').title=s.detail;
     artifact.innerHTML=localObject(name)
   }
-  $('waysToPlay').href=sixPath(links6[name]);
-  $('waysToPlay').setAttribute('aria-label','六站漫游，从'+stops6[links6[name]].name+'开始');
+  $('waysToPlay').href=sixPath(whole?'XL':links6[name]);
+  $('waysToPlay').setAttribute('aria-label',whole?'六站漫游，从西塱开始':'六站漫游，从'+stops6[links6[name]].name+'开始');
   $('transferHead').innerHTML='几步就到，<br>为何要绕？';
-  $('transferLead').textContent=direct?'从陈家祠坐到体育西路。跟着黄衣乘客，去换乘 3 号线。':'到了体育西路站，跟着黄衣乘客，看看换乘的人怎样绕过扶梯口。';
-  for(const door of stage.querySelectorAll('.gameSill>div'))door.dataset.led=(key==='kengkou'?'途经':'前往')+'　'+st.stop+'站';
+  $('transferLead').textContent=whole?'到了体育西路，换乘 3 号线的乘客为什么要绕过眼前的扶梯？':direct?'从陈家祠坐到体育西路。跟着黄衣乘客，去换乘 3 号线。':'到了体育西路站，跟着黄衣乘客，看看换乘的人怎样绕过扶梯口。';
+  for(const door of stage.querySelectorAll('.gameSill>div'))door.dataset.led=direction;
   photoClip(map,name,'shot-'+fallback[name]+'.webp');
   $('mapSec').textContent=clock(s.cue);stage.dataset.key=key;
   manual=history.state?.handled===key;if(artifact)answer(manual&&history.state?.unfolded===key,true);active=-1;refresh()
  }
  function labelPhase(i){
-  const at=!direct&&i===3?'tianhe':key,place=guidePlaces[at];
-  $('travelTag').innerHTML='<b>1</b><strong>'+place.stop+'站</strong><span>'+place.area+'</span>';
+  const label=key==='overview'?'1 号线 · 全线':st.stop+'站';
+  $('travelTag').innerHTML='<strong>'+label+'</strong>';
   tabs.forEach((b,j)=>b.setAttribute('aria-current',i===j?'step':'false'))
  }
  // Each panel has a long reading interval between two short transitions.
@@ -6433,14 +6546,16 @@ function setupRoute({deck,city,reduced,end}){
   stage.style.setProperty('--firstTitle',1-smooth(.949,1.088,p));
   stage.style.setProperty('--cabTitle',smooth(1.091,1.27,p)*(1-smooth(1.93,2.055,p)));
   stage.style.setProperty('--lastTitle',direct?smooth(1.915,2.17,p):smooth(3.226,3.442,p));
+  const shift=direct?0:1.13;
+  stage.style.setProperty('--rideProgress',travelEase(bounded((p-1.7-shift)/.83)));
+  stage.style.setProperty('--between',smooth(1.65+shift,1.89+shift,p));
+  stage.style.setProperty('--arrival',smooth(2.21+shift,2.48+shift,p));
   if(direct){
-   stage.style.setProperty('--rideProgress',travelEase(bounded((p-1.7)/.83)));
-   stage.style.setProperty('--between',smooth(1.65,1.89,p));
    stage.style.setProperty('--words',smooth(2.015,2.26,p));
-   stage.style.setProperty('--arrival',smooth(2.21,2.48,p));
+
    if(p>1.28)preloadClip(cross)
   }
-  interior.seek(p,(key==='kengkou'?'途经':'下一站')+'　'+st.stop+'站');
+  interior.seek(p,stage.dataset.direction);
   run.style.setProperty('--appear',a);stage.style.setProperty('--onboard',b);stage.style.setProperty('--door',c);stage.style.setProperty('--depart',d);
   stage.style.setProperty('--look',bounded((p-1.23)/.82));
   stage.style.setProperty('--found',smooth(1.94,2.38,p)*(1-smooth(3.05,3.23,p)));
@@ -6498,8 +6613,8 @@ function setupRoute({deck,city,reduced,end}){
  function openSection(which,button){
   const game=which==='ride',first=which==='first',media=first||which==='opening'?film:cfg.detour;
   const sec=first?s.cue:0;
-  const source=game?stopURL(links6[key],key==='kengkou'?'ride':'land'):media.src;
-  const label=game?'地铁漫游 · '+(key==='kengkou'?'途经坑口':st.stop+'站'):media.title;
+  const source=game?(key==='overview'?cfg.game:stopURL(links6[key],key==='kengkou'?'ride':'land')):media.src;
+  const label=game?'地铁漫游 · '+(key==='overview'?'广州地铁 1 号线':key==='kengkou'?'途经坑口':st.stop+'站'):media.title;
   homeFocus=button;
   nextStep=game?2:first||which==='opening'?1:panels.length;
   shell.className=game?'playHere':'filmHere';
@@ -6507,7 +6622,7 @@ function setupRoute({deck,city,reduced,end}){
   shell.innerHTML=`<div class="playerBar"><strong id="inPlaceName">${label}</strong>
   <a href="${source}" target="_blank" rel="noopener">${game?'单独打开':'高清原片'} ${arrow}</a><button id="shutHere" aria-label="关闭，回到原位置">${icon('close')}</button></div>
   <div class="hereMedia">${game?'<span id="gameHint">正在连接游戏…</span><iframe title="1 号线城市记忆游戏" allow="fullscreen; autoplay" allowfullscreen></iframe>':'<video controls playsinline webkit-playsinline preload="metadata" aria-label="'+label+'"></video>'}</div>
-  <div class="hereFoot"><div><p id="hereNote">${note}${game?'<a target="_blank" rel="noopener" href="'+cfg.game+'">游戏首页 ↗</a>':''}</p>${sec?'<button id="startHere">从头播放</button>':''}</div><button class="stationBtn" id="resumeStory">${game?(direct?'去体育西路':'走进'+st.name):first||which==='opening'?'去乘车':'看沿线实拍'} ${arrow}</button></div>`;
+  <div class="hereFoot"><div><p id="hereNote">${note}${game&&key!=='overview'?'<a target="_blank" rel="noopener" href="'+cfg.game+'">游戏首页 ↗</a>':''}</p>${sec?'<button id="startHere">从头播放</button>':''}</div><button class="stationBtn" id="resumeStory">${game?(direct?'去体育西路':'走进'+st.name):first||which==='opening'?'去乘车':'看沿线实拍'} ${arrow}</button></div>`;
   document.documentElement.classList.add('inTrip');shell.showModal();
   try{history.pushState({...history.state,tripLayer:true},'');pushed=true}catch{}
   $('shutHere').onclick=()=>shut(false);$('resumeStory').onclick=()=>shut(true);
@@ -6542,12 +6657,20 @@ function setupRoute({deck,city,reduced,end}){
 const arrow='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>';
 const down='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>';
 const playMark='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4.95C6 3.56 7.5 2.9 8.6 3.57l11.1 7.02a1.66 1.66 0 0 1 0 2.82L8.6 20.43C7.5 21.1 6 20.44 6 19.05z" fill="currentColor" stroke="none"/></svg>';
+const wholeLine=()=>!Object.prototype.hasOwnProperty.call(guidePlaces,location.hash.replace(/^#along-/,''));
 const stopHooks={kengkou:'正月廿六，街坊为什么要回来吃生菜？',xiguan:'一户西关人家，为什么要开三道门？',dongshan:'逵园楼顶的「1922」，帮人找回了什么？',tianhe:'扶梯就在眼前，为什么还要绕路？'};
 const filmPreview=(key,tag,pic,title,desc)=>`<a class="filmTile" href="#${key}"><div><img src="${pic}" alt="" loading="lazy" width="768" height="432"><span>${playMark} 01:30</span></div><span class="category">${tag}</span><h3>${title}</h3><p>${desc}</p></a>`;
 const twoFilms=()=>filmPreview('film','沿线往事','shot-line.webp',film.title,'从最初的五座车站，看一条黄线怎样连成一张网。')+filmPreview('detour','站内观察','shot-around.webp',cfg.detour.title,'跟着黄衣乘客，找出体育西路绕行的原因。');
 let leaveExperience=()=>{};
 function home(){
- const keys=Object.keys(guidePlaces);
+ const keys=Object.keys(guidePlaces),all=wholeLine();
+ const stopLinks=keys.map((k,i)=>{
+  const st=guidePlaces[k],active=location.hash==='#along-'+k;
+  return `<a class="pickStop" data-ride="${st.stop}站" href="#along-${k}" ${active?'aria-current="location"':''} aria-label="${st.stop}站，走进${st.name}" style="--order:${i}">
+   ${all?`<img data-slice="${k}" alt="" src="${covers[k]}" decoding="async">`:''}
+   <span class="nodeWords"><span class="stationInk"><small>${st.code}</small>${st.name}</span>${all?`<span class="subStop">${st.stop}站 ${arrow}</span>`:''}</span><i></i>
+  </a>`
+ }).join('');
  return `<div id="experience" class="${routePlan().direct?'express':''}">
  <section class="journey" id="journey" aria-label="从车头到街区">
  <div id="platform" class="platform">
@@ -6567,12 +6690,16 @@ function home(){
   <div class="memory" id="now"><b>1999</b><h2>开往广州东站。</h2></div>
   <div class="historyRail"><span>西塱</span><div class="unit">${Array.from({length:16},(_,i)=>'<i style="--i:'+i+'"></i>').join('')}</div><span id="terminus">黄沙</span><small id="railDetail">首段通车 · 5 站</small></div>
  </div>
- <button id="skipJourney" class="skipJourney" ><span>跟黄车去陈家祠</span>${down}</button>
- <div class="city" id="city" role="region" aria-label="出站以后" inert>
- <div class="cityImages">${keys.map(key=>`<img data-img="${key}" alt="${guidePlaces[key].hero}" decoding="async">`).join('')}</div>
- <div class="entryText"><div class="sayWhere" aria-live="polite"><p id="where"></p><h2 id="destination"></h2><p id="ask"></p></div><div class="goExplore"><button class="cleanLight" id="followStory" data-jump="0">跟着黄线走 ${down}</button><a href="#streets" class="streetAccess">四站民生 ${arrow}</a></div></div>
-  <div class="cityRoute"><div class="credits"><a id="stationCredit"></a></div></div>
+ <button id="skipJourney" class="skipJourney" ><span>看全线总览</span>${down}</button>
+ <section class="city ${all?'lineOverview':'stopOverview'}" id="city" role="region" aria-label="${all?'一号线沿线总览':'出站以后'}" inert>
+ ${all?'':`<div class="cityImages">${keys.map(key=>`<img data-img="${key}" alt="${guidePlaces[key].hero}" decoding="async">`).join('')}</div>`}
+ <nav class="stationStrip" aria-label="沿线四个街区">${stopLinks}${all?'':'<span aria-hidden="true" class="alongTrack"></span><span aria-hidden="true" class="alongRunner"></span>'}</nav>
+ <div class="entryText">
+  <div class="sayWhere"><p id="where"></p><h2 id="destination"></h2><p id="ask"></p></div>
+  <div class="goExplore"><button class="cleanLight" id="followStory" data-jump="0">${all?'看全线故事':'看本站故事'} ${down}</button><a href="#streets" class="streetAccess">民生 ${arrow}</a></div>
  </div>
+ ${all?'':`<div class="cityRoute"><div class="credits"><a id="stationCredit"></a></div><a class="backToLine" href="#overview">${arrow} 全线总览</a></div>`}
+ </section>
  ${tripMarkup()}
  </div>
  <div id="runway" aria-hidden="true"></div>
@@ -6597,16 +6724,43 @@ function journeyPoint(bands=journeyBands(),y=window.scrollY){
 function pointY(spot,bands=journeyBands()){
  return Math.round(mix(bands[spot.index],bands[spot.index+1],spot.ratio))
 }
-function mountHome(){
+function mountHome(fromStop,priorPhoto){
  const deck=$('experience'),platform=$('platform'),c=$('travel'),city=$('city'),journey=$('journey'),opening=$('opening'),skip=$('skipJourney');
  const then=$('then'),now=$('now'),dots=[...deck.querySelectorAll('.unit i')],caption=$('railDetail'),terminus=$('terminus'),intro=$('historyLayer'),unit=deck.querySelector('.unit');
  const reduced=reduceMotion()||!window.ScrollTrigger||!window.gsap;
  const keys=Object.keys(guidePlaces);
- let selected='xiguan',state={progress:0},disposed=false,mm=null;
+ let selected='overview',state={progress:0},disposed=false,mm=null;
  const place=location.hash.replace(/^#along-/,'');if(keys.includes(place))selected=place;
  function present(key){
   selected=key;const st=guidePlaces[key];routeStory.trackStop(key);
+  if(key==='overview'){
+   $('where').innerHTML='<b>1</b> 西塱 <span class="lineEnds">→</span> 广州东站';
+   $('destination').textContent='想在哪一站下车？';
+   $('ask').textContent='选一站走进街区，或往下滑，跟黄车走完全线。';
+   for(const img of deck.querySelectorAll('[data-slice]')){
+    if(navigator.connection?.saveData)break;
+    const full=new Image();full.decoding='async';full.fetchPriority='low';
+    full.onload=async()=>{try{await full.decode()}catch{return}if(!disposed&&img.isConnected)img.src=full.src};
+    full.src=img.dataset.slice+'-cover.jpg'
+   }
+   return
+  }
 
+  const strip=city.querySelector('.stationStrip');
+  const target=keys.indexOf(key)/(keys.length-1);
+  const origin=keys.includes(fromStop)?keys.indexOf(fromStop)/(keys.length-1):0;
+  city.style.setProperty('--stop',target);
+  if(!reduced){
+   const timing={duration:820,easing:'cubic-bezier(.24,.75,.16,1)'};
+   strip.querySelector('.alongTrack').animate?.([{transform:'scaleX('+origin+')'},{transform:'scaleX('+target+')'}],timing);
+   strip.querySelector('.alongRunner').animate?.([{transform:'translateX('+origin*100+'%)'},{transform:'translateX('+target*100+'%)'}],timing);
+   if(priorPhoto&&key!==fromStop){
+    const out=new Image();out.src=priorPhoto;out.alt='';out.className='departing';
+    city.querySelector('.cityImages').appendChild(out);
+    const fade=out.animate?.([{opacity:1},{opacity:0}],{duration:620,easing:'ease-in-out'});
+    if(fade)fade.onfinish=()=>out.remove();else out.remove()
+   }
+  }
   for(let img of deck.querySelectorAll('[data-img]')){
    let active=img.dataset.img===key;
    if(active&&!img.src){
@@ -6625,10 +6779,11 @@ function mountHome(){
   }
   $('where').innerHTML='<b>1 <i></i> '+st.code+'</b>'+st.stop+'站　·　'+st.area;
   $('destination').textContent=st.name;
-  $('ask').textContent=key==='xiguan'?'如果坐过一站，我们会错过什么？':stopHooks[key];
+  $('ask').textContent=stopHooks[key];
   skip.querySelector('span').textContent='跟黄车去'+st.stop;
+  const detail=deck.querySelector('.streetAccess');detail.href=key+'.html';detail.innerHTML='读民生故事 '+arrow;
   $('stationCredit').href=key+'.html#credits';$('stationCredit').textContent=st.author+' · '+st.licence;
-  if(!reduced&&city.inert===false)deck.querySelector('.sayWhere').animate?.([{opacity:.65,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
+  if(!reduced&&(fromStop||city.inert===false))deck.querySelector('.sayWhere').animate?.([{opacity:.65,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
   
  }
  const endLocation=()=>Math.max(0,journey.offsetHeight-platform.clientHeight-$('runway').offsetHeight);
@@ -6669,7 +6824,7 @@ function mountHome(){
    setCount(step);lastStep=step
   }
   unit.style.setProperty('--portion',((4+11*k)/15).toFixed(4));
-  city.style.setProperty('--show',smooth(.864,.992,p).toFixed(4));
+  city.style.setProperty('--show',smooth(.864,.992,p).toFixed(4));city.style.setProperty('--toward',smooth(.825,.994,p).toFixed(4));
   city.style.setProperty('--zoom',(1.128-.128*smooth(.72,1,p)).toFixed(4));setInert(city,p<.92||routeStory.within);
   $('trainLayer').style.visibility=p>=.993?'hidden':'visible';
   $('trainLayer').style.opacity=studio.failed?String(1-smooth(.64,.8,p)):'1';
@@ -6692,7 +6847,7 @@ function mountHome(){
   else{focusAtArrival=true;window.scrollTo({top:endLocation()+1,behavior:'smooth'})}
  };
  $('toTop').onclick=backUp;
- if(place===selected){
+ if((place===selected&&selected!=='overview')||location.hash==='#overview'){
    requestAnimationFrame(()=>{if(disposed||window.scrollY>1||history.state?.journeyY)return;
     if(reduced)city.scrollIntoView({block:'start'});else{
      scrollTo(0,endLocation()+1);
@@ -6751,7 +6906,7 @@ function about(){
  '<div class="takes" aria-label="黄车模型的三个镜头">'+[0,3,7].map((i,n)=>'<figure><img src="cabin-'+i+'.webp" alt="列车建模过程中的镜头"><figcaption>'+['车头','车身','车门'][n]+'</figcaption></figure>').join('')+'</div>'+
  '<div class="made"><h2>一列黄车，怎么开进网页？</h2><p>我们用 Blender 搭出列车外观，把镜头从车头移到门边，渲染成 121 帧画面。你往下滑，镜头就往前走。进入车厢后，Three.js 实时绘制座椅、站名牌和正在打开的车门。</p>'+
  (roles.length?'<h2>小组成员</h2><dl>'+roles.map(([role,person])=>'<dt>'+textNode(role)+'</dt><dd>'+textNode(person)+'</dd>').join('')+'</dl>':'')+
- '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#streets">四站民生 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
+ '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#streets">民生 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
 }
 // Original vector plates for the six stops. All coordinates are local to the medallion.
 function plate6(id){
@@ -6862,7 +7017,7 @@ function walkTip(id,kind){
 }
 function walkPage(){
  return `<section class="districts" id="districts" aria-label="六站漫游">
-  <nav class="sixLine" aria-label="六座可以出站的游戏车站">
+  <nav class="sixLine" aria-label="六座可以出站的游戏车站"><span class="walkRail" aria-hidden="true"></span>
    ${sixKeys.map(k=>'<button data-site="'+k+'"><i></i>'+stops6[k].name+'</button>').join('')}
   </nav>
   <div class="sixScene">
@@ -6886,7 +7041,7 @@ function walkPage(){
    <div class="walkNote">
     <p class="walkSmall">回看线索</p>
     <details id="fieldAnswer"><summary>翻开线索</summary><p id="walkBack"></p></details>
-    <div class="sixLinks"><a id="walkGuide"></a><a href="#streets">四站民生</a></div>
+    <div class="sixLinks"><a id="walkGuide"></a><a href="#streets">民生</a></div>
    </div>
    <div class="nextWalk"><button id="goNextSix"></button><a href="#ride" id="fullWalk">打开游戏首页</a></div>
   </div>
@@ -7220,7 +7375,7 @@ if(requested!==null)play()
 }
 
 let page='',tm;
-const sections=[['动画','films'],['游戏','game'],['纪实','doc'],['四站民生','streets']];
+const sections=[['动画','films'],['游戏','game'],['纪实','doc'],['民生','streets']];
 function layout(){
  const former=$('topnav')?.querySelector('[aria-current]');const previous=former?.getBoundingClientRect();
  const active=({intro:'films',film:'films',detour:'films',ride:'game',streets:'streets',documentary:'doc'})[page]||page;
@@ -7260,8 +7415,8 @@ function streets(){
    <div class="storyWords"><h2>${s.name}</h2><p>${questions[k]}</p></div>
    <span class="readNext" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
   </a></div>`).join('');
- return `<section class="neighborhoods" aria-label="四站民生">
- <div class="districtTop"><div><p class="streetRoute"><b>1</b> 广州地铁 1 号线</p><h1>四站民生</h1></div>
+ return `<section class="neighborhoods" aria-label="民生">
+ <div class="districtTop"><div><p class="streetRoute"><b>1</b> 广州地铁 1 号线</p><h1>民生</h1></div>
  <p class="streetLead">走出地铁，看看广州人怎么过日子。</p></div>
  <div class="districtTracks">${stories}</div>
  <div class="streetFoot"><span>实景摄影署名与资料来源见各篇文末。</span><a href="#game">去六站漫游 ${arrow}</a></div>
@@ -7279,6 +7434,9 @@ function rememberY(){
  try{history.replaceState({...history.state,journeyY:window.scrollY,journeyPoint:journeyPoint(),journeyWidth:innerWidth},'')}catch{}
 }
 function render(fromHistory){
+const oldStrip=document.querySelector('#city .stationStrip');
+const fromStop=oldStrip?.querySelector('[aria-current]')?.getAttribute('href')?.slice(7);
+const priorPhoto=fromStop?document.querySelector('#city img.featured')?.src:null;
 clearInterface();leaveExperience();leaveWalk();
 
 if($('modal').open)$('modal').close();
@@ -7294,10 +7452,11 @@ const redirected=({archive:'doc',finish:'home',write:'home',ticket:'home',collec
 if(typeof redirected==='string'&&page!==redirected){
  page=redirected;history.replaceState(null,'','#'+page)
 }
+if(page==='overview')page='home';
 const pages={home,film:movie,detour:movie,doc:reportage,documentary:movie,game,ride:game,streets,films,about};
 if(page.startsWith('along-')&&Object.prototype.hasOwnProperty.call(guidePlaces,page.slice(6)))page='home';
 if(!Object.prototype.hasOwnProperty.call(pages,page))page='home';
-document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':page==='streets'?'四站民生｜下一站，广州':'下一站，广州｜地铁 1 号线';
+document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':page==='streets'?'民生｜下一站，广州':'下一站，广州｜地铁 1 号线';
 document.body.dataset.section=page;
 document.body.classList.toggle('isHome',page==='home');
 document.body.classList.toggle('isSix',page==='game');
@@ -7309,7 +7468,7 @@ if(pageName[page])document.title=pageName[page]+'｜下一站，广州';
 layout();$('app').innerHTML=pages[page]();
 let resumeY=page==='home'&&(fromHistory||performance.getEntriesByType('navigation')[0]?.type==='back_forward')?Number(history.state?.journeyY)||0:0;
 if(page==='home'){
- scrollTo(0,resumeY);mountHome();
+ scrollTo(0,resumeY);mountHome(fromStop,priorPhoto);
  if(resumeY&&history.state?.journeyPoint&&history.state.journeyWidth!==innerWidth){
   resumeY=pointY(history.state.journeyPoint);
   scrollTo(0,resumeY);
@@ -7339,7 +7498,7 @@ if(target.tagName==='A'){
  if($('modal').open)$('modal').close();
  if(page==='streets'&&target.getAttribute('href')==='#streets'){e.preventDefault();scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'});return}
   if(page==='game'&&target.getAttribute('href')==='#game'){e.preventDefault();scrollTo(0,0);return}
- if(target.getAttribute('href')==='#home'&&page==='home'&&!location.hash.startsWith('#along-')){e.preventDefault();window.scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'})}
+ if(target.getAttribute('href')==='#home'&&page==='home'&&!location.hash.startsWith('#along-')&&location.hash!=='#overview'){e.preventDefault();window.scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'})}
  return
 }
 let action=target.dataset.do;if(!action)return;
