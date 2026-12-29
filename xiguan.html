@@ -234,6 +234,37 @@ article .sealbox,article .localFilm{border-radius:16px}
 }
 }
 
+/* XiGuan interactive side plate. */
+#tanglong{scroll-margin-top:calc(var(--nav,60px) + 22px);display:grid;grid-template-columns:1.16fr 1fr;gap:clamp(14px,2vw,30px);align-items:center;position:relative;overflow:hidden;margin:28px 0 34px;padding:clamp(18px,2vw,32px);isolation:isolate;border-radius:16px;color:#fffaf3;background:radial-gradient(ellipse at 23% 50%,#58391e 0,transparent 56%),#1c1511}
+#tanglong .gateArt{display:block;cursor:grab;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;padding:0;border:0;background:none;width:100%;max-width:370px;justify-self:center;-webkit-tap-highlight-color:transparent}
+#tanglong .gateArt:active{cursor:grabbing}
+#tanglong svg.artefact{stroke:none;fill:none;overflow:visible;max-width:none;height:auto;width:100%;display:block;filter:drop-shadow(0 15px 14px #0006)}
+#tanglong .grating{transform-box:view-box;transform:translateX(calc(-296px * var(--open,0)));transition:transform .84s cubic-bezier(.21,.86,.18,1)}
+#tanglong.moving .grating{transition:none}
+#tanglong .wind{opacity:0;transition:opacity .5s}
+#tanglong.breeze .wind{opacity:.88}
+#tanglong .wind path{stroke-dasharray:.21 .79}
+#tanglong.breeze .wind path{animation:windFlow 2.2s linear 2}
+#tanglong .wind path:nth-child(2){stroke-dashoffset:-.38}
+#tanglong .wind path:nth-child(3){stroke-dashoffset:-.7}
+@keyframes windFlow{to{stroke-dashoffset:-2}}
+#tanglong .gateText{padding:10px 0}
+#tanglong .gateText>span{font-size:13px;color:#edc48b;letter-spacing:.1em}
+#tanglong .gateText h3{font-weight:650;font-size:clamp(24px,2.3vw,33px);margin:10px 0;line-height:1.22;color:inherit;letter-spacing:-.02em}
+#tanglong .gateText p{font-size:15px;line-height:1.72;margin:0 0 18px;text-align:left;color:#e6d6c3;letter-spacing:0;min-height:5.16em}
+#tanglong .gateAction{padding:11px 19px;background:#ffe0ab;border:none;border-radius:28px;font-size:15px;color:#2d1a0e;line-height:1.4;min-height:44px;font-weight:620;cursor:pointer}
+#tanglong button:focus-visible{outline:3px solid #ffce76;outline-offset:4px}
+@media(max-width:640px){
+ #tanglong{grid-template-columns:minmax(0,1fr);gap:6px;padding:20px 20px 23px;background:radial-gradient(ellipse at 50% 29%,#5d3d22,transparent 55%),#1c1511}
+ #tanglong .gateArt{max-width:min(76%,34svh,300px)}
+ #tanglong .gateText{padding:0}
+ #tanglong .gateText h3{font-size:clamp(22px,6.35vw,34px)}
+ #tanglong .gateText p{min-height:3.44em}
+}
+@media(prefers-reduced-motion:reduce){#tanglong .grating,#tanglong .wind{transition:none}#tanglong.breeze .wind path{animation:none}}
+@media print{#tanglong{display:none}}
+.xiguan .shortWatch+.shortWatch{margin-inline-start:1.35em}
+@media(max-width:390px){.xiguan .shortWatch+.shortWatch{margin-inline-start:12px}}
 </style></head>
 <body class="xiguan" id="top">
 <header><div class="wrap head">
@@ -247,7 +278,32 @@ article .sealbox,article .localFilm{border-radius:16px}
 <div class="infoline"><a href="#metro"><span class="line line1">1</span><span class="line line8">8</span><span>号线换乘</span></a><a href="#walk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>建议留 2–3 小时</a></div></div></div>
 <a class="viewphoto" aria-label="查看封面大图，陈氏书院正面，门外可见屋脊上的彩色装饰" data-full href="xiguan-cover.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="m3 17 5-4 3 2 4-5 6 6"/></svg> 2025 · Shujianyang</a></div>
 <div class="navigator"><div class="wrap subnav"><a class="top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg>西关</a><a class="switchback" href="index.html#streets" aria-label="返回选街区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg></a><nav aria-label="本文目录"><a href="#about"><small>01</small>街区来历</a><a href="#life"><small>02</small>街坊日常</a><a href="#metro"><small>03</small>地铁故事</a><a href="#walk"><small>04</small>出站走法</a><a href="#sources"><small>05</small>出处</a></nav><a class="backdir" href="index.html#streets">换一站 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><div id="progress"></div></div>
-<div class="wrap grid"><article><p class="intro">陈家祠的牌匾上，为什么写着「陈氏书院」？西关人家的大门，又为什么要分三层开？推开这两道门，看看旧广州怎样接待远客、安顿一家人。</p><a class="shortWatch" href="#watch">▶　看动画里的西关　↓</a><p class="mobileExit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 陈家祠站 · E 口近书院，D 口往广场</p><section class="part" id="about"><div class="section-id">01<i></i>街区来历</div><h2>城西的商路，门里的家乡</h2><h3>西关究竟指哪里？</h3><p>西关是老广州人对城西一带的称呼。今天从陈家祠站出来，只到了它的一处入口。向西南走到逢源、宝华路和多宝路一带，街巷里能找到清末商人盖大屋的痕迹。往珠江方向看，白鹅潭曾是船运的重要节点。做买卖的人在这里落脚，商铺的街面背后，渐渐长出了讲究起居的深宅。<sup><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><h3>外县人进省城，住在哪里？</h3><p>陈氏书院的筹建始于 1888 年。广东各地的陈姓宗族合资建了这座合族祠。族中子弟进广州赶考、等候任职或办事，可以在这里暂住。想象一下，带着行李走完一段陌生的路，门匾上的一个「陈」字，便能告诉来客该往哪里落脚。<sup><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a></sup></p><h3>抬头，再往里走</h3><p>书院由十九座大小建筑组成，廊子把一座座厅堂接在一起，走着走着，天井又把光送进来。先退到广场看屋脊上成组的人物，再走近看砖墙上的浅深层次，最后找一扇有木雕的门。看完一圈，就能分辨出装饰如何跟着材料和观看距离变化。<sup><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a></sup></p></section><section class="part" id="life"><div class="section-id">02<i></i>街坊日常</div><h2>过了三道门，风还进得来</h2><h3>一道门，三种开法</h3><p>西关大屋门口的「三件头」各有分工。临街的脚门约有大门一半高，折起来方便招呼人。中间的趟栊用一排硬圆木做成，横着推拉，常用十三、十五或十七根。第三道才是厚重的大门，屋里无人时可以关实。天气热的时候，横木拦住了脚步，光线和穿堂风却照样进屋。<sup><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><h3>到哪里看一家人的日子？</h3><p>荔湾博物馆的西关民俗馆用复建的大屋陈列旧式家居。可以把目光从正厅移到偏厅和饭厅，看看待客的桌椅与家人吃饭的地方如何分开。这里展示的是一种有条件建大宅的家庭生活，沿街更小的住宅也同样属于西关。<sup><a href="#ref-3" aria-label="来源 3，荔湾区政府">[3]</a><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><h3>在榕树下听一段「大戏」</h3><p>荔枝湾涌有一段曾被盖在地下，广州筹办亚运会时重新打开了水面。沿龙津西路走到荔湾湖公园，临水的大戏台把粤剧粤曲带到了街坊日常散步的地方。有人专程来等戏，也有人走到榕树下才停步。没赶上公演，看看水面、戏台和树荫的距离，也能明白观众为什么愿意在这里坐上一下午。<sup><a href="#ref-4" aria-label="来源 4，广州市水务局">[4]</a><a href="#ref-5" aria-label="来源 5，广州日报">[5]</a></sup></p></section><section class="part" id="metro"><div class="section-id">03<i></i>地铁故事</div><h2>站厅里藏着岭南庭院</h2><div class="localFilm" id="watch"><div class="localText"><small>陈家祠站 · 沿线一瞥</small><h3>黄线上的西关，长什么样？</h3><p>先看动画把陈家祠标在哪里，再对照下方的站厅实景，看看祠堂的细节怎样走进地铁。</p></div>
+<div class="wrap grid"><article><p class="intro">陈家祠的牌匾上，为什么写着「陈氏书院」？西关人家的大门，又为什么要分三层开？推开这两道门，看看旧广州怎样接待远客、安顿一家人。</p><a class="shortWatch" href="#watch">▶　看动画里的西关　↓</a><a href="#tanglong" class="shortWatch">推开趟栊门　↓</a><p class="mobileExit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 陈家祠站 · E 口近书院，D 口往广场</p><section class="part" id="about"><div class="section-id">01<i></i>街区来历</div><h2>城西的商路，门里的家乡</h2><h3>西关究竟指哪里？</h3><p>西关是老广州人对城西一带的称呼。今天从陈家祠站出来，只到了它的一处入口。向西南走到逢源、宝华路和多宝路一带，街巷里能找到清末商人盖大屋的痕迹。往珠江方向看，白鹅潭曾是船运的重要节点。做买卖的人在这里落脚，商铺的街面背后，渐渐长出了讲究起居的深宅。<sup><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><h3>外县人进省城，住在哪里？</h3><p>陈氏书院的筹建始于 1888 年。广东各地的陈姓宗族合资建了这座合族祠。族中子弟进广州赶考、等候任职或办事，可以在这里暂住。想象一下，带着行李走完一段陌生的路，门匾上的一个「陈」字，便能告诉来客该往哪里落脚。<sup><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a></sup></p><h3>抬头，再往里走</h3><p>书院由十九座大小建筑组成，廊子把一座座厅堂接在一起，走着走着，天井又把光送进来。先退到广场看屋脊上成组的人物，再走近看砖墙上的浅深层次，最后找一扇有木雕的门。看完一圈，就能分辨出装饰如何跟着材料和观看距离变化。<sup><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a></sup></p></section><section class="part" id="life"><div class="section-id">02<i></i>街坊日常</div><h2>过了三道门，风还进得来</h2><h3>一道门，三种开法</h3><p>西关大屋门口的「三件头」各有分工。临街的脚门约有大门一半高，折起来方便招呼人。中间的趟栊用一排硬圆木做成，横着推拉，常用十三、十五或十七根。第三道才是厚重的大门，屋里无人时可以关实。天气热的时候，横木拦住了脚步，光线和穿堂风却照样进屋。<sup><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><div id="tanglong" role="group" aria-labelledby="gateTitle">
+  <button class="gateArt" type="button" aria-label="推开趟栊" aria-pressed="false"><svg class="artefact" role="img" aria-label="西关大屋的趟栊门示意" viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg"><defs>
+  <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#ffe0a6"/><stop offset=".3" stop-color="#ad7542"/><stop offset=".68" stop-color="#60341c"/><stop offset="1" stop-color="#321c13"/></linearGradient>
+  <linearGradient id="wood"><stop stop-color="#583523"/><stop offset=".26" stop-color="#c78b56"/><stop offset=".5" stop-color="#865332"/><stop offset=".94" stop-color="#372014"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dc793b"/><stop offset=".48" stop-color="#ffcf83"/><stop offset="1" stop-color="#704327"/></linearGradient>
+  <linearGradient id="leaf"><stop stop-color="#304934"/><stop offset=".55" stop-color="#89a852"/><stop offset="1" stop-color="#d5d987"/></linearGradient>
+  <radialGradient id="plate"><stop stop-color="#f0d9a3"/><stop offset=".73" stop-color="#fbecd4"/><stop offset=".86" stop-color="#bcb08e"/><stop offset=".98" stop-color="#ffffe3"/><stop offset="1" stop-color="#cc9658"/></radialGradient>
+  <clipPath id="doorHole"><path d="M118 70h344v371H118z"/></clipPath></defs><g clip-path="url(#doorHole)"><path d="M90 56h384v385H90z" fill="url(#sky)"/>
+  <circle cx="340" cy="198" r="55" fill="#ffe8ab"/>
+  <g fill="#ac632f"><path d="M85 256h52l50-47 98 77h41l58-46 90 52v180H85z"/></g>
+  <path fill="#613419" d="M90 242q40 44 107-8 39 67 95 64l-15 8H90zM362 296q56-12 106-57v73H330z"/>
+  <path d="M123 302h346v140H123z" fill="#764223"/>
+  <path transform="translate(130 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(181 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(232 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(283 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(334 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(385 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/><path transform="translate(436 322)" d="M0 107V21a19 21 0 0 1 38 0v86z" fill="#341e16"/>
+  <rect x="102" y="301" width="380" height="7" rx="2" fill="url(#brass)"/><g class="grating"><rect x="115" y="90" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="112.7" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="135.4" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="158.1" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="180.8" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="203.5" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="226.2" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="248.9" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="271.6" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="294.29999999999995" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="317" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="339.7" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="362.4" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="385.09999999999997" width="349" height="14" rx="2" fill="url(#brass)"/><rect x="115" y="407.8" width="349" height="14" rx="2" fill="url(#brass)"/>
+  <rect x="119" y="75" width="14" height="366" fill="url(#wood)"/><rect x="147" y="75" width="14" height="366" fill="url(#wood)"/><rect x="405" y="75" width="14" height="366" fill="url(#wood)"/><rect x="438" y="75" width="14" height="366" fill="url(#wood)"/>
+  <rect x="400" y="213" height="63" width="23" rx="7" fill="#955628" stroke="#ffdd91"/><circle cx="411" cy="243" r="5" fill="#241711"/></g></g>
+  <rect x="54" y="70" width="55" height="365" fill="#382219" stroke="#d7a05e"/>
+  <rect x="60" y="80" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M81.5 91l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="60" y="165" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M81.5 176l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="60" y="250" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M81.5 261l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="60" y="335" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M81.5 346l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="451" y="70" width="55" height="365" fill="#382219" stroke="#d7a05e"/>
+  <rect x="457" y="80" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M478.5 91l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="457" y="165" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M478.5 176l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="457" y="250" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M478.5 261l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="457" y="335" width="43" height="72" fill="#160f0b" stroke="#906340"/><path d="M478.5 346l12 25-12 25-12-25z" fill="none" stroke="#b4844f"/><rect x="40" y="68" width="16" height="370" fill="url(#wood)"/><rect x="102" y="68" width="16" height="370" fill="url(#wood)"/><rect x="439" y="68" width="16" height="370" fill="url(#wood)"/><rect x="505" y="68" width="16" height="370" fill="url(#wood)"/>
+  <rect x="26" y="26" width="508" height="13" rx="2" fill="url(#brass)"/><rect x="37" y="69" width="486" height="15" rx="2" fill="url(#brass)"/><rect x="29" y="430" width="502" height="16" rx="2" fill="url(#brass)"/><rect x="18" y="446" width="524" height="9" rx="2" fill="url(#brass)"/>
+  <path transform="translate(127 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(161 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(195 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(229 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(263 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(297 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(331 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(365 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/><path transform="translate(399 56)" d="M0 0h8v-8h18V0h8v8h-8v8H8V8H0Z M10 4l7-8 7 8-7 8Z" stroke="#c49255" fill="none" stroke-width="1.6"/>
+  <g class="wind" stroke="#ffedc2" stroke-width="2" fill="none" stroke-linecap="round"><path pathLength="1" transform="translate(0 0)" d="M13 227C157 145 275 310 417 220Q475 180 534 195"/><path pathLength="1" transform="translate(0 32)" d="M13 227C157 145 275 310 417 220Q475 180 534 195"/><path pathLength="1" transform="translate(0 64)" d="M13 227C157 145 275 310 417 220Q475 180 534 195"/></g></svg>
+</button>
+  <div class="gateText"><span>西关大屋　/　第二道门</span><h3 id="gateTitle">门关上了，风呢？</h3>
+  <p aria-live="polite">向左拖动横木，看看趟栊怎样让人进出。再把门合上，看看风从哪里来。</p>
+  <button type="button" class="gateAction" aria-pressed="false">推开趟栊</button></div></div><h3>到哪里看一家人的日子？</h3><p>荔湾博物馆的西关民俗馆用复建的大屋陈列旧式家居。可以把目光从正厅移到偏厅和饭厅，看看待客的桌椅与家人吃饭的地方如何分开。这里展示的是一种有条件建大宅的家庭生活，沿街更小的住宅也同样属于西关。<sup><a href="#ref-3" aria-label="来源 3，荔湾区政府">[3]</a><a href="#ref-1" aria-label="来源 1，荔湾区政府">[1]</a></sup></p><h3>在榕树下听一段「大戏」</h3><p>荔枝湾涌有一段曾被盖在地下，广州筹办亚运会时重新打开了水面。沿龙津西路走到荔湾湖公园，临水的大戏台把粤剧粤曲带到了街坊日常散步的地方。有人专程来等戏，也有人走到榕树下才停步。没赶上公演，看看水面、戏台和树荫的距离，也能明白观众为什么愿意在这里坐上一下午。<sup><a href="#ref-4" aria-label="来源 4，广州市水务局">[4]</a><a href="#ref-5" aria-label="来源 5，广州日报">[5]</a></sup></p></section><section class="part" id="metro"><div class="section-id">03<i></i>地铁故事</div><h2>站厅里藏着岭南庭院</h2><div class="localFilm" id="watch"><div class="localText"><small>陈家祠站 · 沿线一瞥</small><h3>黄线上的西关，长什么样？</h3><p>先看动画把陈家祠标在哪里，再对照下方的站厅实景，看看祠堂的细节怎样走进地铁。</p></div>
  <div class="inlinePlayer"><video controls playsinline webkit-playsinline preload="none" poster="shot-xiguan.webp" aria-label="一条线读懂广州" src="line1-web.mp4"></video><button class="rollClip" aria-label="播放一条线读懂广州"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L19 12L8 19Z"/></svg></button></div>
  <div class="timeChoices"><button type="button" data-cue="45" data-until="49">看西关<span>00:45</span></button><button type="button" data-cue="45" data-until="57">连看三个街区<span>00:45</span></button><button type="button" data-cue="0" data-until="90">从头看<span>00:00</span></button></div>
  <div class="localMeta"><span role="status">无声动画 · 画面含字幕</span><a href="index.html#film">完整动画 ↗</a></div></div><figure class="scene"><a data-full href="xiguan-metro.jpg" aria-label="看大图，陈家祠站"><img src="xiguan-metro.jpg" loading="lazy" width="960" height="640" alt="陈家祠站 8 号线站厅。沿着吊顶和墙面，找找传统建筑留下的线索。"></a><figcaption><span>陈家祠站 8 号线站厅。沿着吊顶和墙面，找找传统建筑留下的线索。</span><a class="credit" href="#credits">2020 · Nissangeniss</a></figcaption></figure><h3>从一条黄线到两条线相遇</h3><p>1999 年，广州地铁 1 号线全线通车。到 2020 年 11 月 26 日，8 号线北延段开通，陈家祠站接入了另一条穿过老城的路线。今天从 1 号线换乘过去，不妨在 8 号线站厅多花半分钟。<sup><a href="#ref-6" aria-label="来源 6，广州市教育局收录">[6]</a><a href="#ref-7" aria-label="来源 7，广州日报">[7]</a><a href="#ref-8" aria-label="来源 8，广州地铁">[8]</a></sup></p><h3>古建的手艺能搬到地下吗？</h3><p>留意青砖、瓦面、假山和鱼池的意象。站厅设计把庭院里的假山变成能映出人影的镜面不锈钢，又用镂空铝板做天花。走到书院门前回头想一想，木匠在门上雕出层次，地铁设计师在头顶留出孔隙，处理的都是光怎样穿过一块材料。<sup><a href="#ref-7" aria-label="来源 7，广州日报">[7]</a><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a></sup></p><h3>同一座车站，三种出站方式</h3><p>想先看牌匾，可以从 E 口到书院入口。想后退几步，拍下完整屋面，D 口通往广场和中山七路。带婴儿车或大件行李的乘客，可以按站内直梯标识选择 F 口，经东广场前往书院。<sup><a href="#ref-8" aria-label="来源 8，广州地铁">[8]</a></sup></p><a class="window" href="index.html#game-CJC">游戏漫游 · 进陈氏书院，找凤凰木雕</a></section><section class="part" id="walk"><div class="section-id">04<i></i>出站走法</div><h2>从陈家祠站出发</h2><p>先看合族祠，再看民居，最后到水边歇脚。后两处相邻，从书院过去要另走一段，赶时间可以只逛书院。</p><ol class="walklist"><li id="location-1"><span class="node">1</span><div><h3>陈氏书院</h3><div class="addr">中山七路恩龙里 34 号</div><p>从陈家祠站 E 口出发。先看外墙和屋脊，若进馆，再沿廊找庭院、木门与砖雕。<sup><a href="#ref-2" aria-label="来源 2，广州市文化广电旅游局">[2]</a><a href="#ref-8" aria-label="来源 8，广州地铁">[8]</a></sup></p><a class="map" href="https://uri.amap.com/search?keyword=%E5%B9%BF%E4%B8%9C%E6%B0%91%E9%97%B4%E5%B7%A5%E8%89%BA%E5%8D%9A%E7%89%A9%E9%A6%86&amp;city=440100&amp;view=map&amp;src=GuangzhouLine1&amp;callnative=0" target="_blank" rel="noopener noreferrer">在高德地图查看<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></li><li id="location-2"><span class="node">2</span><div><h3>荔湾博物馆</h3><div class="addr">龙津西路逢源北街 84 号</div><p>把这里作为第二个地图目的地。到西关民俗馆对照脚门、趟栊和大门，别把沿途仍有人住的院子当作展厅。<sup><a href="#ref-9" aria-label="来源 9，荔湾区政府">[9]</a><a href="#ref-3" aria-label="来源 3，荔湾区政府">[3]</a></sup></p><a class="map" href="https://uri.amap.com/search?keyword=%E8%8D%94%E6%B9%BE%E5%8D%9A%E7%89%A9%E9%A6%86&amp;city=440100&amp;view=map&amp;src=GuangzhouLine1&amp;callnative=0" target="_blank" rel="noopener noreferrer">在高德地图查看<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></li><li id="location-3"><span class="node">3</span><div><h3>荔枝湾大戏台</h3><div class="addr">龙津西路 155 号 · 荔湾湖公园内</div><p>回到龙津西路，顺着水岸找戏台。想听粤曲，出门前先查当日场次。没有演出时也适合沿涌散步。<sup><a href="#ref-5" aria-label="来源 5，广州日报">[5]</a></sup></p><a class="map" href="https://uri.amap.com/search?keyword=%E8%8D%94%E6%9E%9D%E6%B9%BE%E5%A4%A7%E6%88%8F%E5%8F%B0&amp;city=440100&amp;view=map&amp;src=GuangzhouLine1&amp;callnative=0" target="_blank" rel="noopener noreferrer">在高德地图查看<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></li></ol><div class="tip"><b>沿途提醒</b><p>想用照片做一组对照，可以各拍一处镂空细节。第一张在站厅，第二张在书院，第三张留给趟栊。</p></div><p class="notice">路线和停留时长为编辑建议，含参观时间。地图按地名搜索，开放安排、车站出口及临时管制以现场公告为准。</p></section><div class="sealbox"><div class="section-id"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg> 陈家祠站</div><h2>从西关再出发</h2><a class="tbutton" href="index.html#along-xiguan">跟黄车看这一站 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><section id="sources" class="part"><div class="section-id">05<i></i>出处</div><h2>资料与影像</h2>
@@ -339,4 +395,42 @@ if(m.showModal){
  buttons.forEach(b=>b.onclick=()=>watch(b));
  window.addEventListener('pagehide',()=>v.pause())
 })();
-</script></body></html>
+</script><script>// Use native buttons for taps and keys, with continuous horizontal drag on the illustration.
+(() => {
+ const el=document.getElementById('tanglong');
+ const panel=el.querySelector('.gateArt'),toggle=el.querySelector('.gateAction'),note=el.querySelector('p');
+
+ let open=false,grip=null,suppress=false,breezeTimer;
+ function slide(v){el.style.setProperty('--open',Math.min(1,Math.max(0,v)))}
+ function set(v){
+   open=v;el.classList.remove('moving');slide(v?1:0);
+   const label=v?'合上趟栊':'推开趟栊';
+   toggle.textContent=label;panel.setAttribute('aria-label',label);
+   for(const button of [toggle,panel])button.setAttribute('aria-pressed',String(v));
+   note.textContent=v?'横木收进墙边，门口就让出一条路。再合上它，留意风从哪里穿过。':'横木挡住了脚步，风却能穿过木条间的空隙，吹进西关大屋。';
+   clearTimeout(breezeTimer);el.classList.remove('breeze');
+   if(!v){requestAnimationFrame(()=>{if(!open)el.classList.add('breeze')});breezeTimer=setTimeout(()=>el.classList.remove('breeze'),4550)}
+ }
+ panel.onclick=e=>{if(suppress&&e.detail){suppress=false;return}set(!open)};
+ toggle.onclick=()=>set(!open);
+ panel.onpointerdown=e=>{
+   if(!e.isPrimary||e.button!==0)return;
+   suppress=false;grip={x:e.clientX,width:panel.clientWidth*296/560,dragged:false};
+   panel.setPointerCapture(e.pointerId)
+ };
+ panel.onpointermove=e=>{
+   if(!grip||!e.isPrimary)return;
+   const dx=grip.x-e.clientX;
+   if(!grip.dragged&&Math.abs(dx)<6)return;
+   grip.dragged=true;el.classList.add('moving');slide(Number(open)+dx/grip.width)
+ };
+ panel.onpointerup=e=>{
+   if(!grip||!e.isPrimary)return;
+   const {x,width,dragged}=grip;grip=null;
+   if(dragged){suppress=true;set(Math.abs(x-e.clientX)>width*.22?x>e.clientX:open)}
+ };
+ panel.onpointercancel=panel.onlostpointercapture=()=>{
+   if(grip){grip=null;el.classList.remove('moving');slide(Number(open))}
+ };
+ el.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();set(e.key==='ArrowLeft')}}
+})();</script></body></html>
