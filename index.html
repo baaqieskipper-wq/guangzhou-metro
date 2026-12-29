@@ -1455,6 +1455,159 @@ body.isHome #experience.express{--moving:354svh}
 @media(max-width:760px){#routeHandoff em{font-size:13px}#routeHandoff b{height:17px;width:17px}#routeHandoff i{width:11vw}}
 
 #experience:not(.calm) .directRoute .changePass .passWords{opacity:var(--words,0)}
+
+/* A restrained glass surface belongs to controls, away from the film and the reading column. */
+body[data-section] header{background:linear-gradient(180deg,#080809e8,#050506ce);backdrop-filter:blur(17px) saturate(132%);-webkit-backdrop-filter:blur(17px) saturate(132%);box-shadow:inset 0 -1px #ffffff09}
+body[data-section] #header{height:var(--head);gap:10px}
+body[data-section] #topnav, #experience .seeStops,#experience .streetAccess,.districtStory .readNext,#experience #routeStage .rideScale,.isSix .dialect{
+ background:linear-gradient(145deg,#ffffff12,transparent 48%,#ffffff05),#2020238a;
+ box-shadow:inset 0 1px 0 #ffffff24,inset 1px 0 0 #ffffff10,inset -1px -1px 0 #ffffff12,0 4px 15px #0002;
+ border:1px solid #ffffff0f;
+ backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);
+ border-radius:60px
+}
+body[data-section] #topnav{position:relative;isolation:isolate;gap:2px;padding:3px;font-size:clamp(14px,1.05vw,16px);line-height:1.3;white-space:nowrap;letter-spacing:.035em}
+body[data-section] #topnav a{padding:0 clamp(15px,1.5vw,26px);min-height:34px;justify-content:center;color:#dfdfe4;border-radius:99px;outline-offset:1px}
+body[data-section] #topnav a:is(:hover,:focus-visible,[aria-current]){color:white}
+#topnav a[aria-current]:after{display:none}
+#topnav .navLens{position:absolute;top:3px;bottom:3px;left:0;pointer-events:none;border-radius:40px;border:1px solid #ffffff26;background:linear-gradient(130deg,#ffffff1c,transparent 46%,#ffffff09),#ffffff15;box-shadow:inset 0 .6px 1px #ffffff46,inset 0 -1px 1px #ffffff08,0 2px 9px #0003;opacity:0;z-index:-1}
+#topnav .navLens.on{transition:width .44s cubic-bezier(.2,.87,.16,1),transform .46s cubic-bezier(.2,.88,.23,1.04),opacity .21s ease}
+#experience .leadTitle h1{background:none;-webkit-text-fill-color:inherit}
+#experience .titleLetter{display:inline-block;color:#fff;background-image:linear-gradient(175deg,#fff 26%,#d1d1d7 94%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;vertical-align:top}
+#experience .titleLetter.pauseGlyph{letter-spacing:0;margin-right:-.305em}
+#experience .welcomeActions{gap:14px}
+#experience .seeStops,#experience .streetAccess{display:inline-flex;align-items:center;justify-content:center;gap:.4em;padding:.83em 1.42em;font-weight:500;color:#f6f6f7;line-height:1.3;min-height:45px;cursor:pointer;white-space:nowrap}
+#experience .seeStops svg,#experience .streetAccess svg{width:1.08em;height:1.08em;fill:none;stroke:currentColor;stroke-width:1.7;transition:transform .45s cubic-bezier(.17,.74,.21,1)}
+#experience .streetAccess{font-size:clamp(14px,1.13vw,18px);background-color:#10101578}
+#experience .goExplore{gap:14px;display:flex;align-items:center}
+#experience #railDetail{min-height:1.7em;line-height:1.65;font-size:clamp(14px,1.28vw,18px);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}
+.countStops{display:inline-block;min-width:1.32em;color:#ffda64;line-height:1.2;font-weight:650;font-variant-numeric:tabular-nums}
+#experience #routeStage .rideScale{padding:3px 6px;gap:0;background-color:#18181ac9}
+#experience #routeStage .rideScale button{min-height:36px;min-width:clamp(66px,5.3vw,92px);padding:0 .9em;border-radius:30px;transition:color .28s}
+#experience #routeStage .rideScale button:after{bottom:4px;height:2px;left:39%;right:39%;background:var(--gold)}
+#experience #routeStage .rideScale button[aria-current=step]{color:#fff4ce}
+.isSix .dialect{position:relative;isolation:isolate}
+.isSix .dialect .voiceLens{position:absolute;inset:3px auto 3px 0;pointer-events:none;z-index:-1;background:#f6f6f8;border-radius:25px;box-shadow:0 1px 6px #0004;transition:transform .36s cubic-bezier(.22,.95,.18,1.04),width .35s ease}
+.isSix .dialect button[aria-pressed=true],.isSix .dialect button[aria-pressed=true]:hover{background:none}
+.isSix .dialect button{transition:color .3s ease}
+body[data-section] :is(.primary,.stationBtn,.cleanLight,.playStart,.streetAccess,.seeStops,.sixPlay,#sixPlay,.realPhotos button,.rollClip,.filmTile>div){transition:transform .35s cubic-bezier(.2,.82,.22,1),background-color .3s ease,box-shadow .35s ease}
+body[data-section] :is(.primary,.stationBtn,.cleanLight,.playStart,.streetAccess,.seeStops,.sixPlay,#sixPlay,.realPhotos button,.rollClip):active{transform:scale(.965)}
+#experience .playStart,#experience .cleanLight,.isSix #platformWalk{box-shadow:inset 0 1px 1px white,0 4px 19px #0003}
+body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-section] .realPhotos button{outline:1px solid #ffffff19;outline-offset:-1px}
+#app .filmTile>div span{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px #ffffff30,inset 0 0 0 1px #ffffff25}
+#app .neighborhoods{width:min(89.6vw,1430px);max-width:none;margin:auto;min-height:calc(100svh - var(--head));padding-block:clamp(30px,6vh,94px) 30px;color:#f8f8fa}
+.districtTop{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(25px,4.8vh,62px)}
+#app .neighborhoods h1{font-size:clamp(50px,min(5.5vw,8.5svh),92px);font-weight:670;letter-spacing:-.025em;line-height:1.1;margin:0}
+.streetRoute,.streetLead,.districtStory p{margin:0}
+.streetRoute{display:flex;align-items:center;gap:.8em;margin:0 0 17px;color:#c8c8cd;font-size:clamp(13px,1.1vw,17px);letter-spacing:.055em}
+.streetRoute b{display:grid;place-items:center;border-radius:100%;background:#ffd049;color:#211708;font:650 .9em/1 Arial;width:1.52em;height:1.52em}
+.streetLead{color:#c4c4c9;font-size:clamp(16px,1.45vw,23px);line-height:1.52;margin:0 0 5px}
+.districtTracks{display:grid;grid-template-columns:var(--columns,1fr 1fr 1fr 1fr);gap:clamp(14px,1.35vw,25px);transition:grid-template-columns .68s cubic-bezier(.19,.81,.15,1)}
+.districtCardWrap{min-width:0}
+#app a.districtStory{display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;width:100%;background:#141416;min-height:clamp(364px,55vh,660px);height:100%;border-radius:20px;padding:clamp(19px,1.75vw,31px);color:#fff;box-shadow:0 8px 21px #0003}
+.districtStory img,.districtStory:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;background-size:cover;background-position:center}
+.districtStory img{transition:transform .85s cubic-bezier(.19,.81,.15,1)}
+.districtStory:before{content:'';z-index:-1;background:linear-gradient(0deg,#040405f5,#06060991 27%,#0001 58%,#0005);border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff18}
+.districtStory .address{position:absolute;top:20px;left:19px;display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.16;background:#0d0e10a1;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;padding:7px 13px 7px 8px;border-radius:40px;box-shadow:inset 0 1px #ffffff38,inset 0 0 0 1px #ffffff18}
+.districtStory .address span{display:inline-grid;place-items:center;font:650 12px/1 system-ui,sans-serif;letter-spacing:0;width:24px;height:24px;background:#ffd04b;color:#17150f;border-radius:50%}
+.districtStory .readNext{position:absolute;top:20px;right:19px;width:38px;height:38px;display:grid;place-items:center;color:#fff}
+.districtStory svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;transition:transform .4s ease}
+#app .storyWords h2{font-weight:625;font-size:clamp(32px,3.3vw,54px);letter-spacing:-.02em;margin:0 0 .36em;line-height:1.15}
+#app .storyWords p{font-size:clamp(14px,1.12vw,18px);line-height:1.65;color:#e6e6e9;min-height:3.3em;max-width:14em;text-wrap:balance}
+.streetFoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;font-size:13px;color:#a7a7ae}
+.streetFoot a{display:inline-flex;align-items:center;gap:4px;color:#eee;font-size:15px;white-space:nowrap;min-height:40px}
+.streetFoot svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7}
+@media(hover:hover) and (pointer:fine){
+ #experience :is(.streetAccess,.seeStops):hover{background-color:#36363ab5;color:#fff}
+ #experience :is(.streetAccess,.seeStops):hover svg{transform:translateX(3px)}
+ .districtStory:is(:hover,:focus-visible) .readNext svg{transform:translate(2px,-2px)}
+ .districtStory:is(:hover,:focus-visible) img{transform:scale(1.045)}
+ .streetFoot a:hover{color:#ffce45}
+}
+@media(max-width:1000px){
+ #app .neighborhoods{width:88vw;padding-top:36px}
+ .districtTracks{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ #app a.districtStory{min-height:clamp(275px,33vh,405px)}
+ .streetLead{font-size:16px}
+ .districtStory .readNext{width:34px;height:34px}
+ #app .storyWords p{min-height:0;max-width:100%}
+}
+@media(max-width:760px){
+ body[data-section] #topnav{gap:0;padding:3px;font-size:13px}
+ body[data-section] #topnav a{padding:0 12px;min-height:32px;letter-spacing:0}
+ #experience .goExplore{gap:11px}
+ #experience .welcomeActions{gap:12px}
+ #experience .seeStops,#experience .streetAccess{padding:0 1.23em;min-height:44px}
+ #experience #routeStage .rideScale button{min-height:34px;min-width:62px}
+ #app .neighborhoods{width:89.6vw;padding-top:27px}
+ .districtTop{display:block;margin-bottom:21px}
+ #app .neighborhoods h1{font-size:clamp(38px,9vw,52px);letter-spacing:-.025em}
+ .streetRoute{margin:0 0 11px;font-size:12px}
+ .streetLead{font-size:14px;margin:8px 0 0}
+ .streetFoot{margin-top:12px;font-size:11px}
+ .streetFoot a{font-size:13px}
+ .districtStory .address{top:15px;left:15px;font-size:13px}
+ .districtStory .readNext{top:15px;right:15px}
+}
+@media(max-width:610px){
+ .districtTracks{grid-template-columns:1fr;gap:12px}
+ #app a.districtStory{padding:17px 19px;min-height:clamp(145px,17.8svh,200px);border-radius:15px}
+ .districtStory:before{background:linear-gradient(90deg,#040405c9 0%,#05060a57 72%,#0c101421),linear-gradient(0deg,#0006,transparent 90%)}
+ .districtStory .address{position:absolute;top:16px;left:19px;box-shadow:none;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;font-size:13px;gap:7px}
+ .districtStory .address span{width:21px;height:21px;font-size:11px}
+ .districtStory .readNext{right:16px;top:15px;width:32px;height:32px}
+ #app .storyWords h2{font-size:30px;margin-bottom:.2em}
+ #app .storyWords p{font-size:14px;line-height:1.42}
+ .districtCardWrap:nth-child(1) img{object-position:center 60%}
+ .districtCardWrap:nth-child(2) img{object-position:center 45%}
+ .districtCardWrap:nth-child(3) img{object-position:center 57%}
+ .districtCardWrap:nth-child(4) img{object-position:center 45%}
+}
+@media(max-width:383px){
+ body[data-section] #header{padding-inline:4%;gap:5px}
+ body[data-section] #topnav a{padding-inline:9px}
+ #experience .welcomeActions{gap:10px}
+ #experience .seeStops{padding-inline:1.05em}
+}
+@media(max-width:344px){
+ body[data-section] #topnav a{padding:0 7px;font-size:12px}
+ body[data-section] #header .logo b{font-size:14px}
+ .streetFoot span{max-width:13em}
+ #app .storyWords p{font-size:13px}
+ #experience .streetAccess{font-size:13px;padding:0 1em}
+}
+@media(max-height:640px) and (orientation:landscape){
+ body[data-section] #topnav a{padding:0 14px;min-height:28px;font-size:13px}
+ #experience .seeStops,#experience .streetAccess{min-height:35px;padding:.45em 1.25em}
+ #experience #routeStage .rideScale button{min-height:27px}
+ #experience #routeStage .rideScale button:after{bottom:1px}
+}
+@media(prefers-reduced-motion:reduce){
+ #topnav .navLens,#app .districtStory img,#app .districtTracks,#app .districtStory svg,.isSix .voiceLens,body[data-section] :is(button,a){transition:none!important}
+}
+#app a.districtStory{justify-content:flex-start;text-align:left}
+#app .storyWords{width:100%;text-shadow:0 2px 12px #0009}
+#app .storyWords p{text-wrap:pretty}
+#app .districtStory:focus-visible{outline:2px solid #ffd04b;outline-offset:4px}
+@media(max-width:610px){
+ .districtStory:before{background:linear-gradient(90deg,#040405c9 0%,#05060a4f 74%,#0c101418),linear-gradient(0deg,#0008,transparent 88%)}
+}
+@media(max-width:345px){
+ #experience #routeStage .rideScale button{min-width:54px;padding-inline:.65em}
+ #experience .goExplore{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ #topnav .navLens.on,#experience .seeStops svg,#experience .streetAccess svg{transition:none}
+}
+
+/* The reduced-motion journey is a normal document. Constrain the first-screen jump target. */
+#experience.calm #skipJourney{bottom:auto;top:calc(var(--screen) - 45px);height:38px}
+@media(min-width:1001px){
+ #app .storyWords p{text-wrap:balance}
+}
+@media(max-height:640px) and (orientation:landscape){
+ #experience.calm #skipJourney{top:calc(var(--screen) - 55px)}
+}
 </style>
 </head><body>
 <header><div id="header"></div></header>
@@ -1487,6 +1640,158 @@ body.isHome #experience.express{--moving:354svh}
 
 
 </script><script>
+/*!
+motion
+The MIT License (MIT)
+
+Copyright (c) 2024 [Motion](https://motion.dev) B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+motion-dom
+The MIT License (MIT)
+
+Copyright (c) 2024 [Motion](https://motion.dev) B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+motion-utils
+The MIT License (MIT)
+
+Copyright (c) 2024 [Motion](https://motion.dev) B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+framer-motion
+The MIT License (MIT)
+
+Copyright (c) 2018 Framer B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+number-flow
+MIT License
+
+Copyright (c) 2024 Maxwell Barvian
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+esm-env
+Copyright 2022 Benjamin McCann
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+bezier-easing
+Copyright (c) 2014 Gaëtan Renaudeau
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+*/
+try{(()=>{var $=class{constructor(t){this.stop=()=>{for(let o of this.animations)o.stop()};let e=new Set;for(let o of t)o&&e.add(o.grouped||o);this.animations=[...e]}get finished(){return Promise.all(this.animations.map(t=>t.finished))}getAll(t){return this.animations[0][t]}attachTimeline(t){let e=this.animations.map(o=>o.attachTimeline(t));return()=>{e.forEach((o,r)=>{o&&o(),this.animations[r].stop()})}}get time(){return this.getAll("time")}set time(t){for(let e of this.animations)e.time=t}get speed(){return this.getAll("speed")}set speed(t){for(let e of this.animations)e.speed=t}get state(){return this.getAll("state")}get startTime(){return this.getAll("startTime")}get duration(){return yt(this.animations,"duration")}get iterationDuration(){return yt(this.animations,"iterationDuration")}play(){for(let t of this.animations)t.play()}pause(){for(let t of this.animations)t.pause()}cancel(){for(let t of this.animations)t.cancel()}complete(){for(let t of this.animations)t.complete()}};function yt(i,t){let e=0;for(let o=0;o<i.length;o++){let r=i[o][t];r!==null&&r>e&&(e=r)}return e}var _=class extends ${then(t,e){return this.finished.finally(t).then(()=>{})}};var X={};function Y(i){let t;return()=>(t===void 0&&(t=i()),t)}var tt=i=>i;var w=i=>i*1e3,E=i=>i/1e3;var et=i=>Array.isArray(i)&&typeof i[0]=="number";var S={delta:0,timestamp:0,isProcessing:!1};var k;function qt(){k=void 0}var it={now:()=>(k===void 0&&it.set(S.isProcessing||X.useManualTiming?S.timestamp:performance.now()),k),set:i=>{k=i,queueMicrotask(qt)}};var N=i=>i.startsWith("--");function vt(i,t,e){N(t)?i.style.setProperty(t,e):i.style[t]=e}var bt=(i,t,e)=>i.animate(t,e);function wt(i,{repeat:t,repeatType:e="loop"},o,r=1){let n,s,a=0;for(let p=0;p<i.length;p++){let m=i[p];m!==null&&(a++||(n=m),s=m)}let l=r<0||t&&e!=="loop"&&t%2===1?0:a-1;return!l||o===void 0?l?s:n:o}var St=(i,t,e=10)=>{let o="",r=Math.max(Math.round(t/e),2);for(let n=0;n<r;n++)o+=Math.round(i(n/(r-1))*1e4)/1e4+", ";return`linear(${o.substring(0,o.length-2)})`};function Ht(i,t){return{kind:i,animation:t,timestamp:it.now(),frameTimestamp:S.timestamp,frameIsProcessing:S.isProcessing}}function Tt(i,t,e){let o=globalThis.__MOTION_INSPECT__;if(o)try{o({...Ht("animation-start",i),options:e?{...t,...e}:t})}catch{}}var B=class{constructor(){this.isResolved=!1}get finished(){return this._finished||(this._finished=this.isResolved?Promise.resolve():new Promise(t=>{this._resolve=t}))}updateFinished(){this._finished=this._resolve=void 0,this.isResolved=!1}notifyFinished(){this.isResolved=!0,this._resolve?.()}then(t,e){return this.finished.then(t,e)}};var _t={};function I(i,t){let e=Y(i);return()=>_t[t]??e()}var Et=I(()=>window.ScrollTimeline!==void 0,"scrollTimeline");function ot(i){for(let t=1;t<i.length;t++)i[t]??(i[t]=i[t-1])}var v=([i,t,e,o])=>`cubic-bezier(${i}, ${t}, ${e}, ${o})`;var rt={linear:"linear",ease:"ease",easeIn:"ease-in",easeOut:"ease-out",easeInOut:"ease-in-out",circIn:v([0,.65,.55,1]),circOut:v([.55,0,1,.45]),backIn:v([.31,.01,.66,-.59]),backOut:v([.33,1.53,.69,.99])};var L=I(()=>{try{document.createElement("div").animate({opacity:0},{easing:"linear(0, 1)"})}catch{return!1}return!0},"linearEasing");function nt(i,t){if(i)return typeof i=="function"?L()?St(i,t):"ease-out":et(i)?v(i):Array.isArray(i)?i.map(e=>nt(e,t)||rt.easeOut):rt[i]}function Vt(i,t,e,{delay:o=0,duration:r=300,repeat:n=0,repeatType:s,ease:a="easeOut",times:f}={},l){let p={[t]:e};f&&(p.offset=f);let m=nt(a,r);Array.isArray(m)&&(p.easing=m);let c={delay:o,duration:r,easing:Array.isArray(m)?"linear":m,fill:"both",iterations:n+1,direction:s==="reverse"?"alternate":"normal"};return l&&(c.pseudoElement=l),bt(i,p,c)}function At(i){return typeof i=="function"&&"applyToOptions"in i}function Mt({type:i,...t}){return At(i)&&L()?i.applyToOptions(t):(t.duration??(t.duration=300),t.ease??(t.ease="easeOut"),t)}var V=class extends B{constructor(t){if(super(),this.finishedTime=null,this.isStopped=!1,this.manualStartTime=null,!t)return;let{element:e,name:o,keyframes:r,pseudoElement:n,allowFlatten:s=!1,finalKeyframe:a,onComplete:f}=t;this.isPseudoElement=!!n,this.allowFlatten=s,this.options=t,typeof process<"u";let l=Mt(t);this.animation=Vt(e,o,r,l,n),l.autoplay===!1&&this.animation.pause(),this.animation.onfinish=this.onFinish=()=>{if(this.animation.onfinish=null,this.finishedTime=this.time,!n){let p=wt(r,this.options,a,this.speed);this.updateMotionValue?.(p),vt(e,o,p),this.animation.cancel()}f?.(),this.notifyFinished()},Tt(this,t,l)}play(){this.isStopped||(this.manualStartTime=null,this.animation.onfinish=this.onFinish,this.animation.play(),this.state==="finished"&&this.updateFinished())}pause(){this.animation.pause()}complete(){this.isStopped||(this.animation.onfinish=this.onFinish),this.animation.finish?.()}cancel(){this.animation.onfinish=null;try{this.animation.cancel()}catch{}}stop(){this.isStopped||(this.isStopped=!0,!(this.state==="idle"||this.finishedTime!==null)&&(this.updateMotionValue?this.updateMotionValue():this.commitStyles(),this.isPseudoElement||this.cancel()))}commitStyles(){let t=this.options?.element;!this.isPseudoElement&&t?.isConnected&&this.animation.commitStyles?.()}get duration(){let t=this.animation.effect?.getComputedTiming?.().duration||0;return E(Number(t))}get iterationDuration(){let{delay:t=0}=this.options||{};return this.duration+E(t)}get time(){return E(Number(this.animation.currentTime)||0)}set time(t){let e=this.finishedTime!==null;this.manualStartTime=null,this.finishedTime=null,this.animation.currentTime=w(t),e&&(this.animation.pause(),this.updateFinished())}get speed(){return this.animation.playbackRate}set speed(t){t<0&&(this.finishedTime=null),this.animation.playbackRate=t}get state(){return this.finishedTime!==null?"finished":this.animation.playState}get startTime(){return this.manualStartTime??Number(this.animation.startTime)}set startTime(t){this.manualStartTime=this.animation.startTime=t}attachTimeline({timeline:t,onAttach:e,observe:o}){return this.allowFlatten&&this.animation.effect?.updateTiming({easing:"linear"}),this.animation.onfinish=this.onFinish=null,t&&Et()?(this.animation.timeline=t,e?.(this.animation),tt):o(this)}};var Pt=new WeakMap,st=(i,t="")=>`${i}:${t}`;function at(i){let t=Pt.get(i);return t||(t=new Map,Pt.set(i,t)),t}function Ct(i,t){if(i?.inherit&&t){let{inherit:e,...o}=i;return{...t,...o}}return i}function lt(i,t){let e=i?.[t]??i?.default??i;return e!==i?Ct(e,i):e}var Rt=new Set(["borderWidth","borderTopWidth","borderRightWidth","borderBottomWidth","borderLeftWidth","borderRadius","borderTopLeftRadius","borderTopRightRadius","borderBottomRightRadius","borderBottomLeftRadius","width","maxWidth","height","maxHeight","top","right","bottom","left","inset","insetBlock","insetBlockStart","insetBlockEnd","insetInline","insetInlineStart","insetInlineEnd","padding","paddingTop","paddingRight","paddingBottom","paddingLeft","paddingBlock","paddingBlockStart","paddingBlockEnd","paddingInline","paddingInlineStart","paddingInlineEnd","margin","marginTop","marginRight","marginBottom","marginLeft","marginBlock","marginBlockStart","marginBlockEnd","marginInline","marginInlineStart","marginInlineEnd","fontSize","backgroundPositionX","backgroundPositionY"]);function pt(i,t){for(let e=0;e<i.length;e++)typeof i[e]=="number"&&Rt.has(t)&&(i[e]=i[e]+"px")}var Dt={};function mt(i,t,e){if(i==null)return[];if(i instanceof EventTarget)return[i];if(typeof i=="string"){let o=t?t.current:Dt.current?.root||document,r=e?.[i]??o.querySelectorAll(i);return r?Array.from(r):[]}return Array.from(i).filter(o=>o!=null)}function F(i,t){let e=window.getComputedStyle(i);return N(t)?e.getPropertyValue(t):e[t]}function $t(i,t,e,o){let r=[];return Zt(r,i,t,e,o),Jt(r)}function Zt(i,t,e,o,r){if(t==null)return;let n=mt(t,r),s=n.length;typeof process<"u";for(let a=0;a<s;a++){let f=n[a],l={...o};typeof l.delay=="function"&&(l.delay=l.delay(a,s));for(let p in e){let m=e[p];Array.isArray(m)||(m=[m]);let c={...lt(l,p)};c.duration&&(c.duration=w(c.duration)),c.delay&&(c.delay=w(c.delay));let h=at(f),T=st(p,c.pseudoElement||""),u=h.get(T);u&&u.stop(),i.push({map:h,key:T,unresolvedKeyframes:m,options:{...c,element:f,name:p,allowFlatten:!l.type&&!l.ease}})}}}function Jt(i){for(let e=0;e<i.length;e++){let{unresolvedKeyframes:o,options:r}=i[e],{element:n,name:s,pseudoElement:a}=r;!a&&o[0]===null&&(o[0]=F(n,s)),ot(o),pt(o,s),!a&&o.length<2&&o.unshift(F(n,s)),r.keyframes=o}let t=[];for(let e=0;e<i.length;e++){let{map:o,key:r,options:n}=i[e],s=new V(n);o.set(r,s),s.finished.finally(()=>o.delete(r)),t.push(s)}return t}var Qt=i=>{function t(e,o,r){return new _($t(e,o,r,i))}return t},ft=Qt();var g=!0;var kt=globalThis.process?.env?.NODE_ENV,Xt=kt&&!kt.toLowerCase().startsWith("prod");var ro=String.raw,ut=String.raw,Nt=g&&(()=>{try{document.createElement("div").animate({opacity:0},{easing:"linear(0, 1)"})}catch{return!1}return!0})(),Bt=g&&typeof CSS<"u"&&CSS.supports&&CSS.supports("line-height","mod(1,1)"),W=g&&typeof matchMedia<"u"?matchMedia("(prefers-reduced-motion: reduce)"):null,M="--_number-flow-d-opacity",U="--_number-flow-d-width",A="--_number-flow-dx",G="--_number-flow-d",It=(()=>{try{return CSS.registerProperty({name:M,syntax:"<number>",inherits:!1,initialValue:"0"}),CSS.registerProperty({name:A,syntax:"<length>",inherits:!0,initialValue:"0px"}),CSS.registerProperty({name:U,syntax:"<number>",inherits:!1,initialValue:"0"}),CSS.registerProperty({name:G,syntax:"<number>",inherits:!0,initialValue:"0"}),!0}catch{return!1}})(),j="round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px)",x=`calc(${j} * 2)`,ct="var(--number-flow-mask-width, 0.5em)",b=`calc(${ct} / var(--scale-x))`,O="#000 0, transparent 71%",z=ut`:host{display:inline-block;direction:ltr;white-space:nowrap;isolation:isolate;line-height:1}.number,.number__inner{display:inline-block;transform-origin:left top}:host([data-will-change]) :is(.number,.number__inner,.section,.digit,.digit__num,.symbol){will-change:transform}.number{--scale-x:calc(1 + var(${U}) / var(--width));transform:translateX(var(${A})) scaleX(var(--scale-x));margin:0 calc(-1 * ${ct});position:relative;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 ${b},#000 calc(100% - ${b}),transparent ),linear-gradient(to bottom,transparent 0,#000 ${x},#000 calc(100% - ${x}),transparent 100% ),radial-gradient(at bottom right,${O}),radial-gradient(at bottom left,${O}),radial-gradient(at top left,${O}),radial-gradient(at top right,${O});-webkit-mask-size:100% calc(100% - ${x} * 2),calc(100% - ${b} * 2) 100%,${b} ${x},${b} ${x},${b} ${x},${b} ${x};-webkit-mask-position:center,center,top left,top right,bottom right,bottom left;-webkit-mask-repeat:no-repeat}.number__inner{padding:${j} ${ct};transform:scaleX(calc(1 / var(--scale-x))) translateX(calc(-1 * var(${A})))}:host > :not(.number){z-index:5}.section,.symbol{display:inline-block;position:relative;isolation:isolate}.section::after{content:'\200b';display:inline-block}.section--justify-left{transform-origin:center left}.section--justify-right{transform-origin:center right}.section > [inert],.symbol > [inert]{margin:0 !important;position:absolute !important;z-index:-1}.digit{display:inline-block;position:relative;--c:var(--current) + var(${G})}.digit__num,.number .section::after{padding:${j} 0}.digit__num{display:inline-block;--offset-raw:mod(var(--length) + var(--n) - mod(var(--c),var(--length)),var(--length));--offset:calc( var(--offset-raw) - var(--length) * round(down,var(--offset-raw) / (var(--length) / 2),1) );--y:clamp(-100%,var(--offset) * 100%,100%);transform:translateY(var(--y))}.digit__num[inert]{position:absolute;top:0;left:50%;transform:translateX(-50%) translateY(var(--y))}.digit:not(.is-spinning) .digit__num[inert]{display:none}.symbol__value{display:inline-block;mix-blend-mode:plus-lighter;white-space:pre}.section--justify-left .symbol > [inert]{left:0}.section--justify-right .symbol > [inert]{right:0}.animate-presence{opacity:calc(1 + var(${M}))}`,Lt=g&&typeof HTMLElement<"u"?HTMLElement:class{},Ft=ut`:host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:${j} 0}.symbol{white-space:pre}`;var Ot=(i="")=>ut`:where(number-flow${i}){line-height:1}number-flow${i} > span{font-kerning:none;display:inline-block;padding:${x} 0}`;var y=(i,t,e)=>{let o=document.createElement(i),[r,n]=Array.isArray(t)?[void 0,t]:[t,e];return r&&Object.assign(o,r),n?.forEach(s=>o.appendChild(s)),o},ee=(i,t)=>{var e;return t==="left"?i.offsetLeft:(((e=i.offsetParent instanceof HTMLElement?i.offsetParent:null)==null?void 0:e.offsetWidth)??0)-i.offsetWidth-i.offsetLeft},ie=i=>i.offsetWidth>0&&i.offsetHeight>0,jt=(i,t)=>{g&&typeof HTMLElement<"u"&&typeof customElements<"u"&&!customElements.get(i)&&customElements.define(i,t)};function oe(i,t,{reverse:e=!1}={}){let o=i.length;for(let r=e?o-1:0;e?r>=0:r<o;e?r--:r++)t(i[r],r)}function Wt(i,t,e,o){let r=t.formatToParts(i);e&&r.unshift({type:"prefix",value:e}),o&&r.push({type:"suffix",value:o});let n=[],s=[],a=[],f=[],l={},p=u=>`${u}:${l[u]=(l[u]??-1)+1}`,m="",c=!1,h=!1;for(let u of r){m+=u.value;let d=u.type==="minusSign"||u.type==="plusSign"?"sign":u.type;d==="integer"?(c=!0,s.push(...u.value.split("").map(Q=>({type:d,value:parseInt(Q)})))):d==="group"?s.push({type:d,value:u.value}):d==="decimal"?(h=!0,a.push({type:d,value:u.value,key:p(d)})):d==="fraction"?a.push(...u.value.split("").map(Q=>({type:d,value:parseInt(Q),key:p(d),pos:-1-l[d]}))):(c||h?f:n).push({type:d,value:u.value,key:p(d)})}let T=[];for(let u=s.length-1;u>=0;u--){let d=s[u];T.unshift(d.type==="integer"?{...d,key:p(d.type),pos:l[d.type]}:{...d,key:p(d.type)})}return{pre:n,integer:T,fraction:a,post:f,valueAsString:m,value:typeof i=="string"?parseFloat(i):i}}var dt=Bt&&Nt&&It,P=class extends Lt{constructor(){super(),this.created=!1,this.batched=!1,this._preUpdated=!1;let{animated:t,...e}=this.constructor.defaultProps;this._animated=this.computedAnimated=t,Object.assign(this,e)}get animated(){return this._animated}set animated(t){var e;this.animated!==t&&(this._animated=t,(e=this.shadowRoot)==null||e.getAnimations().forEach(o=>o.finish()))}set data(t){var e,o;if(t==null||t===this._data)return;let{pre:r,integer:n,fraction:s,post:a,value:f}=t;if(this.created){let l=this._data;this._data=t,this.computedTrend=typeof this.trend=="function"?this.trend(l.value,f):this.trend,this.computedAnimated=dt&&this._animated&&(!this.respectMotionPreference||!((e=W)!=null&&e.matches))&&ie(this)&&this.ownerDocument.visibilityState==="visible",(o=this.plugins)==null||o.forEach(p=>{var m;return(m=p.onUpdate)==null?void 0:m.call(p,t,l,this)}),this.batched||this.willUpdate(),this._pre.update(r),this._num.update({integer:n,fraction:s}),this._post.update(a),this.batched||this.didUpdate()}else{this._data=t,this.attachShadow({mode:"open"});try{this._internals??(this._internals=this.attachInternals()),this._internals.role="img"}catch{}let l=document.createElement("style");this.nonce&&(l.nonce=this.nonce),l.textContent=z,this.shadowRoot.appendChild(l),this._pre=new H(this,r,{justify:"right",part:"left"}),this.shadowRoot.appendChild(this._pre.el),this._num=new ht(this,n,s),this.shadowRoot.appendChild(this._num.el),this._post=new H(this,a,{justify:"left",part:"right"}),this.shadowRoot.appendChild(this._post.el),this.created=!0}try{this._internals.ariaLabel=t.valueAsString}catch{}}willUpdate(){var t;this._preUpdated=dt&&this._animated&&(!this.respectMotionPreference||!((t=W)!=null&&t.matches))&&this.ownerDocument.visibilityState==="visible",this._preUpdated&&(this._pre.willUpdate(),this._num.willUpdate(),this._post.willUpdate())}didUpdate(){if(!this.computedAnimated||!this._preUpdated)return;this._abortAnimationsFinish?this._abortAnimationsFinish.abort():this.dispatchEvent(new Event("animationsstart")),this._pre.didUpdate(),this._num.didUpdate(),this._post.didUpdate();let t=new AbortController;Promise.all(this.shadowRoot.getAnimations().map(e=>e.finished)).then(()=>{t.signal.aborted||(this.dispatchEvent(new Event("animationsfinish")),this._abortAnimationsFinish=void 0)}),this._abortAnimationsFinish=t}};P.defaultProps={transformTiming:{duration:900,easing:"linear(0,.005,.019,.039,.066,.096,.129,.165,.202,.24,.278,.316,.354,.39,.426,.461,.494,.526,.557,.586,.614,.64,.665,.689,.711,.731,.751,.769,.786,.802,.817,.831,.844,.856,.867,.877,.887,.896,.904,.912,.919,.925,.931,.937,.942,.947,.951,.955,.959,.962,.965,.968,.971,.973,.976,.978,.98,.981,.983,.984,.986,.987,.988,.989,.99,.991,.992,.992,.993,.994,.994,.995,.995,.996,.996,.9963,.9967,.9969,.9972,.9975,.9977,.9979,.9981,.9982,.9984,.9985,.9987,.9988,.9989,1)"},spinTiming:void 0,opacityTiming:{duration:450,easing:"ease-out"},animated:!0,trend:(i,t)=>Math.sign(t-i),respectMotionPreference:!0,plugins:void 0,digits:void 0};var ht=class{constructor(t,e,o,{className:r,...n}={}){this.flow=t,this._integer=new q(t,e,{justify:"right",part:"integer"}),this._fraction=new q(t,o,{justify:"left",part:"fraction"}),this._inner=y("span",{className:"number__inner"},[this._integer.el,this._fraction.el]),this.el=y("span",{...n,part:"number",className:`number ${r??""}`},[this._inner])}willUpdate(){this._prevWidth=this.el.offsetWidth,this._prevLeft=this.el.getBoundingClientRect().left,this._integer.willUpdate(),this._fraction.willUpdate()}update({integer:t,fraction:e}){this._integer.update(t),this._fraction.update(e)}didUpdate(){let t=this.el.getBoundingClientRect();this._integer.didUpdate(),this._fraction.didUpdate();let e=this._prevLeft-t.left,o=this.el.offsetWidth,r=this._prevWidth-o;this.el.style.setProperty("--width",String(o)),this.el.animate({[A]:[`${e}px`,"0px"],[U]:[r,0]},{...this.flow.transformTiming,composite:"accumulate"})}},K=class{constructor(t,e,{justify:o,className:r,...n},s){this.flow=t,this.children=new Map,this.onCharRemove=f=>()=>{this.children.delete(f)},this.justify=o;let a=e.map(f=>this.addChar(f).el);this.el=y("span",{...n,className:`section section--justify-${o} ${r??""}`},s?s(a):a)}addChar(t,{startDigitsAtZero:e=!1,...o}={}){let r=t.type==="integer"||t.type==="fraction"?new R(this,t.type,e?0:t.value,t.pos,{...o,onRemove:this.onCharRemove(t.key)}):new gt(this,t.type,t.value,{...o,onRemove:this.onCharRemove(t.key)});return this.children.set(t.key,r),r}unpop(t){t.el.removeAttribute("inert"),t.el.style.top="",t.el.style[this.justify]=""}pop(t){t.forEach(e=>{e.el.style.top=`${e.el.offsetTop}px`,e.el.style[this.justify]=`${ee(e.el,this.justify)}px`}),t.forEach(e=>{e.el.setAttribute("inert",""),e.present=!1})}addNewAndUpdateExisting(t){let e=new Map,o=new Map,r=this.justify==="left",n=r?"prepend":"append";if(oe(t,s=>{let a;this.children.has(s.key)?(a=this.children.get(s.key),o.set(s,a),this.unpop(a),a.present=!0):(a=this.addChar(s,{startDigitsAtZero:!0,animateIn:!0}),e.set(s,a)),this.el[n](a.el)},{reverse:r}),this.flow.computedAnimated){let s=this.el.getBoundingClientRect();e.forEach(a=>{a.willUpdate(s)})}e.forEach((s,a)=>{s.update(a.value)}),o.forEach((s,a)=>{s.update(a.value)})}willUpdate(){let t=this.el.getBoundingClientRect();this._prevOffset=t[this.justify],this.children.forEach(e=>e.willUpdate(t))}didUpdate(){let t=this.el.getBoundingClientRect();this.children.forEach(r=>r.didUpdate(t));let e=t[this.justify],o=this._prevOffset-e;o&&this.children.size&&this.el.animate({transform:[`translateX(${o}px)`,"none"]},{...this.flow.transformTiming,composite:"accumulate"})}},q=class extends K{update(t){let e=new Map;this.children.forEach((o,r)=>{t.find(n=>n.key===r)||e.set(r,o),this.unpop(o)}),this.addNewAndUpdateExisting(t),e.forEach(o=>{o instanceof R&&o.update(0)}),this.pop(e)}},H=class extends K{update(t){let e=new Map;this.children.forEach((o,r)=>{t.find(n=>n.key===r)||e.set(r,o)}),this.pop(e),this.addNewAndUpdateExisting(t)}},C=class{constructor(t,e,{onRemove:o,animateIn:r=!1}={}){this.flow=t,this.el=e,this._present=!0,this._remove=()=>{var n;this.el.remove(),(n=this._onRemove)==null||n.call(this)},this.el.classList.add("animate-presence"),this.flow.computedAnimated&&r&&this.el.animate({[M]:[-.9999,0]},{...this.flow.opacityTiming,composite:"accumulate"}),this._onRemove=o}get present(){return this._present}set present(t){if(this._present!==t){if(this._present=t,t?this.el.removeAttribute("inert"):this.el.setAttribute("inert",""),!this.flow.computedAnimated){t||this._remove();return}this.el.style.setProperty("--_number-flow-d-opacity",t?"0":"-.999"),this.el.animate({[M]:t?[-.9999,0]:[.999,0]},{...this.flow.opacityTiming,composite:"accumulate"}),t?this.flow.removeEventListener("animationsfinish",this._remove):this.flow.addEventListener("animationsfinish",this._remove,{once:!0})}}},Z=class extends C{constructor(t,e,o,r){super(t.flow,o,r),this.section=t,this.value=e,this.el=o}},R=class extends Z{constructor(t,e,o,r,n){var s,a;let f=(((a=(s=t.flow.digits)==null?void 0:s[r])==null?void 0:a.max)??9)+1,l=Array.from({length:f}).map((m,c)=>{let h=y("span",{className:"digit__num"},[document.createTextNode(String(c))]);return c!==o&&h.setAttribute("inert",""),h.style.setProperty("--n",String(c)),h}),p=y("span",{part:`digit ${e}-digit`,className:"digit"},l);p.style.setProperty("--current",String(o)),p.style.setProperty("--length",String(f)),super(t,o,p,n),this.pos=r,this._onAnimationsFinish=()=>{this.el.classList.remove("is-spinning")},this._numbers=l,this.length=f}willUpdate(t){let e=this.el.getBoundingClientRect();this._prevValue=this.value;let o=e[this.section.justify]-t[this.section.justify],r=e.width/2;this._prevCenter=this.section.justify==="left"?o+r:o-r}update(t){this.el.style.setProperty("--current",String(t)),this._numbers.forEach((e,o)=>o===t?e.removeAttribute("inert"):e.setAttribute("inert","")),this.value=t}didUpdate(t){let e=this.el.getBoundingClientRect(),o=e[this.section.justify]-t[this.section.justify],r=e.width/2,n=this.section.justify==="left"?o+r:o-r,s=this._prevCenter-n;s&&this.el.animate({transform:[`translateX(${s}px)`,"none"]},{...this.flow.transformTiming,composite:"accumulate"});let a=this.getDelta();a&&(this.el.classList.add("is-spinning"),this.el.animate({[G]:[-a,0]},{...this.flow.spinTiming??this.flow.transformTiming,composite:"accumulate"}),this.flow.addEventListener("animationsfinish",this._onAnimationsFinish,{once:!0}))}getDelta(){var t;if(this.flow.plugins)for(let r of this.flow.plugins){let n=(t=r.getDelta)==null?void 0:t.call(r,this.value,this._prevValue,this);if(n!=null)return n}let e=this.value-this._prevValue,o=this.flow.computedTrend||Math.sign(e);return o<0&&this.value>this._prevValue?this.value-this.length-this._prevValue:o>0&&this.value<this._prevValue?this.length-this._prevValue+this.value:e}},gt=class extends Z{constructor(t,e,o,r){let n=y("span",{className:"symbol__value",textContent:o});super(t,o,y("span",{part:`symbol ${e}`,className:"symbol"},[n]),r),this.type=e,this._children=new Map,this._onChildRemove=s=>()=>{this._children.delete(s)},this._children.set(o,new C(this.flow,n,{onRemove:this._onChildRemove(o)}))}willUpdate(t){if(this.type==="decimal")return;let e=this.el.getBoundingClientRect();this._prevOffset=e[this.section.justify]-t[this.section.justify]}update(t){if(this.value!==t){let e=this._children.get(this.value);e&&(e.present=!1);let o=this._children.get(t);if(o)o.present=!0;else{let r=y("span",{className:"symbol__value",textContent:t});this.el.appendChild(r),this._children.set(t,new C(this.flow,r,{animateIn:!0,onRemove:this._onChildRemove(t)}))}}this.value=t}didUpdate(t){if(this.type==="decimal")return;let e=this.el.getBoundingClientRect()[this.section.justify]-t[this.section.justify],o=this._prevOffset-e;o&&this.el.animate({transform:[`translateX(${o}px)`,"none"]},{...this.flow.transformTiming,composite:"accumulate"})}};var Ut=i=>[Ft,Ot(i),z];var So=Ut(),re="number-flow-connect",ne="number-flow-update";var D=class extends P{constructor(){super(...arguments),this.connected=!1}connectedCallback(){this.connected=!0,this.dispatchEvent(new Event(re,{bubbles:!0}))}disconnectedCallback(){this.connected=!1}get value(){return this._value}update(t){(!this._formatter||this._prevFormat!==this.format||this._prevLocales!==this.locales)&&(this._formatter=new Intl.NumberFormat(this.locales,this.format),this._prevFormat=this.format,this._prevLocales=this.locales),t!=null&&(this._value=t),this.dispatchEvent(new Event(ne,{bubbles:!0})),this.data=Wt(this._value,this._formatter,this.numberPrefix,this.numberSuffix)}};jt("number-flow",D);function Gt(i){return i<=0?0:i>=1?1:i}var{min:zt,max:Kt,cbrt:se,sqrt:J,acos:ae,cos:le}=Math,pe=(i,t,e,o)=>{let r=1/Kt(o,J(i)),n=i*r,s=n*r,a=o*r,f=e*s,l=a*a+f,p=-a*(a*a+1.5*f)-t*n*s,m=p*p-l*l*l,c;if(!l||m>1e-12*p*p){let h=-se(p<0?p-J(m):p+J(m));c=h+l/h||0}else{let h=J(l);c=2*h*le(ae(Kt(-1,zt(1,-p/(l*h))))/3)}return zt(1,n/(c+a))},me=(i,t,e,o)=>((t*i+e)*i+o)*i;function xt(i,t,e,o){if(!(0<=i&&i<=1&&0<=e&&e<=1))throw new Error("bezier x values must be in [0, 1] range");if(i===t&&e===o)return Gt;let r=(3*i-3*e+1)/2,n=e-2*i,s=i,a=3*t-3*o+1,f=3*(o-2*t),l=3*t;return function(m){return m>0&&m<1?me(pe(m,r,n,s),a,f,l):Gt(m)}}window.TripUI={animate:ft,NumberFlow:D,BezierEasing:xt};})();
+}catch(err){window.TripUI=null}
+
 window.GZ_GUIDES={
   "kengkou": {
     "name": "坑口",
@@ -1950,7 +2255,7 @@ function finale(){
   </section><section class="epilogue">
    <div class="souvenir"><div><p>下一站，广州</p><h2>我们记住一座城市，<br>往往从一站开始。</h2></div>
    <div class="miniTrain"><img loading="lazy" src="cabin-1.webp?v=${tramVersion}" alt="广州地铁一号线的黄车"></div></div>
-   <footer><a href="#about">关于作品</a><a href="#streets">街区导览</a><button id="toTop">回到顶部 ${down}</button></footer>
+   <footer><a href="#about">关于作品</a><a href="#streets">四站民生</a><button id="toTop">回到顶部 ${down}</button></footer>
   </section></div>`
 }
 function setupRoute({deck,city,reduced,end}){
@@ -2102,7 +2407,7 @@ function setupRoute({deck,city,reduced,end}){
   stage.style.setProperty('--cabTitle',smooth(1.091,1.27,p)*(1-smooth(1.93,2.055,p)));
   stage.style.setProperty('--lastTitle',direct?smooth(1.915,2.17,p):smooth(3.226,3.442,p));
   if(direct){
-   stage.style.setProperty('--rideProgress',smooth(1.7,2.53,p));
+   stage.style.setProperty('--rideProgress',travelEase(bounded((p-1.7)/.83)));
    stage.style.setProperty('--between',smooth(1.65,1.89,p));
    stage.style.setProperty('--words',smooth(2.015,2.26,p));
    stage.style.setProperty('--arrival',smooth(2.21,2.48,p));
@@ -2226,7 +2531,7 @@ function home(){
  <div class="opening" id="opening">
   <div class="leadTitle">
    <div class="runLine"><b aria-label="广州地铁一号线">1</b> 广州地铁　西塱 <svg aria-hidden="true" viewBox="0 0 52 12"><path d="M1 6h49m-5-5 5 5-5 5"/></svg> 广州东站</div>
-   <h1>下一站<span class="pauseGlyph">，</span>广州</h1>
+   <h1 aria-label="下一站，广州">${Array.from('下一站，广州',(letter,i)=>'<span aria-hidden="true" class="titleLetter'+(i===3?' pauseGlyph':'')+'">'+letter+'</span>').join('')}</h1>
   </div>
   <div class="welcomeActions"><p class="works">${cfg.documentary.src?'两部动画，一款游戏，一部纪录片。':'两部动画，一款游戏，一路实拍。'}</p><a class="playStart" data-open="opening" href="#film">${playMark} 看动画 <small>01:30</small></a><a href="#ride" class="seeStops">进入游戏 ${arrow}</a></div>
  </div>
@@ -2238,7 +2543,7 @@ function home(){
  <button id="skipJourney" class="skipJourney" ><span>跟黄车去陈家祠</span>${down}</button>
  <div class="city" id="city" role="region" aria-label="出站以后" inert>
  <div class="cityImages">${keys.map(key=>`<img data-img="${key}" alt="${guidePlaces[key].hero}" decoding="async">`).join('')}</div>
- <div class="entryText"><div class="sayWhere" aria-live="polite"><p id="where"></p><h2 id="destination"></h2><p id="ask"></p></div><div class="goExplore"><button class="cleanLight" id="followStory" data-jump="0">跟着黄线走 ${down}</button></div></div>
+ <div class="entryText"><div class="sayWhere" aria-live="polite"><p id="where"></p><h2 id="destination"></h2><p id="ask"></p></div><div class="goExplore"><button class="cleanLight" id="followStory" data-jump="0">跟着黄线走 ${down}</button><a href="#streets" class="streetAccess">四站民生 ${arrow}</a></div></div>
   <div class="cityRoute"><div class="credits"><a id="stationCredit"></a></div></div>
  </div>
  ${tripMarkup()}
@@ -2307,6 +2612,7 @@ function mountHome(){
   node.style.opacity=alpha.toFixed(4);node.style.visibility=alpha<.002?'hidden':'visible';
   if(dy)node.style.transform='translate3d(0,'+dy.toFixed(2)+'px,0)';else node.style.transform=''
  }
+ const setCount=stationCounter(caption,reduced);
  let lastStep=-1,focusAtArrival=false;
  function setInert(node,value){if(node.inert!==value)node.inert=value}
  function setProgress(){
@@ -2322,7 +2628,7 @@ function mountHome(){
   let step=Math.round(5+11*k);
   if(step!==lastStep){
    for(let [i,dot] of dots.entries())dot.classList.toggle('lit',i<step);
-   terminus.textContent=step===5?'黄沙':'广州东站';caption.textContent=step===5?'首段通车 · 5 站':step===16?'全线贯通 · 16 站':'线路向东延伸';lastStep=step
+   terminus.textContent=step===5?'黄沙':'广州东站';setCount(step);lastStep=step
   }
   unit.style.setProperty('--span',((step-1)/15*100)+'%');
   city.style.setProperty('--show',smooth(.864,.992,p).toFixed(4));
@@ -2403,7 +2709,7 @@ function about(){
  '<div class="takes" aria-label="黄车模型的三个镜头">'+[0,3,7].map((i,n)=>'<figure><img src="cabin-'+i+'.webp" alt="列车建模过程中的镜头"><figcaption>'+['车头','车身','车门'][n]+'</figcaption></figure>').join('')+'</div>'+
  '<div class="made"><h2>一列黄车，怎么开进网页？</h2><p>我们用 Blender 搭出列车外观，把镜头从车头移到门边，渲染成 121 帧画面。你往下滑，镜头就往前走。进入车厢后，Three.js 实时绘制座椅、站名牌和正在打开的车门。</p>'+
  (roles.length?'<h2>小组成员</h2><dl>'+roles.map(([role,person])=>'<dt>'+textNode(role)+'</dt><dd>'+textNode(person)+'</dd>').join('')+'</dl>':'')+
- '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#streets">街区导览 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
+ '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#streets">四站民生 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
 }
 // Original vector plates for the six stops. All coordinates are local to the medallion.
 function plate6(id){
@@ -2538,7 +2844,7 @@ function walkPage(){
    <div class="walkNote">
     <p class="walkSmall">回看线索</p>
     <details id="fieldAnswer"><summary>翻开线索</summary><p id="walkBack"></p></details>
-    <div class="sixLinks"><a id="walkGuide"></a><a href="#streets">全部街区</a></div>
+    <div class="sixLinks"><a id="walkGuide"></a><a href="#streets">四站民生</a></div>
    </div>
    <div class="nextWalk"><button id="goNextSix"></button><a href="#ride" id="fullWalk">打开游戏首页</a></div>
   </div>
@@ -2683,6 +2989,102 @@ function mountWalk(){
  draw()
 }
 
+// Keep the story on its own ScrollTrigger timeline. Local interface motion never owns scroll.
+const travelEase=window.TripUI?.BezierEasing(.31,.08,.19,1)||((p)=>p*p*(3-2*p));
+let interfaceCleanups=[];
+function clearInterface(){
+ for(const fn of interfaceCleanups.splice(0))fn()
+}
+function stationCounter(el,calm){
+ const label=document.createElement('span');
+ let count=document.createElement('span');
+ if(!calm&&window.TripUI?.NumberFlow&&window.customElements){
+  try{
+   if(!customElements.get('number-flow'))customElements.define('number-flow',TripUI.NumberFlow);
+   count=document.createElement('number-flow');
+   count.transformTiming={duration:360,easing:'cubic-bezier(.17,.8,.2,1)'};
+   count.spinTiming={duration:320,easing:'cubic-bezier(.2,.72,.2,1)'};
+   count.opacityTiming={duration:175,easing:'ease-out'}
+  }catch{count=document.createElement('span')}
+ }
+ count.className='countStops';el.replaceChildren(label,count,document.createTextNode(' 站'));
+ return n=>{
+  label.textContent=n===5?'首段通车 · ':n===16?'全线贯通 · ':'线路向东延伸 · ';
+  if(typeof count.update==='function'){
+    try{count.update(n);return}catch{
+      const fallback=document.createElement('span');fallback.className='countStops';count.replaceWith(fallback);count=fallback
+    }
+  }
+  count.textContent=n
+ }
+}
+function enterPart(el,delay=0,step=14){
+ if(!el||reduceMotion()||!window.TripUI?.animate)return;
+ try{TripUI.animate(el,{opacity:[.01,1],transform:['translate3d(0,'+step+'px,0)','translate3d(0,0,0)']},{duration:.57,delay,ease:[.2,.72,.19,1]})}catch{}
+}
+function mountLens(previous){
+ const nav=$('topnav'),lens=nav.querySelector('.navLens'),links=Array.from(nav.querySelectorAll('a'));
+ if(!lens)return;
+ const current=nav.querySelector('[aria-current]');
+ function place(target,instant=false){
+   if(!target){lens.style.opacity='0';return}
+   const a=nav.getBoundingClientRect(),b=target.getBoundingClientRect();
+   const x=b.left-a.left-nav.clientLeft;
+   lens.style.width=b.width+'px';lens.style.transform='translate3d('+x+'px,0,0)';lens.style.opacity='1';
+   if(instant)lens.getBoundingClientRect()
+ }
+ if(previous&&current&&!reduceMotion()){
+  lens.style.width=previous.width+'px';lens.style.transform='translate3d('+(previous.left-nav.getBoundingClientRect().left-nav.clientLeft)+'px,0,0)';lens.style.opacity='1';lens.getBoundingClientRect()
+ }
+ lens.classList.add('on');place(current);
+ nav.onpointerleave=()=>place(current);
+ nav.onfocusout=e=>{if(!nav.contains(e.relatedTarget))place(current)};
+ for(const el of links){
+  el.onpointerenter=e=>{if(e.pointerType==='mouse')place(el)};
+  el.onfocus=()=>place(el);
+  el.onpointerdown=()=>place(el)
+ }
+ if(window.ResizeObserver){
+  const observer=new ResizeObserver(()=>place(current));observer.observe(nav);interfaceCleanups.push(()=>observer.disconnect())
+ }
+}
+function mountInterface(page,resume){
+ const root=$('app');
+ if(!resume&&!reduceMotion()){
+  if(page==='home'){
+   root.querySelectorAll('.titleLetter').forEach((el,i)=>enterPart(el,.04+i*.055,18))
+  }else{
+   const parts=root.querySelectorAll('.districtTop,.districtCardWrap,.filmIntro>h1,.filmTile,.realCover,.realBar,.realPhotos button,.aboutTop,.takes,.made');
+   parts.forEach((el,i)=>enterPart(el,.042*i,15))
+  }
+ }
+ const tabs=root.querySelector('.dialect');
+ if(tabs){
+  const mark=document.createElement('i');mark.className='voiceLens';mark.setAttribute('aria-hidden','true');tabs.append(mark);
+  const adjust=()=>{
+    const active=tabs.querySelector('[aria-pressed=true]');
+    if(!active)return;
+    mark.style.width=active.offsetWidth+'px';mark.style.transform='translateX('+active.offsetLeft+'px)'
+  };
+  const mut=new MutationObserver(adjust);mut.observe(tabs,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
+  const obs=window.ResizeObserver?new ResizeObserver(adjust):null;obs?.observe(tabs);
+  adjust();interfaceCleanups.push(()=>{mut.disconnect();obs?.disconnect()})
+ }
+ const track=root.querySelector('.districtTracks');
+ if(track){
+  const cards=Array.from(track.querySelectorAll('.districtStory'));
+  const space=n=>{
+   if(n===-1||reduceMotion()){track.style.removeProperty('--columns');return}
+   track.style.setProperty('--columns',cards.map((c,i)=>i===n?'1.22fr':'1fr').join(' '))
+  };
+  cards.forEach((el,i)=>{
+   el.onpointerenter=e=>{if(e.pointerType==='mouse')space(i)};
+   el.onfocus=()=>space(i)
+  });
+  track.onpointerleave=()=>space(-1);
+  track.onfocusout=e=>{if(!track.contains(e.relatedTarget))space(-1)}
+ }
+}
 "use strict";
 const $=id=>document.getElementById(id), cfg=window.GZ_MEDIA, storeKey="gz-memory-01";
 const icons={
@@ -2773,10 +3175,12 @@ if(requested!==null)play()
 }
 
 let page='',tm;
-const sections=[['动画','films'],['游戏','game'],['纪实','doc']];
+const sections=[['动画','films'],['游戏','game'],['纪实','doc'],['四站民生','streets']];
 function layout(){
- const active=({intro:'films',film:'films',detour:'films',ride:'game',streets:'game',documentary:'doc'})[page]||page;
- $('header').innerHTML='<a class="logo" href="#home" aria-label="城市记忆首页">'+icon('train')+'<div><b>城市记忆</b></div></a><nav id="topnav" aria-label="作品">'+sections.map(([nm,key])=>'<a href="#'+key+'"'+(active===key?' aria-current="page"':'')+'>'+nm+'</a>').join('')+'</nav>'
+ const former=$('topnav')?.querySelector('[aria-current]');const previous=former?.getBoundingClientRect();
+ const active=({intro:'films',film:'films',detour:'films',ride:'game',streets:'streets',documentary:'doc'})[page]||page;
+ $('header').innerHTML='<a class="logo" href="#home" aria-label="城市记忆首页">'+icon('train')+'<div><b>城市记忆</b></div></a><nav id="topnav" aria-label="作品">'+sections.map(([nm,key])=>'<a href="#'+key+'"'+(active===key?' aria-current="page"':'')+'>'+nm+'</a>').join('')+'<i class="navLens" aria-hidden="true"></i></nav>'
+ mountLens(previous);
 }
 function frame(html,cls='wide'){return '<div class="frame '+cls+'">'+html+'</div>'}
 function photo(i,focus='',ic='',tag='广州沿线实拍'){
@@ -2798,12 +3202,25 @@ if(page==='game'&&cfg.game)return walkPage();
 if(page==='ride'&&cfg.game)return frame('<div class="bar"><h1><a class="leaveRide" href="#game" aria-label="选择游戏站台">‹ </a>1 号线 · 城市记忆</h1><div class="gamebar">'+btn('全屏','full','link','expand')+'<a id="outside" class="link" target="_blank" rel="noopener">单独打开</a></div></div><div class="framebox"><span id="loadtip" class="chip">正在连接游戏…</span><iframe id="embed" allow="fullscreen; autoplay" title="广州地铁游戏"></iframe></div><div class="bar"><p class="tiny">离线模式下，打卡仅存本机。电脑上按 Esc 退出全屏或释放鼠标。</p>'+'<div class="gamebar">'+go('换乘动画','detour','link','play')+go('选择站台','game','primary','train')+'</div>'+'</div>','game');
 return frame('<div>'+label('地铁漫游','LINE 1')+title('从西塱站上车。','从西塱出发，看一条黄线怎样穿过广州。')+actions(cfg.game?go('进入游戏','ride','primary','train'):'',go('直接选街区','streets',cfg.game?'ghost':'primary','map'),go('体育西路为什么绕行？','detour','link','play'))+'<p class="sub">'+(cfg.game?'游戏需联网加载，建议手机横屏体验。离线模式下，打卡记录只保存在本机。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
 function streets(){
-const list=Object.entries(guidePlaces).map(([key,s])=>
-'<a class="dirCard" href="'+key+'.html" aria-label="阅读'+s.name+'导览，'+s.stop+'站">'+
-'<div class="dirImage"><img src="'+key+'-cover.jpg" style="background-image:url('+covers[key]+')" alt="'+s.hero+'">'+'</div>'+
-'<div class="dirText"><div class="dirLabel">'+s.stop+'站</div><div class="dirRow"><h2>'+s.name+'</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 14-14M6 5h13v13"/></svg></div><p>'+stopHooks[key]+'</p></div></a>'
-).join('');
-return frame('<div class="viewHead"><div>'+label('街区导览')+title('出站，走进广州。')+'</div><a class="inlineWay" href="#game">去六站漫游 '+arrow+'</a></div><div class="dirGrid">'+list+'</div><p class="dirCredit">实景照片来自维基共享资源，摄影署名与许可见各篇「出处」。</p>','wide directory')
+ const questions={
+  kengkou:'正月廿六，为何回村吃生菜？',
+  xiguan:'西关大屋，为什么要开三道门？',
+  dongshan:'楼顶的「1922」帮谁认了路？',
+  tianhe:'运动员村，后来成了谁的家？'
+ };
+ const stories=Object.entries(guidePlaces).map(([k,s])=>`
+  <div class="districtCardWrap"><a class="districtStory" href="${k}.html" aria-label="${s.stop}站，走进${s.name}民生故事">
+   <img src="${k}-cover.jpg" alt="${s.hero}" style="background-image:url(${covers[k]})">
+   <div class="address"><span>${s.code}</span>${s.stop}站</div>
+   <div class="storyWords"><h2>${s.name}</h2><p>${questions[k]}</p></div>
+   <span class="readNext" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+  </a></div>`).join('');
+ return `<section class="neighborhoods" aria-label="四站民生">
+ <div class="districtTop"><div><p class="streetRoute"><b>1</b> 广州地铁 1 号线</p><h1>四站民生</h1></div>
+ <p class="streetLead">走出地铁，看看广州人怎么过日子。</p></div>
+ <div class="districtTracks">${stories}</div>
+ <div class="streetFoot"><span>实景摄影署名与资料来源见各篇文末。</span><a href="#game">去六站漫游 ${arrow}</a></div>
+ </section>`
 }
 function message(t){clearTimeout(tm);$('toast').textContent=t;$('toast').classList.add('on');tm=setTimeout(()=>$('toast').classList.remove('on'),2500)}
 function popup(title,html){
@@ -2817,7 +3234,7 @@ function rememberY(){
  try{history.replaceState({...history.state,journeyY:window.scrollY,journeyPoint:journeyPoint(),journeyWidth:innerWidth},'')}catch{}
 }
 function render(fromHistory){
-leaveExperience();leaveWalk();
+clearInterface();leaveExperience();leaveWalk();
 
 if($('modal').open)$('modal').close();
 const oldVideo=$('embed');if(oldVideo?.tagName==='VIDEO'){oldVideo.pause();oldVideo.onerror=null;oldVideo.removeAttribute('src');oldVideo.load()}
@@ -2835,7 +3252,7 @@ if(typeof redirected==='string'&&page!==redirected){
 const pages={home,film:movie,detour:movie,doc:reportage,documentary:movie,game,ride:game,streets,films,about};
 if(page.startsWith('along-')&&Object.prototype.hasOwnProperty.call(guidePlaces,page.slice(6)))page='home';
 if(!Object.prototype.hasOwnProperty.call(pages,page))page='home';
-document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':page==='streets'?'街区导览｜下一站，广州':'下一站，广州｜地铁 1 号线';
+document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':page==='streets'?'四站民生｜下一站，广州':'下一站，广州｜地铁 1 号线';
 document.body.dataset.section=page;
 document.body.classList.toggle('isHome',page==='home');
 document.body.classList.toggle('isSix',page==='game');
@@ -2867,7 +3284,7 @@ v.onloadedmetadata=()=>{try{let sec=Number(localStorage.getItem(storeKey+v.src))
 v.ontimeupdate=()=>{try{localStorage.setItem(storeKey+v.src,Math.floor(v.currentTime))}catch{}};
 }
 }
-scrollTo(0,resumeY);$('app').focus({preventScroll:true})
+scrollTo(0,resumeY);$('app').focus({preventScroll:true});mountInterface(page,resumeY)
 }
 document.addEventListener('click',async e=>{
 const target=e.target.closest('button,a');if(!target)return;
@@ -2875,7 +3292,8 @@ if(target.tagName==='A'){
  if(target.hasAttribute('download')||target.dataset.open||target.hasAttribute('data-jump'))return;
  rememberY();
  if($('modal').open)$('modal').close();
- if(page==='game'&&target.getAttribute('href')==='#game'){e.preventDefault();scrollTo(0,0);return}
+ if(page==='streets'&&target.getAttribute('href')==='#streets'){e.preventDefault();scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'});return}
+  if(page==='game'&&target.getAttribute('href')==='#game'){e.preventDefault();scrollTo(0,0);return}
  if(target.getAttribute('href')==='#home'&&page==='home'&&!location.hash.startsWith('#along-')){e.preventDefault();window.scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'})}
  return
 }

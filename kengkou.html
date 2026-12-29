@@ -234,10 +234,23 @@ article .sealbox,article .localFilm{border-radius:16px}
 }
 }
 
+
+/* Shared guide controls. */
+.subnav nav{position:relative}
+.subnav nav a[aria-current]:after{display:none}
+.guideTick{position:absolute;left:0;bottom:0;height:3px;background:#121212;border-radius:4px;pointer-events:none;transition:transform .43s cubic-bezier(.17,.78,.16,1),width .4s ease}
+.head #share{min-width:104px;justify-content:center;box-shadow:inset 0 1px #ffffff25;border:1px solid #fff2;background:linear-gradient(140deg,#ffffff1c,#ffffff0d);transition:background .3s ease,transform .36s cubic-bezier(.21,.75,.18,1)}
+.head #share:active{transform:scale(.95)}
+.head #share.copied{color:#ffd24e;background:#ffd24e16}
+.head #share.copied svg{animation:copySpring .36s cubic-bezier(.17,.93,.29,1.22)}
+@keyframes copySpring{from{transform:scale(.38);opacity:.2}to{transform:scale(1);opacity:1}}
+@media(max-width:700px){.head #share{min-width:90px;padding-inline:9px}}
+@media(prefers-reduced-motion:reduce){.guideTick,.head #share{transition:none}.head #share.copied svg{animation:none}}
+@media print{.guideTick{display:none}}
 </style></head>
 <body class="kengkou" id="top">
 <header><div class="wrap head">
-<a class="back" href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 选街区</a><nav aria-label="其他街区"><a aria-current=page href="kengkou.html">坑口</a><a  href="xiguan.html">西关</a><a  href="dongshan.html">东山口</a><a  href="tianhe.html">天河</a></nav><div class="h-tools"><a class="start" href="index.html#home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg> 下一站，广州</a><button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg> 复制链接</button></div></div></header>
+<a class="back" href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 四站民生</a><nav aria-label="其他街区"><a aria-current=page href="kengkou.html">坑口</a><a  href="xiguan.html">西关</a><a  href="dongshan.html">东山口</a><a  href="tianhe.html">天河</a></nav><div class="h-tools"><a class="start" href="index.html#home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg> 下一站，广州</a><button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg> 复制链接</button></div></div></header>
 <main>
 <div class="hero"><div class="heroImage"><img src="kengkou-cover.jpg" alt="2011 年，一列黄色的广州地铁 1 号线列车驶离坑口站" fetchpriority="high"></div><div class="wrap inner">
 <div class="headwords">
@@ -246,7 +259,7 @@ article .sealbox,article .localFilm{border-radius:16px}
 <p class="subtitle">一座地面车站，几代人的归途</p>
 <div class="infoline"><a href="#metro"><span class="line line1">1</span><span>号线</span></a><a href="#walk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>建议留 约 1 小时</a></div></div></div>
 <a class="viewphoto" aria-label="查看封面大图，2011 年，一列黄色的广州地铁 1 号线列车驶离坑口站" data-full href="kengkou-cover.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="m3 17 5-4 3 2 4-5 6 6"/></svg> 2011 · Chenxingyu</a></div>
-<div class="navigator"><div class="wrap subnav"><a class="top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg>坑口</a><a class="switchback" href="index.html#streets" aria-label="返回选街区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg></a><nav aria-label="本文目录"><a href="#about"><small>01</small>街区来历</a><a href="#life"><small>02</small>街坊日常</a><a href="#metro"><small>03</small>地铁故事</a><a href="#walk"><small>04</small>出站走法</a><a href="#sources"><small>05</small>出处</a></nav><a class="backdir" href="index.html#streets">换一站 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><div id="progress"></div></div>
+<div class="navigator"><div class="wrap subnav"><a class="top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg>坑口</a><a class="switchback" href="index.html#streets" aria-label="返回四站民生"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg></a><nav aria-label="本文目录"><a href="#about"><small>01</small>街区来历</a><a href="#life"><small>02</small>街坊日常</a><a href="#metro"><small>03</small>地铁故事</a><a href="#walk"><small>04</small>出站走法</a><a href="#sources"><small>05</small>出处</a></nav><a class="backdir" href="index.html#streets">四站民生 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><div id="progress"></div></div>
 <div class="wrap grid"><article><p class="intro">有人在这里拍下驶出隧道的黄车，有人拖着行李在这里转长途大巴。到了正月廿六，还有一拨人专程回来，赴一场约好的生菜宴。</p><a class="shortWatch" href="#watch">▶　看动画里的坑口　↓</a><p class="mobileExit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 坑口站 · 先看站台，再往花地湾</p><section class="part" id="about"><div class="section-id">01<i></i>街区来历</div><h2>先有坑口村，后有坑口站</h2><h3>这趟车开在芳村</h3><p>在地图上沿 1 号线从西塱往广州东站数，下一站就是坑口。站名取自荔湾区芳村一带的坑口村。说起「去坑口」，有人指地铁和龙溪大道一带的交通节点，有人指冲口街道的村落。赶一次车就能认识前者，要懂后者，可以从当地人过年的日子问起。<sup><a href="#ref-1" aria-label="来源 1，广州荔湾发布">[1]</a><a href="#ref-2" aria-label="来源 2，广州荔湾发布">[2]</a></sup></p><h3>去芳村客运站，为什么要在坑口下车？</h3><p>从前，搭地铁去芳村客运站的人，常要在坑口下车。地铁有一座叫「芳村」的站，长途客运站却连着坑口。对带着大包行李的人，「坐到坑口再转车」曾是一条很实用的回家经验。<sup><a href="#ref-1" aria-label="来源 1，广州荔湾发布">[1]</a><a href="#ref-3" aria-label="来源 3，广州荔湾发布">[3]</a></sup></p><h3>一段换乘成了过去时</h3><p>2026 年 11 月 1 日起，原芳村客运站的班线调整到其他地点发车。广州荔湾发布的报道里，有人想起从这里去粤西出差，也有人记得在广州打工的那些年，都是坐地铁来换大巴回家。今天再翻看旧攻略，要把这段转车路线当作往事来读。<sup><a href="#ref-3" aria-label="来源 3，广州荔湾发布">[3]</a></sup></p></section><section class="part" id="life"><div class="section-id">02<i></i>街坊日常</div><h2>为什么过了元宵，还要回来拜年？</h2><h3>正月廿六，村里的大日子</h3><p>在坑口村，生菜会是正月里的一次大聚会。过去有些人家在这几天集中招待来拜年的亲友，后来会相约订下几围酒席。2026 年《广州日报》采访时，村民郭景森说自己就订了十几围。这顿饭让分住各处的亲戚又坐到了一起。<sup><a href="#ref-4" aria-label="来源 4，广州日报">[4]</a></sup></p><h3>把好意头包进一片菜叶</h3><p>生菜在粤语里听起来像「生财」。摊开生菜叶，放入韭菜、蚬肉、萝卜干和粉丝等馅料，裹住，蘸一点辣椒酱。生菜的脆和熟馅的香在这一口碰到一起。2026 年的活动从正月廿四到廿六，坑口大街一带还有转风车、摸螺摸蚬和八狮巡游。<sup><a href="#ref-2" aria-label="来源 2，广州荔湾发布">[2]</a></sup></p><h3>搬家以后，还在哪里团年？</h3><p>2007 年，坑口生菜会列入广州首批市级非遗代表性项目。到 2026 年春，旧村改造让一些家庭另找临时住处。人住得远了，一年一回约在同一个地方吃饭，就多了一层意思。日后再问街坊「几时返来」，正月廿六就成了一个让人惦记的约定。<sup><a href="#ref-4" aria-label="来源 4，广州日报">[4]</a></sup></p></section><section class="part" id="metro"><div class="section-id">03<i></i>地铁故事</div><h2>黄车驶出隧道的那几秒</h2><div class="localFilm" id="watch"><div class="localText"><small>坑口站 · 车窗内外</small><h3>列车驶向天光的六秒</h3><p>把这段动画示意和站台实拍放在一起看。隧道口、列车和屏障的位置，哪些在你的记忆里？</p></div>
  <div class="inlinePlayer"><video controls playsinline webkit-playsinline preload="none" poster="shot-kengkou.webp" aria-label="一条线读懂广州" src="line1-web.mp4"></video><button class="rollClip" aria-label="播放一条线读懂广州"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L19 12L8 19Z"/></svg></button></div>
  <div class="timeChoices"><button type="button" data-cue="69" data-until="75">看露天段<span>01:09</span></button><button type="button" data-cue="22" data-until="33">回到首通那年<span>00:22</span></button><button type="button" data-cue="0" data-until="90">从头看<span>00:00</span></button></div>
@@ -264,27 +277,38 @@ article .sealbox,article .localFilm{border-radius:16px}
  <button type="button" class="print" data-print><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7M6 17H3V9h18v8h-3M6 14h12v8H6z"/></svg> 打印这篇导览</button>
  </div></aside></div>
 </main>
-<footer><div class="wrap foot"><a href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 回到街区列表</a><a href="#top" class="footup">回到页首 ↑</a><a href="xiguan.html" class="footnext">再读一站　<b>西关</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div></footer>
+<footer><div class="wrap foot"><a href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 四站民生</a><a href="#top" class="footup">回到页首 ↑</a><a href="xiguan.html" class="footnext">再读一站　<b>西关</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div></footer>
 <dialog id="large"><form method="dialog"><button type="submit" aria-label="关闭大图">×</button></form><img alt=""><div><span></span><a href="#credits">图片出处</a></div></dialog>
 <div id="toast" role="status" hidden></div><div id="manual" hidden><label>长按或选中复制网址<input readonly value="https://baaqieskipper-wq.github.io/guangzhou-metro/kengkou.html"></label><button type="button" aria-label="关闭链接">×</button></div><script>(() => {
 'use strict';
 const $ = s=>document.querySelector(s), $$ = s=>Array.from(document.querySelectorAll(s));
 const links=$$('.subnav nav a'), sections=links.map(a=>$(a.hash)), progress=$('#progress');
+const guideTrack=document.querySelector('.subnav nav');
+const guideTick=document.createElement('i');guideTick.className='guideTick';guideTick.setAttribute('aria-hidden','true');guideTrack.append(guideTick);
 let queued=false;
 function measure(){
  const edge=$('.navigator').offsetHeight+54;
  const current=sections.filter(s=>s.getBoundingClientRect().top<=edge).pop()||sections[0];
  for(const a of links){if(a.hash==='#'+current.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ const sel=guideTrack.querySelector('[aria-current]');
+ if(sel){
+   const x=sel.offsetLeft;
+   if(guideTick.dataset.pos!==String(x)+'-'+sel.offsetWidth){
+    guideTick.style.transform='translate3d('+x+'px,0,0)';guideTick.style.width=sel.offsetWidth+'px';guideTick.dataset.pos=String(x)+'-'+sel.offsetWidth
+   }
+ }
  const distance=document.documentElement.scrollHeight-innerHeight;
  progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/Math.max(distance,1)))+')';
  queued=false;
 }
 function tick(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);addEventListener('pageshow',tick);measure();
+document.fonts?.ready.then(tick);
 let ttl;
+const copyButton=$('#share'),originalCopy=copyButton.innerHTML;
 $('#share').onclick=async()=>{
  const url=$('link[rel=canonical]').href;
- try{await navigator.clipboard.writeText(url);const t=$('#toast');t.textContent='已复制这篇街区导览的链接';t.hidden=false;clearTimeout(ttl);ttl=setTimeout(()=>t.hidden=true,2200)}
+ try{await navigator.clipboard.writeText(url);copyButton.classList.add('copied');copyButton.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></svg> 已复制';const t=$('#toast');t.textContent='已复制这篇街区导览的链接';t.hidden=false;clearTimeout(ttl);ttl=setTimeout(()=>{t.hidden=true;copyButton.classList.remove('copied');copyButton.innerHTML=originalCopy},2000)}
  catch(e){$('#manual').hidden=false;$('#manual input').select()}
 };
 $('#manual button').onclick=()=>$('#manual').hidden=true;
