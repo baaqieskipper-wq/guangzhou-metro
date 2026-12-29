@@ -262,10 +262,26 @@ article .sealbox,article .localFilm{border-radius:16px}
 @keyframes stopNotice{0%,100%{opacity:0;transform:translateY(-5px)}12%,77%{opacity:1;transform:none}}
 @media(max-width:740px){.crossing{top:60px;gap:8px;padding:8px 12px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.crossing{display:none}}
+
+/* Embedded station reading. Only a single set of route controls is visible. */
+.reading :is(header,footer,.hero,.sealbox,.switchback,.backdir,.top,.window,.localMeta a,.crossing,.print){display:none!important}
+.reading .subnav{justify-content:center;width:min(94%,900px)}
+.reading .subnav nav{flex:1;justify-content:space-between;gap:6px;max-width:700px}
+.reading .subnav nav a{white-space:nowrap;min-height:44px}
+html:has(.reading){scroll-padding-top:var(--nav)}
+.reading .part{scroll-margin-top:0;padding-top:clamp(24px,4vh,44px)}
+.reading .grid{column-gap:clamp(32px,5vw,80px)}
+.reading .part p{max-width:40em}
+@media(max-width:550px){
+ .reading .subnav nav a{font-size:clamp(12px,3.36vw,16px)}
+ .reading .subnav nav a small{display:none}
+ .reading .wrap.grid{width:88vw}
+}
 </style></head>
 <body class="dongshan" id="top">
+<script>if(window.self!==window.top&&new URLSearchParams(location.search).has('reader'))document.body.classList.add('reading')</script>
 <header><div class="wrap head">
-<a class="back" href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 民生</a><nav aria-label="其他街区"><a  data-stop="坑口站" href="kengkou.html">坑口</a><a  data-stop="陈家祠站" href="xiguan.html">西关</a><a aria-current=page data-stop="东山口站" href="dongshan.html">东山口</a><a  data-stop="体育西路站" href="tianhe.html">天河</a></nav><div class="h-tools"><a class="start" href="index.html#home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg> 下一站，广州</a><button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg> 复制链接</button></div></div></header>
+<a class="back" href="index.html#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 民生</a><nav aria-label="其他街区"><a  data-stop="坑口站" href="kengkou.html">坑口</a><a  data-stop="陈家祠站" href="xiguan.html">西关</a><a aria-current=page data-stop="东山口站" href="dongshan.html">东山口</a><a  data-stop="体育西路站" href="tianhe.html">天河</a></nav><div class="h-tools"><a class="start" href="index.html#home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg> 下一站，广州</a><button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg> 复制链接</button></div></div></header>
 <main>
 <div class="hero" data-station="东山口站"><div class="heroImage"><img src="dongshan-cover.jpg" alt="恤孤院路上的逵园，院墙后是红砖外墙与白色廊柱" fetchpriority="high"></div><div class="wrap inner">
 <div class="headwords">
@@ -274,7 +290,7 @@ article .sealbox,article .localFilm{border-radius:16px}
 <p class="subtitle">循着门楣上的「1922」找旧址</p>
 <div class="infoline"><a href="#metro"><span class="line line1">1</span><span class="line line6">6</span><span>号线换乘</span></a><a href="#walk" title="查看出站步行路线和沿途停留建议"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>步行游览 1.5–2 小时</a></div></div></div>
 <a class="viewphoto" aria-label="查看封面大图，恤孤院路上的逵园，院墙后是红砖外墙与白色廊柱" data-full href="dongshan-cover.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="m3 17 5-4 3 2 4-5 6 6"/></svg> 2025 · MoAiSang</a></div>
-<div class="navigator"><div class="wrap subnav"><a class="top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg>东山口</a><a class="switchback" href="index.html#streets" aria-label="返回民生"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg></a><nav aria-label="本文目录"><a href="#about"><small>01</small>街区来历</a><a href="#life"><small>02</small>街坊日常</a><a href="#metro"><small>03</small>地铁故事</a><a href="#walk"><small>04</small>出站走法</a><a href="#sources"><small>05</small>出处</a></nav><a class="backdir" href="index.html#streets">民生 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><div id="progress"></div></div>
+<div class="navigator"><div class="wrap subnav"><a class="top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="m8 19-2 3m10-3 2 3M7 6h10v6H7zM7 15h2m6 0h2"/></svg>东山口</a><a class="switchback" href="index.html#overview" aria-label="返回民生"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg></a><nav aria-label="本文目录"><a href="#about"><small>01</small>街区来历</a><a href="#life"><small>02</small>街坊日常</a><a href="#metro"><small>03</small>地铁故事</a><a href="#walk"><small>04</small>出站走法</a><a href="#sources"><small>05</small>出处</a></nav><a class="backdir" href="index.html#overview">民生 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div><div id="progress"></div></div>
 <div class="wrap grid"><article><p class="intro">找一座已经消失的房子，可以先看它的邻居。恤孤院路上，一幢红砖洋楼的名字和四个数字，曾帮人找回一段历史的位置。</p><a class="shortWatch" href="#watch">▶　看动画里的东山口　↓</a><p class="mobileExit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 东山口站 · E、F 口往新河浦</p><section class="part" id="about"><div class="section-id">01<i></i>街区来历</div><h2>从一个站名，走进三片街巷</h2><h3>东山口和新河浦有什么关系？</h3><p>东山口是这趟路的下车站。出站后，署前路是换乘和出行的通道，庙前直街与龟岗能看到商铺和菜市场，再往恤孤院路、新河浦路走，低层住宅和院墙逐渐密起来。我们今天要走的新河浦，是越秀区的一片历史文化街区。<sup><a href="#ref-1" aria-label="来源 1，越秀区政府">[1]</a><a href="#ref-2" aria-label="来源 2，越秀区融媒体中心">[2]</a><a href="#ref-3" aria-label="来源 3，羊城晚报 · 广州市国资委转载">[3]</a></sup></p><h3>先有学堂，再有一座座侨宅</h3><p>这里原在广州古城大东门外。清末民初，教会陆续在寺贝通津、培正路一带兴办学校，校舍和礼堂带来新的建筑样式。到了二十世纪二三十年代，华侨、医生、教师和实业家等在东山聚居。红砖外墙、西式廊柱与岭南人家熟悉的前庭后院，出现在同一幢房子里。<sup><a href="#ref-4" aria-label="来源 4，广州日报">[4]</a></sup></p><h3>逵园怎么成了找路的线索？</h3><p>据《广州日报》梳理，1971 年，曾参加中共三大的徐梅坤回广州寻访会址。他记得开会时从窗前望出去，能看见「逵园」二字和楼顶的「1922」。当年的会场已经难寻，这幢相邻的楼却仍在。顺着他记忆里的视线，寻访者有了辨认会址的重要参照。<sup><a href="#ref-4" aria-label="来源 4，广州日报">[4]</a></sup></p></section><section class="part" id="life"><div class="section-id">02<i></i>街坊日常</div><h2>买菜的人和看展的人走同一条路</h2><h3>从庙前直街拐向龟岗</h3><p>在庙前直街，小店把招牌挂在行人的视线里。再走到龟岗大马路，招呼人停下来的换成鲜花、瓜果和腊味。越秀区融媒体中心记载，东山肉菜市场由社区在二十世纪六十年代自发建起。认识一个街区，可以从居民每天反复走的这几百步开始。<sup><a href="#ref-2" aria-label="来源 2，越秀区融媒体中心">[2]</a></sup></p><h3>院墙外，老车站旁多了座椅</h3><p>东山大街靠近中共三大会址的地方，原先是东山（龟岗）公交总站和几块零碎空地。改造时留下榕树，添了座椅、灯光，形成东山印象广场。春节前这里办过花市，入夏前又摆开咖啡、文创和非遗摊位。没有市集的日子，树下照样有地方让人坐一会儿。<sup><a href="#ref-5" aria-label="来源 5，广州越秀发布">[5]</a></sup></p><h3>春园和会址，记得分开看</h3><p>恤孤院路是寻找中共三大会址的地方。新河浦路上另外三幢并排的小楼才是春园，门牌是 22、24、26 号。1923 年春夏，中共中央机关主要在其中的 24 号办公，部分与会代表也曾在这里居住、讨论文件。沿着这两条街走一趟，就能把开会、工作和起居的地点分开。<sup><a href="#ref-6" aria-label="来源 6，越秀区融媒体中心">[6]</a><a href="#ref-7" aria-label="来源 7，越秀区政府">[7]</a></sup></p></section><section class="part" id="metro"><div class="section-id">03<i></i>地铁故事</div><h2>东山口站的七十七级台阶</h2><div class="localFilm" id="watch"><div class="localText"><small>东山口站 · 沿线一瞥</small><h3>在地图上，找那座红砖洋楼</h3><p>动画用几秒钟标出了东山口。回到恤孤院路，试试从街对面认出建筑的轮廓。</p></div>
  <div class="inlinePlayer"><video controls playsinline webkit-playsinline preload="none" poster="shot-dongshan.webp" aria-label="一条线读懂广州" src="line1-web.mp4"></video><button class="rollClip" aria-label="播放一条线读懂广州"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L19 12L8 19Z"/></svg></button></div>
  <div class="timeChoices"><button type="button" data-cue="49" data-until="53">看东山口<span>00:49</span></button><button type="button" data-cue="45" data-until="57">连看三个街区<span>00:45</span></button><button type="button" data-cue="0" data-until="90">从头看<span>00:00</span></button></div>
@@ -292,7 +308,7 @@ article .sealbox,article .localFilm{border-radius:16px}
  <button type="button" class="print" data-print><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7M6 17H3V9h18v8h-3M6 14h12v8H6z"/></svg> 打印这篇导览</button>
  </div></aside></div>
 </main>
-<footer><div class="wrap foot"><a href="index.html#streets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 民生</a><a href="#top" class="footup">回到页首 ↑</a><a href="tianhe.html" data-stop="体育西路站" class="footnext">再读一站　<b>天河</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div></footer>
+<footer><div class="wrap foot"><a href="index.html#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7m-7-7h18"/></svg> 民生</a><a href="#top" class="footup">回到页首 ↑</a><a href="tianhe.html" data-stop="体育西路站" class="footnext">再读一站　<b>天河</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7m7-7H3"/></svg></a></div></footer>
 <dialog id="large"><form method="dialog"><button type="submit" aria-label="关闭大图">×</button></form><img alt=""><div><span></span><a href="#credits">图片出处</a></div></dialog>
 <div id="toast" role="status" hidden></div><div id="manual" hidden><label>长按或选中复制网址<input readonly value="https://baaqieskipper-wq.github.io/guangzhou-metro/dongshan.html"></label><button type="button" aria-label="关闭链接">×</button></div><script>(() => {
 'use strict';
@@ -404,4 +420,16 @@ if(m.showModal){
  hint.append(start,document.createElement('i'),end);hero.appendChild(hint);
  setTimeout(()=>hint.remove(),2450)
 })();
+
+// Scrolling within a story should take no extra steps in the outer browser history.
+if(document.body.classList.contains('reading')){
+ document.addEventListener('click',e=>{
+   const link=e.target.closest('a[href^="#"]');
+   if(!link||!link.hash||e.defaultPrevented)return;
+   const target=document.getElementById(link.hash.slice(1));
+   if(!target)return;
+   e.preventDefault();
+   target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})
+ });
+}
 </script></body></html>

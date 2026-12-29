@@ -963,7 +963,7 @@ body[data-section] .my:hover{color:#fff;background:none}
 #experience .epilogue footer{border-color:#ffffff13}
 #experience .endWords p,.souvenir p{color:#cacace;font-weight:450}
 #experience .souvenir h2{line-height:1.18}
-#experience .passActions button[data-jump="2"]{display:none}
+
 #run .passage[aria-hidden=true] .passWords{pointer-events:none}
 #experience .mapPass{visibility:hidden}
 #experience.calm .mapPass{visibility:visible}
@@ -1459,7 +1459,7 @@ body.isHome #experience.express{--moving:354svh}
 /* A restrained glass surface belongs to controls, away from the film and the reading column. */
 body[data-section] header{background:linear-gradient(180deg,#080809e8,#050506ce);backdrop-filter:blur(17px) saturate(132%);-webkit-backdrop-filter:blur(17px) saturate(132%);box-shadow:inset 0 -1px #ffffff09}
 body[data-section] #header{height:var(--head);gap:10px}
-body[data-section] #topnav, #experience .seeStops,#experience .streetAccess,.districtStory .readNext,#experience #routeStage .rideScale,.isSix .dialect{
+body[data-section] #topnav, #experience .seeStops,#experience .streetAccess,#experience #routeStage .rideScale,.isSix .dialect{
  background:linear-gradient(145deg,#ffffff12,transparent 48%,#ffffff05),#2020238a;
  box-shadow:inset 0 1px 0 #ffffff24,inset 1px 0 0 #ffffff10,inset -1px -1px 0 #ffffff12,0 4px 15px #0002;
  border:1px solid #ffffff0f;
@@ -1495,43 +1495,11 @@ body[data-section] :is(.primary,.stationBtn,.cleanLight,.playStart,.streetAccess
 #experience .playStart,#experience .cleanLight,.isSix #platformWalk{box-shadow:inset 0 1px 1px white,0 4px 19px #0003}
 body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-section] .realPhotos button{outline:1px solid #ffffff19;outline-offset:-1px}
 #app .filmTile>div span{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px #ffffff30,inset 0 0 0 1px #ffffff25}
-#app .neighborhoods{width:min(89.6vw,1430px);max-width:none;margin:auto;min-height:calc(100svh - var(--head));padding-block:clamp(30px,6vh,94px) 30px;color:#f8f8fa}
-.districtTop{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(25px,4.8vh,62px)}
-#app .neighborhoods h1{font-size:clamp(50px,min(5.5vw,8.5svh),92px);font-weight:670;letter-spacing:-.025em;line-height:1.1;margin:0}
-.streetRoute,.streetLead,.districtStory p{margin:0}
-.streetRoute{display:flex;align-items:center;gap:.8em;margin:0 0 17px;color:#c8c8cd;font-size:clamp(13px,1.1vw,17px);letter-spacing:.055em}
-.streetRoute b{display:grid;place-items:center;border-radius:100%;background:#ffd049;color:#211708;font:650 .9em/1 Arial;width:1.52em;height:1.52em}
-.streetLead{color:#c4c4c9;font-size:clamp(16px,1.45vw,23px);line-height:1.52;margin:0 0 5px}
-.districtTracks{display:grid;grid-template-columns:var(--columns,1fr 1fr 1fr 1fr);gap:clamp(14px,1.35vw,25px);transition:grid-template-columns .68s cubic-bezier(.19,.81,.15,1)}
-.districtCardWrap{min-width:0}
-#app a.districtStory{display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;width:100%;background:#141416;min-height:clamp(364px,55vh,660px);height:100%;border-radius:20px;padding:clamp(19px,1.75vw,31px);color:#fff;box-shadow:0 8px 21px #0003}
-.districtStory img,.districtStory:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;background-size:cover;background-position:center}
-.districtStory img{transition:transform .85s cubic-bezier(.19,.81,.15,1)}
-.districtStory:before{content:'';z-index:-1;background:linear-gradient(0deg,#040405f5,#06060991 27%,#0001 58%,#0005);border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff18}
-.districtStory .address{position:absolute;top:20px;left:19px;display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.16;background:#0d0e10a1;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;padding:7px 13px 7px 8px;border-radius:40px;box-shadow:inset 0 1px #ffffff38,inset 0 0 0 1px #ffffff18}
-.districtStory .address span{display:inline-grid;place-items:center;font:650 12px/1 system-ui,sans-serif;letter-spacing:0;width:24px;height:24px;background:#ffd04b;color:#17150f;border-radius:50%}
-.districtStory .readNext{position:absolute;top:20px;right:19px;width:38px;height:38px;display:grid;place-items:center;color:#fff}
-.districtStory svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;transition:transform .4s ease}
-#app .storyWords h2{font-weight:625;font-size:clamp(32px,3.3vw,54px);letter-spacing:-.02em;margin:0 0 .36em;line-height:1.15}
-#app .storyWords p{font-size:clamp(14px,1.12vw,18px);line-height:1.65;color:#e6e6e9;min-height:3.3em;max-width:14em;text-wrap:balance}
-.streetFoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;font-size:13px;color:#a7a7ae}
-.streetFoot a{display:inline-flex;align-items:center;gap:4px;color:#eee;font-size:15px;white-space:nowrap;min-height:40px}
-.streetFoot svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7}
 @media(hover:hover) and (pointer:fine){
  #experience :is(.streetAccess,.seeStops):hover{background-color:#36363ab5;color:#fff}
  #experience :is(.streetAccess,.seeStops):hover svg{transform:translateX(3px)}
- .districtStory:is(:hover,:focus-visible) .readNext svg{transform:translate(2px,-2px)}
- .districtStory:is(:hover,:focus-visible) img{transform:scale(1.045)}
- .streetFoot a:hover{color:#ffce45}
 }
-@media(max-width:1000px){
- #app .neighborhoods{width:88vw;padding-top:36px}
- .districtTracks{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
- #app a.districtStory{min-height:clamp(275px,33vh,405px)}
- .streetLead{font-size:16px}
- .districtStory .readNext{width:34px;height:34px}
- #app .storyWords p{min-height:0;max-width:100%}
-}
+
 @media(max-width:760px){
  body[data-section] #topnav{gap:0;padding:3px;font-size:13px}
  body[data-section] #topnav a{padding:0 12px;min-height:32px;letter-spacing:0}
@@ -1539,30 +1507,8 @@ body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-se
  #experience .welcomeActions{gap:12px}
  #experience .seeStops,#experience .streetAccess{padding:0 1.23em;min-height:44px}
  #experience #routeStage .rideScale button{min-height:34px;min-width:62px}
- #app .neighborhoods{width:89.6vw;padding-top:27px}
- .districtTop{display:block;margin-bottom:21px}
- #app .neighborhoods h1{font-size:clamp(38px,9vw,52px);letter-spacing:-.025em}
- .streetRoute{margin:0 0 11px;font-size:12px}
- .streetLead{font-size:14px;margin:8px 0 0}
- .streetFoot{margin-top:12px;font-size:11px}
- .streetFoot a{font-size:13px}
- .districtStory .address{top:15px;left:15px;font-size:13px}
- .districtStory .readNext{top:15px;right:15px}
 }
-@media(max-width:610px){
- .districtTracks{grid-template-columns:1fr;gap:12px}
- #app a.districtStory{padding:17px 19px;min-height:clamp(145px,17.8svh,200px);border-radius:15px}
- .districtStory:before{background:linear-gradient(90deg,#040405c9 0%,#05060a57 72%,#0c101421),linear-gradient(0deg,#0006,transparent 90%)}
- .districtStory .address{position:absolute;top:16px;left:19px;box-shadow:none;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;font-size:13px;gap:7px}
- .districtStory .address span{width:21px;height:21px;font-size:11px}
- .districtStory .readNext{right:16px;top:15px;width:32px;height:32px}
- #app .storyWords h2{font-size:30px;margin-bottom:.2em}
- #app .storyWords p{font-size:14px;line-height:1.42}
- .districtCardWrap:nth-child(1) img{object-position:center 60%}
- .districtCardWrap:nth-child(2) img{object-position:center 45%}
- .districtCardWrap:nth-child(3) img{object-position:center 57%}
- .districtCardWrap:nth-child(4) img{object-position:center 45%}
-}
+
 @media(max-width:383px){
  body[data-section] #header{padding-inline:4%;gap:5px}
  body[data-section] #topnav a{padding-inline:9px}
@@ -1572,8 +1518,6 @@ body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-se
 @media(max-width:344px){
  body[data-section] #topnav a{padding:0 7px;font-size:12px}
  body[data-section] #header .logo b{font-size:14px}
- .streetFoot span{max-width:13em}
- #app .storyWords p{font-size:13px}
  #experience .streetAccess{font-size:13px;padding:0 1em}
 }
 @media(max-height:640px) and (orientation:landscape){
@@ -1583,15 +1527,9 @@ body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-se
  #experience #routeStage .rideScale button:after{bottom:1px}
 }
 @media(prefers-reduced-motion:reduce){
- #topnav .navLens,#app .districtStory img,#app .districtTracks,#app .districtStory svg,.isSix .voiceLens,body[data-section] :is(button,a){transition:none!important}
+ #topnav .navLens,.isSix .voiceLens,body[data-section] :is(button,a){transition:none!important}
 }
-#app a.districtStory{justify-content:flex-start;text-align:left}
-#app .storyWords{width:100%;text-shadow:0 2px 12px #0009}
-#app .storyWords p{text-wrap:pretty}
-#app .districtStory:focus-visible{outline:2px solid #ffd04b;outline-offset:4px}
-@media(max-width:610px){
- .districtStory:before{background:linear-gradient(90deg,#040405c9 0%,#05060a4f 74%,#0c101418),linear-gradient(0deg,#0008,transparent 88%)}
-}
+
 @media(max-width:345px){
  #experience #routeStage .rideScale button{min-width:54px;padding-inline:.65em}
  #experience .goExplore{gap:8px}
@@ -1602,119 +1540,201 @@ body[data-section] #app .filmTile>div,body[data-section] .realCover,body[data-se
 
 /* The reduced-motion journey is a normal document. Constrain the first-screen jump target. */
 #experience.calm #skipJourney{bottom:auto;top:calc(var(--screen) - 45px);height:38px}
-@media(min-width:1001px){
- #app .storyWords p{text-wrap:balance}
-}
+
 @media(max-height:640px) and (orientation:landscape){
  #experience.calm #skipJourney{top:calc(var(--screen) - 55px)}
 }
 
 #historyLayer .unit:after{width:100%;transform-origin:left;transform:scaleX(var(--portion,.26667))}
-
-/* The four photographs share a horizon and a single, continuous rail. */
-#experience .lineOverview{background:#050506}
+/* One choice of station. The rail adapts to the available display area. */
+#experience .lineOverview{
+ --insetX:max(6vw,calc((100vw - 1480px)/2),env(safe-area-inset-left));
+ --lineY:calc(100% - 5.8svh);
+ justify-content:flex-start;background:#050506;color:#fff;
+ padding:0;overflow:hidden
+}
 #experience .lineOverview:before{display:none}
-#city .stationStrip{position:absolute;inset:0 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));isolation:isolate;height:58%;z-index:1}
-.stationStrip .pickStop{display:flex;position:relative;isolation:isolate;align-items:flex-end;justify-content:center;color:white;min-width:0;cursor:pointer}
-.lineOverview .pickStop img,.lineOverview .pickStop:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.lineOverview .pickStop img{filter:saturate(.89);transition:filter .48s ease}
-.lineOverview .pickStop:before{content:"";z-index:-1;background:linear-gradient(0deg,#050506 0%,#060608a9 23%,transparent 63%,#0001)}
-.lineOverview .pickStop:first-child img{object-position:71% center}
-.lineOverview .pickStop:nth-child(2) img{object-position:52% center}
-.lineOverview .pickStop:nth-child(3) img{object-position:44% center}
-.lineOverview .pickStop:last-child img{object-position:53% center}
-.lineOverview .pickStop+.pickStop{border-left:1px solid #0c0c0d}
-.stationStrip:after,.stationStrip:before{content:"";position:absolute;inset:auto 0 0;height:2px;pointer-events:none;z-index:2;background:#ffffff36}
-.stationStrip:after{transform-origin:left;background:var(--gold);transform:scaleX(var(--toward,1));box-shadow:0 0 10px #ffcf3142}
-.pickStop i{position:absolute;display:block;width:14px;height:14px;background:#080808;border:3px solid var(--gold);border-radius:50%;left:50%;bottom:1px;transform:translate(-50%,50%);z-index:3;opacity:var(--show);transition:box-shadow .35s,background .35s}
-.stationStrip .nodeWords{display:flex;align-items:center;flex-direction:column;gap:8px;margin:0 0 clamp(22px,4svh,56px);opacity:var(--show);transition:transform .48s cubic-bezier(.2,.8,.15,1)}
-.stationInk{display:flex;align-items:center;gap:10px;font-size:clamp(24px,min(3.4vw,5svh),66px);font-weight:650;letter-spacing:-.036em;line-height:1.16}
-.stationInk small{color:var(--gold);font-size:.4em;font-weight:580;font-variant-numeric:tabular-nums;align-self:flex-start;margin-top:.32em;letter-spacing:.03em}
-.subStop{display:flex;align-items:center;gap:3px;font-size:clamp(13px,1.2vw,18px);color:#eeeeef;font-weight:450}
-.subStop svg,.backToLine svg{height:1em;width:1em;stroke:currentColor;stroke-width:1.9;fill:none}
-#experience .lineOverview .entryText{height:42%;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:25px;max-width:1520px}
-#experience .lineOverview #where{color:#e1e1e4;gap:10px;font-size:clamp(13px,1.2vw,19px)}
-#experience .lineOverview #where b{display:grid;place-items:center;border-radius:50%;height:1.5em;width:1.5em;font:700 .86em/1 Arial;color:black;background:var(--gold);padding:0}
-.lineEnds{font:normal 1.2em/1 Arial;color:var(--gold)}
-#experience .lineOverview #destination{font-size:clamp(34px,min(5.4vw,8svh),104px);line-height:1.19;margin:2.1svh 0 1.5svh -.04em;letter-spacing:-.048em}
-#experience .lineOverview #ask{font-size:clamp(15px,min(1.48vw,2.35svh),23px);color:#b1b1b6;font-weight:400;line-height:1.55}
-#experience .lineOverview .goExplore{gap:14px;flex-shrink:0;margin:0}
-#experience .stopOverview:before{background:linear-gradient(0deg,#000f,#0506067f 42%,transparent 70%,#000c),linear-gradient(90deg,#0007,#0000 79%)}
-#city.stopOverview .stationStrip{height:clamp(64px,11svh,108px);width:min(62%,690px);left:var(--edge);opacity:var(--show)}
-.stopOverview .stationStrip:before,.stopOverview .stationStrip:after{left:12.5%;right:12.5%}
-.stopOverview .stationStrip:after{transform:scaleX(var(--stop,0));transition:transform .72s cubic-bezier(.25,.7,.15,1)}
-.stopOverview .stationStrip .stationInk{font-size:clamp(15px,1.44vw,22px);font-weight:500;letter-spacing:0;text-shadow:0 1px 6px #0008}
-.stopOverview .stationStrip .nodeWords{margin-bottom:19px}
-.stopOverview .stationInk small{display:none}
-.stopOverview .stationStrip a[aria-current] .stationInk{color:var(--gold)}
-.stopOverview .stationStrip i{width:10px;height:10px;border-width:2px}
-.stationStrip a[aria-current] i,.stationStrip a:focus-visible i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c38,0 0 18px #ffda58ad}
-.stopOverview .cityRoute{display:flex;align-items:center;justify-content:space-between}
-.stopOverview .backToLine{display:flex;align-items:center;padding:10px 0;gap:5px;font-size:14px}
-.backToLine svg{transform:rotate(180deg)}
-#experience .stopOverview .credits{margin:0}
-#experience .localRoute .rideHud{justify-content:flex-start;gap:10px;pointer-events:none}
-@media(hover:hover){
- .lineOverview .stationStrip:has(.pickStop:hover) .pickStop:not(:hover) img{filter:saturate(.7) brightness(.69)}
- .stationStrip .pickStop:hover .nodeWords{transform:translateY(-5px)}
- .stationStrip .pickStop:hover i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c38,0 0 18px #ffda5880}
- .stationStrip .pickStop:hover .stationInk,.backToLine:hover{color:var(--gold)}
-}
-@media(max-width:830px) and (min-height:521px){
- #city.lineOverview .stationStrip{height:55%}
- #experience .lineOverview .entryText{height:45%;justify-content:center;align-items:center;flex-direction:column;text-align:center;gap:clamp(18px,3.8svh,44px)}
- #experience .lineOverview #where{justify-content:center}
- #experience .lineOverview #destination{font-size:min(9.2vw,6svh);margin:2svh -.24em 1.8svh 0}
- #experience .lineOverview #ask{font-size:clamp(12px,3.5vw,16px)}
- #city.stopOverview .stationStrip{width:86%;left:7%}
-}
-@media(max-width:690px){
- .stationInk{font-size:clamp(17px,5.2vw,29px);flex-direction:column;gap:6px}
- .stationInk small{align-self:center;font-size:11px;line-height:1.3}
- .subStop{font-size:clamp(11px,2.97vw,14px);gap:1px}
- .pickStop i{width:12px;height:12px;border-width:2.5px}
- #experience .stopOverview .entryText{margin-bottom:7svh}
- #experience .stopOverview .credits a{font-size:10px}
- .stopOverview .backToLine{font-size:13px}
- .stopOverview .stationStrip .stationInk{font-size:14px}
-}
-@media(max-height:520px){
- #city.lineOverview .stationStrip{height:56%}
- #experience .lineOverview .entryText{height:44%;gap:4px}
- .stationStrip .nodeWords{margin-bottom:16px;gap:4px}
- .stationInk{flex-direction:row;font-size:5.4svh;gap:5px}
- .stationInk small,.subStop{font-size:11px}
- #experience .lineOverview #destination{font-size:min(5.4vw,7.3svh)}
- #experience .lineOverview #ask,#experience .lineOverview #where{font-size:12px}
- #experience .lineOverview .goExplore{gap:8px}
- #city.stopOverview .stationStrip{height:40px;left:var(--edge);width:65%}
- .stopOverview .stationStrip .nodeWords{margin-bottom:11px}
- #experience .stopOverview .entryText{margin-bottom:1.6svh}
- #experience .stopOverview .cityRoute{padding-bottom:0}
-}
-@media(max-width:610px) and (max-height:520px){
- #experience .lineOverview #where,#experience .lineOverview #ask,.lineOverview small{display:none}
- #experience .lineOverview .entryText{flex-direction:column;justify-content:center}
- #experience .lineOverview #destination{font-size:clamp(20px,6svh,27px);margin:0}
-}
-@media(prefers-reduced-motion:reduce){.stationStrip *,.stopOverview .stationStrip:after{transition:none!important}}
-
-#city .stationStrip .pickStop{isolation:auto}
-#city .stationStrip .pickStop i{z-index:4}
-#city.lineOverview .stationStrip .pickStop img{z-index:-2}
-#city.lineOverview .stationStrip .pickStop:before{z-index:-1}
-.stopOverview .stationStrip:after{display:none}
-.alongTrack,.alongRunner{position:absolute;inset:auto 12.5% 0;height:2px;pointer-events:none;z-index:3}
-.alongTrack{background:var(--gold);transform-origin:left;transform:scaleX(var(--stop,0))}
-.alongRunner{transform:translateX(calc(var(--stop,0)*100%));z-index:5}
-.alongRunner:before{content:'';position:absolute;width:10px;height:10px;top:-4px;left:-5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #ffcd3c36,0 0 15px #ffda5880}
-#city.stopOverview .pickStop[aria-current] i{background:#151515;box-shadow:none}
-#city .cityImages .departing{opacity:1}
-#experience .mapPass .passActions{justify-content:flex-start}
+#city .atlasIntro{display:flex;align-items:center;justify-content:space-between;gap:1em;flex:none;
+ padding:0 var(--insetX);height:26%;min-height:116px;opacity:var(--show);
+ transform:translateY(calc((1 - var(--show)) * 16px))}
+#city #where{display:flex;gap:10px;font-size:clamp(13px,1.14vw,18px);color:#d2d2d6;letter-spacing:.02em;margin:0;font-weight:500}
+#city #where b{display:grid;place-items:center;color:#181715;font:700 .84em/1 Arial;width:1.56em;height:1.56em;background:var(--gold);border-radius:50%;padding:0}
+#city #where span{display:inline-block;width:2.5em;height:1px;background:currentColor;position:relative;margin-right:1px}
+#city #where span:after{content:'';width:.42em;height:.42em;position:absolute;right:0;top:50%;border-right:1px solid;border-top:1px solid;transform:translateY(-50%) rotate(45deg)}
+#experience #city #destination{font-weight:640;font-size:clamp(38px,min(5.1vw,7.2svh),87px);line-height:1.16;letter-spacing:-.048em;margin:.24em 0 0 -.03em}
+.throughLine,.returnStop{display:inline-flex;align-items:center;justify-content:center;gap:.6em;white-space:nowrap;
+ background:#ffffff0c;color:#f5f5f7;box-shadow:inset 0 0 0 1px #ffffff34;border-radius:30px;
+ min-height:44px;font-size:clamp(14px,1.12vw,18px);padding:0 1.36em;font-weight:500;transition:background-color .3s}
+.throughLine{margin-top:1.55em}
+#city svg,.returnStop svg,#watchHere.readHere .passLink svg{height:1.08em;width:1.08em;stroke:currentColor;stroke-width:1.85;fill:none}
+.stationStrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;isolation:isolate;flex:1;min-height:0;max-width:100%;width:100%;margin:0 auto}
+#city .pickStop{display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;
+ flex-direction:column;box-sizing:border-box;position:relative;min-width:0;min-height:0;
+ padding:0 clamp(20px,2.45vw,72px) calc(5.8svh + clamp(24px,4svh,90px));
+ color:#fff;text-align:left}
+.townPhoto,.townPhoto img,.townPhoto:before{width:100%;height:100%;position:absolute;inset:0;overflow:hidden;z-index:-1}
+.townPhoto img{object-fit:cover;object-position:50% center;transform:scale(calc(var(--zoom,1) * var(--near,1)));transition:filter .36s}
+.pickStop:first-child img{object-position:70% 50%}.pickStop:nth-child(3) img{object-position:42% 50%}
+.townPhoto:before{content:"";z-index:1;background:linear-gradient(180deg,#0001,transparent 19%,#06070a05 34%,#050506ba 65%,#050506 97%)}
+.pickStop+.pickStop .townPhoto{border-left:1px solid #0c0c0d}
+.nodeWords,.stopNo,.nodeArrow,.pickStop i{opacity:var(--show);position:relative}
+.stopNo{display:flex;align-items:center;gap:8px;font-weight:520;color:#fafafa;letter-spacing:.01em;font-size:clamp(12px,min(1.17vw,1.98svh),18px);line-height:1.4}
+.stopNo b{font:650 1em/1.2 Arial;color:var(--gold);font-variant-numeric:tabular-nums}
+.nodeWords{display:flex;flex-direction:column;align-items:flex-start;gap:1.18svh;line-height:1.2}
+.nodeWords strong{display:block;font-weight:650;font-size:clamp(28px,min(3.6vw,5.3svh),72px);letter-spacing:-.036em}
+.nodeWords>span{font-weight:400;font-size:clamp(13px,min(1.04vw,1.91svh),19px);line-height:1.55;color:#e3e3e7;text-wrap:pretty;min-height:3.1em}
+.nodeArrow{display:grid;place-items:center;position:absolute;right:clamp(18px,2.25vw,60px);bottom:calc(9.8svh + clamp(41px,3.26vw,59px) + 1.18svh);
+ width:clamp(30px,2.9vw,48px);aspect-ratio:1;border-radius:50%;background:#ffffff12;box-shadow:inset 0 0 0 1px #ffffff36;transition:background .35s,transform .4s}
+.stationStrip:before,.alongTrack{content:"";position:absolute;height:2px;left:0;top:var(--lineY);width:100%;background:#ffffff30;pointer-events:none;opacity:var(--show)}
+.alongTrack{background:#ffcb33;transform-origin:left;transform:scaleX(calc(var(--toward,1) * var(--lineEnd,1)));box-shadow:0 0 10px #ffcd3120}
+.pickStop i,.alongTrack b{display:block;position:absolute;left:50%;top:calc(var(--lineY) + 1px);width:12px;height:12px;transform:translate(-50%,-50%);border-radius:50%;background:#09090a;border:2px solid var(--gold);z-index:2}
+.alongTrack b{left:100%;top:50%;width:7px;height:7px;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.pickStop[aria-current] i,.pickStop:focus-visible i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c30,0 0 22px #ffcf315c}
+.pickStop:focus-visible{outline-offset:-4px}
+#experience .rideHud{justify-content:flex-start;gap:12px;pointer-events:none}
+#experience .returnStop{pointer-events:auto;padding-inline:1.03em;gap:.3em;font-size:14px;background:#0b0b0d66}
+.returnStop svg{transform:rotate(180deg)}
+#experience #routeStage .rideScale{padding:3px 5px;bottom:max(env(safe-area-inset-bottom),3.5%);background:#1d1d20b8;border:1px solid #ffffff24;backdrop-filter:blur(18px) saturate(130%);-webkit-backdrop-filter:blur(18px) saturate(130%)}
+#experience #routeStage .rideScale button{min-height:42px;min-width:clamp(72px,6vw,100px)}
+#experience #routeStage .rideScale button[aria-current=step]{background:#ffffff13;color:#fff}
+#run .mapPass .passActions,#run .craftPass .passActions{justify-content:flex-start}
+#experience .objectView svg.exhibit{width:100%;height:auto;max-height:53svh;fill:none;stroke:none;filter:drop-shadow(0 8px 20px #1f0c0477)}
+#experience .craftPass #streetLead{max-width:23em}
+#experience .craftPass #walkFull svg{width:1.07em;height:1.07em;fill:none;stroke:currentColor;stroke-width:2}
+#watchHere.readHere .hereMedia{background:#fff}
+#watchHere.readHere .playerBar strong{white-space:nowrap}
+#watchHere.readHere .hereFoot{min-height:0;padding-block:11px max(11px,env(safe-area-inset-bottom))}
+#watchHere.readHere .playerBar{min-height:0;padding-block:max(10px,env(safe-area-inset-top)) 10px}
+#watchHere.readHere :is(button,a){min-height:42px}
+#watchHere.readHere #shutHere{min-width:42px}
+#watchHere.readHere .hereFoot .passLink{display:flex;align-items:center;color:#efeff0;gap:.32em}
 .isSix .sixLine .walkRail{position:absolute;inset:12px 8.3333% auto;height:2px;transform-origin:left;transform:scaleX(calc(var(--stop-index,0) / 5));background:var(--gold);transition:transform .66s cubic-bezier(.24,.75,.16,1)}
 .isSix .sixLine:after{background:var(--gold);box-shadow:0 0 0 4px #151515,0 0 0 5px var(--gold),0 0 20px #ffc830aa;transition:left .66s cubic-bezier(.24,.75,.16,1)}
 .isSix .sixLine button[aria-pressed=true]{color:var(--gold)}
-@media(prefers-reduced-motion:reduce){.isSix .sixLine .walkRail,.isSix .sixLine:after{transition:none}}
+@media(hover:hover){
+ .throughLine:hover,#experience .returnStop:hover{background:#ffffff25}
+ .stationStrip:has(.pickStop:hover) .pickStop:not(:hover) img{filter:saturate(.7) brightness(.76)}
+ .pickStop:hover i{background:var(--gold);box-shadow:0 0 0 6px #ffcd3c38,0 0 18px #ffda5880}
+ .pickStop:hover .nodeArrow{background:#ffffff35;transform:translateX(3px)}
+}
+@media(max-width:960px){
+ #experience #routeStage .rideScale button{min-width:62px}
+ .nodeArrow{bottom:auto;top:18px;right:14px;background:#11161c80;backdrop-filter:blur(12px)}
+ #experience .objectView svg.exhibit{max-height:29svh}
+}
+@media(max-width:740px) and (min-height:490px){
+ #experience #city.lineOverview{--railX:max(calc(env(safe-area-inset-left) + 16px),6vw);padding-bottom:env(safe-area-inset-bottom)}
+ #city .atlasIntro{height:19.5%;min-height:106px;gap:4px;padding-inline:var(--railX)}
+ #experience #city #destination{font-size:clamp(23px,6.54vw,40px);white-space:nowrap;margin-top:.35em}
+ #city #where{font-size:12px;gap:8px}
+ #city #where span{width:1.8em}
+ .throughLine{font-size:clamp(12px,3.36vw,16px);padding-inline:1em;min-height:40px;gap:.35em;margin-top:1em}
+ .stationStrip{grid-template-columns:1fr;grid-template-rows:repeat(4,1fr)}
+ #city .pickStop{gap:3px;padding:0 12vw 0 calc(var(--railX) + 6.3vw);justify-content:center;align-items:flex-start}
+ .pickStop+.pickStop .townPhoto{border-left:0;border-top:1px solid #121214}
+ .townPhoto img{object-position:50% 50%}
+ .pickStop:first-child img{object-position:50% 61%}
+ .pickStop:nth-child(2) img{object-position:center 47%}
+ .pickStop:last-of-type img{object-position:50% 56%}
+ .townPhoto:before{background:linear-gradient(90deg,#050506f0 0%,#09090cb9 35%,#0d0d0f2d 85%,#0303065e),linear-gradient(0deg,#0005,transparent 68%)}
+ .stopNo{font-size:clamp(12px,min(3.25vw,2.1svh),17px);gap:7px}
+ .nodeWords{gap:.52svh}
+ .nodeWords strong{font-size:clamp(23px,min(7.45vw,4.15svh),44px)}
+ .nodeWords>span{font-size:clamp(12px,min(3.59vw,2.16svh),18px);min-height:0;color:#f5f5f6;text-shadow:0 1px 4px #0008}
+ .stationStrip:before,.alongTrack{top:0;left:var(--railX);width:2px;height:100%;transform-origin:top}
+ .alongTrack{transform:scaleY(calc(var(--toward,1) * var(--lineEnd,1)))}
+ .alongTrack b{top:100%;left:50%}
+ .pickStop i{top:50%;left:calc(var(--railX) + 1px);width:10px;height:10px}
+ .nodeArrow{top:50%;right:5%;transform:translateY(-50%);height:33px}
+ .pickStop:hover .nodeArrow{transform:translate(2px,-50%)}
+}
+@media(max-width:760px){
+ #experience .rideHud{gap:9px;left:5vw;right:5vw;top:1.7%}
+ #experience .returnStop{min-height:38px;font-size:13px;padding-inline:.82em}
+ #experience #routeHandoff{gap:6px}
+ #experience #routeHandoff i{width:min(8vw,44px)}
+ #experience .rideHud #travelTag strong,#experience #routeHandoff em{font-size:12px;white-space:nowrap}
+ #experience #routeStage .rideScale button{min-height:38px;padding-inline:.82em}
+ #experience #routeStage .rideScale{bottom:max(2.6%,env(safe-area-inset-bottom))}
+ #watchHere.readHere .playerBar{gap:8px}
+ #watchHere.readHere .hereFoot{gap:6px}
+ #watchHere.readHere .hereFoot :is(button,a){font-size:14px;white-space:nowrap}
+ #watchHere.readHere .hereFoot .stationBtn{padding-inline:1.1em}
+}
+@media(max-height:660px) and (max-width:740px){
+ #experience .objectView svg.exhibit{max-height:23svh}
+ #experience #routeStage .rideScale{bottom:max(1.25%,env(safe-area-inset-bottom))}
+ #experience #routeStage .rideScale button{min-height:34px}
+ #experience .craftPass .passWords h2{font-size:min(4.6svh,8vw)}
+ #experience #run .passWords p{font-size:14px;margin:.7em 0 1.1em}
+}
+@media(max-width:355px){
+ #city .atlasIntro{padding-inline:4.5vw}
+ .throughLine{padding-inline:.68em;font-size:12px}
+ #experience #city #destination{font-size:6.55vw}
+ #experience .rideHud{gap:6px;left:4vw;right:4vw}
+ #experience #routeStage .rideScale button{min-width:57px}
+ #watchHere.readHere .hereFoot :is(button,a){font-size:12px}
+}
+@media(max-height:489px){
+ #experience #city .atlasIntro{min-height:0;height:26%;padding-inline:6vw}
+ #experience #city #where{font-size:11px}
+ #experience #city #destination{font-size:7.3svh;margin-top:3px}
+ .throughLine{margin-top:0;min-height:36px;font-size:13px}
+ .nodeArrow{display:none}
+ #city .pickStop{padding:0 1.85vw 10svh;gap:3px}
+ .nodeWords strong{font-size:min(4vw,6.5svh)}
+ .nodeWords>span{font-size:clamp(10px,1.6vw,14px)}
+ .stopNo{font-size:11px}
+ #experience .rideHud{top:0}
+ #experience .returnStop{min-height:32px}
+ #experience #routeStage .rideScale{bottom:max(1%,env(safe-area-inset-bottom))}
+ #experience #routeStage .rideScale button{min-height:29px}
+ #experience .objectView svg.exhibit{max-height:48svh}
+ #experience .craftPass .passWords h2{font-size:6svh}
+ #experience #run .passWords p{margin:.6em 0 1em;font-size:clamp(12px,1.6vw,15px)}
+ #watchHere.readHere :is(.playerBar,.hereFoot){padding-block:3px}
+}
+@media(prefers-reduced-motion:reduce){
+ .isSix .sixLine .walkRail,.isSix .sixLine:after,.stationStrip *{transition:none!important}
+ #experience.calm #city{height:var(--screen)}
+ #experience.calm #run .rideHud{display:none}
+}
+#experience #city:focus,#experience .passage:focus,#beyond:focus{outline:none}
+#experience .rideHud{align-items:center}
+#experience #travelTag{display:flex;align-items:center;align-self:center}
+#experience #travelTag strong{line-height:1.4}
+#experience #run .rideText [data-jump="2"]{display:inline-flex;color:#fff}
+#experience #run .rideText [data-jump="2"] svg{width:1em;height:1em}
+#experience .rideHud,#experience .rideScale{padding-bottom:0}
+@media(min-width:960px){
+ #city .nodeWords>span{font-size:clamp(14px,min(1.18vw,2.06svh),20px)}
+ #city .nodeArrow{top:auto;bottom:calc(9.8svh + clamp(44px,3.66vw,62px) + 1.18svh)}
+}
+@media(max-height:490px){
+ #experience .rideHud{top:1.4%}
+}
+
+/* The line travels once between two consecutive stories. */
+#experience #travelTag:has(.previousStation){gap:0}
+#experience #travelTag .previousStation{
+  color:#f0f0f2;display:inline-flex;align-items:center;white-space:nowrap;flex:none;
+  overflow:hidden;font:inherit;font-size:14px;line-height:1.4;
+  animation:stationFold .45s cubic-bezier(.21,.78,.2,1) 1.15s forwards
+}
+#experience #travelTag .previousStation:after{
+  content:'';flex:none;width:clamp(28px,8vw,90px);height:2px;background:var(--gold);
+  transform-origin:left;animation:stationLink .72s cubic-bezier(.2,.62,.26,1) both
+}
+#experience #travelTag .previousStation+strong:before{
+  animation:stationPulse .45s ease-out .45s both
+}
+@keyframes stationLink{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes stationFold{from{max-width:13em;opacity:.95}to{max-width:0;opacity:0}}
+@keyframes stationPulse{0%{transform:scale(.6)}45%{transform:scale(1.55)}100%{transform:scale(1)}}
+@media(max-width:740px){
+ #experience #travelTag .previousStation{font-size:12px}
+}
 </style>
 </head><body>
 <header><div id="header"></div></header>
@@ -6313,33 +6333,33 @@ const stories={
   ride:'车门开了，<br>你想去哪儿？',task:'走进游戏，选一座站台，去街上找藏在建筑里的广州故事。',tip:'在游戏里选择出发站，跟着黄色指引探索街区。'
  },
  xiguan:{
-  cue:45,range:[44.22,48.76],film:'走进西关，<br>先看屋脊。',focus:'动画里的西关掠过一排屋顶。到陈家祠下车，看看屋脊上藏着哪些人物。',
-  ride:'陈家祠到了，<br>下车看看。',task:'在陈氏书院，找一束穿过木雕凤凰尾羽的光。',tip:'跟黄色指引到陈氏书院，找凤凰木雕。',
+  cue:45,range:[44.22,48.76],film:'陈家祠的屋脊，<br>藏着一台戏。',focus:'看动画里这排屋顶。走进陈氏书院，再把目光从屋脊移到一扇木雕上。',
+  ride:'找一只凤凰，<br>看光穿过去。',task:'到聚贤堂，朝木雕凤凰的尾羽望去。挪两步，羽毛之间能看见什么？',tip:'跟着黄色指引进陈氏书院，到聚贤堂找木雕凤凰。',
+  street:'光穿过木雕，<br>风穿过木门。',intro:'隔着凤凰的尾羽，能望见后面的砖墙。走到西关大屋门前，你会发现另一种留空的手艺。',reveal:'门合上了，<br>风还进得来。',answer:'西关大屋有三道门。中间一道趟栊用圆木横着排，拦住脚步，却给光和穿堂风留了路。',verb:'透过尾羽看光',undo:'再看木雕',object:'陈氏书院的木雕凤凰',detail:'走进西关大屋，推开趟栊',next:'dongshan'
  },
  dongshan:{
-  cue:49,range:[48.9,52.9],film:'红砖洋楼，<br>藏着四个数字。',focus:'在红砖与白廊柱之间，认一认东山口。',
-  ride:'在东山口，<br>借一扇窗认路。',task:'走上洋楼二层，隔着彩窗看树影。',tip:'去东山洋楼二层，找彩窗和留声机。',
-  street:'隔着一条街，<br>怎样认出旧址？',reveal:'从一扇窗，<br>找回一间会场。',intro:'1971 年，徐梅坤回广州寻找中共三大会址。他想起从会场窗口望出去，能看见对面的「逵园」和四个数字。',answer:'逵园楼顶的「1922」还在。沿着当年的视线往回找，这幢楼就成了辨认会址的重要参照。',verb:'看清楼顶的数字',undo:'再看一眼逵园',detail:'沿恤孤院路找逵园',object:'逵园与楼顶年代示意',next:'tianhe'
+  cue:49,range:[48.9,52.9],film:'红砖洋楼，<br>窗外是谁家？',focus:'沿着动画里的红墙和白廊，走进东山口。留意二楼的彩窗，窗外有一条认路的线索。',
+  ride:'走到二楼，<br>往窗外看。',task:'在东山洋楼找到彩窗，看光影落在地上。现实中，有人也靠一扇窗找回了旧址。',tip:'上东山洋楼二楼，找彩窗和留声机。',
+  street:'隔着一条街，<br>怎样认出旧址？',intro:'1971 年，徐梅坤回广州寻找中共三大会址。他记得从会场的窗口望出去，能看到对面洋楼顶上的四个数字。',reveal:'「1922」，<br>还在原处。',answer:'逵园楼顶的「1922」帮人认出了街对面的旧址。今天沿这条街走，买菜的街坊和看展的游客，常常走在同一条路上。',verb:'看清楼顶',undo:'再看逵园',detail:'从逵园到东山肉菜市场',object:'逵园与楼顶年代示意',next:'tianhe'
  },
  kengkou:{
-  cue:69,range:[68.87,74.94],film:'列车出隧道，<br>天亮了几秒。',focus:'坑口到花地湾，阳光追着黄车跑。',
-  ride:'西塱开出，<br>下一站是坑口。',task:'走到下一节车厢，留意沿途的坑口站。',tip:'坑口是沿途站。留意车门和线路图。',
-  street:'正月廿六，<br>街坊等一席菜。',reveal:'包一口生菜，<br>一家人又齐了。',intro:'坑口村的生菜会上，街坊摊开一片生菜叶，舀一勺热馅，蘸上辣椒酱。为什么偏偏是生菜？',answer:'生菜在粤语里听着像「生财」。一口包进韭菜、蚬肉和粉丝，也让搬到不同地方的亲戚每年有个约定，回坑口同坐一桌。',verb:'打开生菜包',undo:'包起生菜',detail:'跟街坊去看生菜会',object:'坑口生菜包与馅料示意',next:'xiguan'
+  cue:69,range:[68.87,74.94],film:'列车出隧道，<br>天亮了几秒。',focus:'从坑口到花地湾，阳光追着黄车跑。坐上这趟车，看看地铁什么时候驶出地面。',
+  ride:'西塱开出，<br>下一站是坑口。',task:'从西塱上车，留意经过坑口时的站牌。每年正月廿六，有些街坊会特意回来吃一顿饭。',tip:'坑口是沿途站。从西塱出发，留意车窗和站牌。',
+  street:'正月廿六，<br>街坊等一席菜。',reveal:'包一口生菜，<br>一家人又齐了。',intro:'在坑口，过了元宵还有一顿团圆饭。搬去各处的亲友回到村里，把韭菜、蚬肉和粉丝包进生菜叶。',answer:'生菜在粤语里听着像「生财」。一口包住好意头，一年一度的生菜会也让搬远了的亲戚又坐到了一起。',verb:'打开生菜包',undo:'包起生菜',detail:'读坑口村的生菜会',object:'生菜包与馅料示意',next:'xiguan'
  },
  tianhe:{
-  cue:53,range:[52.9,56.82],film:'跟着黄线，<br>找到体育场。',focus:'体育西路下车，球迷们在这里碰头。',
-  ride:'一朵花，<br>两种手艺。',task:'去天环广场，找一朵开在广彩和广绣上的花。',tip:'跟指引找天环广场，比较广彩与广绣。',
-  street:'扶梯就在眼前，<br>为什么要绕？',reveal:'让一条路，<br>给迎面的人。',intro:'下了 1 号线，你要去换 3 号线。正好有人从扶梯上来，急着出站。两队人都走直线，会在哪里碰头？',answer:'高峰期，移动护栏曾把人流分成三条通道。换乘的人绕开扶梯口，刚上来的人就有路去出口。现场通行请留意车站指引。',verb:'把两股人流分开',undo:'再看直走的路线',detail:'出站看六运人家',object:'换乘和出站人流交会示意',next:'kengkou'
+  cue:53,range:[52.9,56.82],film:'散场以后，<br>谁留在天河？',focus:'看一眼动画里的体育中心。沿体育西路走到天环广场，先找一朵藏在商场里的花。',
+  ride:'一朵花，<br>两种手艺。',task:'在天环广场，比较广彩和广绣上的花。出门往北就是体育中心，街坊的一天常从那里开始。',tip:'跟指引到天环广场，比较广彩与广绣。',
+  street:'看台散了，<br>球台又热闹了。',reveal:'同一座车站，<br>两股人流。',intro:'住在六运小区的叶彦每周有两天来体育中心打乒乓球。街坊出站去打球，乘客赶着换乘，在哪里会碰头？',answer:'体育西路站的扶梯口，换乘和出站的乘客迎面相遇。护栏让换乘的人绕几步，给出站的街坊留出路。',verb:'看人流分开',undo:'看原来走法',detail:'读体育中心与六运小区的日常',object:'换乘和出站人流交会示意',next:'kengkou'
  }
 };
 const townNames={xiguan:'西关',dongshan:'东山口',tianhe:'天河',kengkou:'坑口'};
-// The default route goes directly from the playable carriage to the transfer film.
-// Dedicated links from the three other guides keep their local, interactive stops.
+// The regular line has no preferred stop. Each selected stop shares the same journey.
 function routePlan(){
- const direct=!/^#along-(dongshan|kengkou|tianhe)$/.test(location.hash);
+ const direct=wholeLine();
  return direct
-  ? {direct,sectionNames:['沿线','到站','换乘'],positions:[1.14,2.08,3.36],endOfRun:3.90}
-  : {direct,sectionNames:['沿线','到站','街巷','换乘'],positions:[1.14,2.08,3.24,4.74],endOfRun:5.27};
+  ? {direct,sectionNames:['沿线','游戏','换乘'],positions:[1.14,2.08,3.36],endOfRun:3.90}
+  : {direct,sectionNames:['动画','游戏','民生','换乘'],positions:[1.14,2.08,3.24,4.74],endOfRun:5.27};
 }
 function tripMarkup(){
  const {direct,sectionNames}=routePlan();
@@ -6348,7 +6368,7 @@ function tripMarkup(){
   <section class="passage mapPass" id="mapPass">
    <div class="runFrame">
     <div class="passWords"><h2 id="mapHead"></h2><p id="mapLead"></p>
-     <div class="passActions"><button class="stationBtn" data-open="first" aria-label="从这里开始看动画">${playMark} 看动画选段</button><button class="passLink" data-jump="-1">${wholeLine()?'选站':'换一站'} ${arrow}</button></div>
+     <div class="passActions"><button class="stationBtn" data-open="first" aria-label="从这里开始看动画">${playMark} ${direct?'看全线动画':'看本站动画'}</button><button class="passLink" data-jump="1">进车厢 ${arrow}</button></div>
     </div>
     <figure class="projection"><button data-open="first" aria-label="播放当前动画片段"><video id="mapClip" muted preload="none" playsinline webkit-playsinline disablepictureinpicture></video></button>
      <figcaption><span>一条线读懂广州</span><span id="mapSec"></span></figcaption><i></i></figure>
@@ -6359,14 +6379,14 @@ function tripMarkup(){
    <canvas aria-hidden="true" class="cab3d"></canvas><div class="gameSill" aria-hidden="true"><div></div><div></div></div>
    <div class="rideText passWords"><h2 id="rideHead"></h2><p id="taskLead"></p><div class="passActions">
     <button class="stationBtn" data-open="ride">${icon('train')} 进入游戏</button>
-    <a class="passLink" id="waysToPlay" href="#game">六站漫游 ${arrow}</a>
+    ${direct?`<a class="passLink" id="waysToPlay" href="#game-XL">六站漫游 ${arrow}</a>`:`<button class="passLink" data-jump="2">下车读民生 ${arrow}</button>`}
    </div></div>
   </section>
   ${direct?'':`  <section class="passage craftPass" id="craftPass">
    <div class="runFrame">
     <button id="objectView" class="objectView" aria-pressed="false"></button>
     <div class="passWords"><h2 id="streetHead"></h2><p id="streetLead"></p><div class="passActions">
-     <button class="stationBtn" id="uncover"></button><a id="walkFull" class="passLink"></a></div>
+     <a id="walkFull" data-open="read" class="stationBtn">读民生故事 ${arrow}</a><button class="passLink" id="uncover"></button></div>
     </div>
    </div>
   </section>`}
@@ -6376,7 +6396,7 @@ function tripMarkup(){
     <div class="passActions"><button class="stationBtn" data-open="second">${playMark} 看换乘动画</button><button class="passLink" data-jump="${sectionNames.length}">沿线实拍 ${arrow}</button></div>
    </div></div>
   </section>
-  <div class="rideHud"><span id="travelTag"></span><div id="routeHandoff" aria-hidden="true"><i></i><em>体育西路站</em><b>3</b></div></div>
+  <div class="rideHud"><button class="returnStop" data-jump="-1" aria-label="返回选站">${arrow} 选站</button><span id="travelTag"></span><div id="routeHandoff" aria-hidden="true"><i></i><em>体育西路站</em><b>3</b></div></div>
   <nav class="rideScale" aria-label="本站旅程"><div class="scaleTrack"><b></b></div>${sectionNames.map((n,i)=>'<button data-jump="'+i+'"><i></i>'+n+'</button>').join('')}</nav>
  </div>
  </div>`
@@ -6391,7 +6411,7 @@ function finale(){
   </section><section class="epilogue">
    <div class="souvenir"><div><p>下一站，广州</p><h2>我们记住一座城市，<br>往往从一站开始。</h2></div>
    <div class="miniTrain"><img loading="lazy" src="cabin-1.webp?v=${tramVersion}" alt="广州地铁一号线的黄车"></div></div>
-   <footer><a href="#about">关于作品</a><a href="#streets">民生</a><button id="toTop">回到顶部 ${down}</button></footer>
+   <footer><a href="#about">关于作品</a><a href="#overview">民生</a><button id="toTop">回到顶部 ${down}</button></footer>
   </section></div>`
 }
 function setupRoute({deck,city,reduced,end}){
@@ -6399,7 +6419,7 @@ function setupRoute({deck,city,reduced,end}){
  const run=$('run'),stage=$('routeStage'),length=()=>$('runway').offsetHeight;
  const panels=Array.from(stage.querySelectorAll('.passage')),tabs=[...stage.querySelectorAll('.rideScale button')];
  const map=$('mapClip'),cross=$('crossClip'),state={p:0};
- let active=-1,key,st,s,manual=false,opened=false,disposed=false,homeFocus=null;
+ let artMotion,active=-1,key,st,s,manual=false,opened=false,disposed=false,homeFocus=null;
  const interior=approach($('ridePass'),reduced);
  const clips=new Map,marker=stage.querySelector('.scaleTrack b');
  const fallback={overview:'overview',kengkou:'kengkou',xiguan:'xiguan',dongshan:'dongshan',tianhe:'tianhe'};
@@ -6467,6 +6487,9 @@ function setupRoute({deck,city,reduced,end}){
  }
  const press=$('uncover'),artifact=$('objectView');
  function answer(value,instant=false){
+  if(key==='xiguan'&&opened!==value&&!reduced){
+   artMotion?.progress(1);artMotion?.kill();artMotion=revealLandmark(artifact,'CJC')
+  }
   opened=value;
   $('craftPass').classList.toggle('unfold',value);
   artifact.setAttribute('aria-pressed',String(value));artifact.setAttribute('aria-label',value?s.undo:s.verb);
@@ -6500,14 +6523,12 @@ function setupRoute({deck,city,reduced,end}){
   $('mapHead').innerHTML=s.film;$('mapLead').textContent=s.focus;
   $('rideHead').innerHTML=s.ride;$('taskLead').textContent=s.task;
   if(artifact){
-    $('walkFull').href=name+'.html';$('walkFull').innerHTML='读'+st.name+' '+arrow;
+    $('walkFull').href=name+'.html#life';$('walkFull').setAttribute('aria-label','读'+st.name+'民生故事');
     $('walkFull').title=s.detail;
-    artifact.innerHTML=localObject(name)
+    artifact.innerHTML=name==='xiguan'?plate6('CJC'):localObject(name)
   }
-  $('waysToPlay').href=sixPath(whole?'XL':links6[name]);
-  $('waysToPlay').setAttribute('aria-label',whole?'六站漫游，从西塱开始':'六站漫游，从'+stops6[links6[name]].name+'开始');
   $('transferHead').innerHTML='几步就到，<br>为何要绕？';
-  $('transferLead').textContent=whole?'到了体育西路，换乘 3 号线的乘客为什么要绕过眼前的扶梯？':direct?'从陈家祠坐到体育西路。跟着黄衣乘客，去换乘 3 号线。':'到了体育西路站，跟着黄衣乘客，看看换乘的人怎样绕过扶梯口。';
+  $('transferLead').textContent=whole?'到了体育西路，换乘 3 号线的乘客为什么要绕过眼前的扶梯？':'到了体育西路站，跟着黄衣乘客，看看换乘的人怎样绕过扶梯口。';
   for(const door of stage.querySelectorAll('.gameSill>div'))door.dataset.led=direction;
   photoClip(map,name,'shot-'+fallback[name]+'.webp');
   $('mapSec').textContent=clock(s.cue);stage.dataset.key=key;
@@ -6515,7 +6536,15 @@ function setupRoute({deck,city,reduced,end}){
  }
  function labelPhase(i){
   const label=key==='overview'?'1 号线 · 全线':st.stop+'站';
-  $('travelTag').innerHTML='<strong>'+label+'</strong>';
+  const tag=$('travelTag');
+  tag.innerHTML='<strong>'+label+'</strong>';
+  if(i===0&&stage.dataset.previous){
+   const prev=document.createElement('span');
+   prev.className='previousStation';prev.setAttribute('aria-hidden','true');
+   prev.textContent=stage.dataset.previous;delete stage.dataset.previous;
+   tag.prepend(prev);
+   prev.addEventListener('animationend',e=>{if(e.animationName==='stationFold')prev.remove()});
+  }
   tabs.forEach((b,j)=>b.setAttribute('aria-current',i===j?'step':'false'))
  }
  // Each panel has a long reading interval between two short transitions.
@@ -6537,8 +6566,8 @@ function setupRoute({deck,city,reduced,end}){
   if(p>0||window.scrollY>=end()-1)city.inert=mode>=0;
   // Keep manual inspection separate from the scroll-through route.
   if(artifact&&!manual){
-   if(!opened&&p>=2.76)answer(true,p>3.34);
-   else if(opened&&p<2.68)answer(false,true)
+   if(!opened&&p>=2.64)answer(true,p>3.34);
+   else if(opened&&p<2.57)answer(false,true)
   }
   if(state.p>.002&&p<1.3)preloadClip(map);
   if(!onscreen)return;
@@ -6577,7 +6606,8 @@ function setupRoute({deck,city,reduced,end}){
   if(!reduced&&isJump){ScrollTrigger.update();for(let id of ['line','boarding'])ScrollTrigger.getById(id)?.getTween()?.progress(1)}
   if(!reduced&&index===-1&&isJump)city.inert=false;
   if(reduced||isJump){
-   let dest=index<0?$('followStory'):target.querySelector('button,a');dest?.focus({preventScroll:true})
+   const dest=index<0?city:target;
+   dest.tabIndex=-1;dest.focus({preventScroll:true})
   }
  }
  deck.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=e=>{e.preventDefault();jump(+btn.dataset.jump)});
@@ -6589,6 +6619,10 @@ function setupRoute({deck,city,reduced,end}){
   gsap.fromTo('.miniTrain img',{xPercent:5,scale:1.07},{xPercent:-6,scale:.89,ease:'none',scrollTrigger:{trigger:'.epilogue',start:'top bottom',end:'bottom bottom',scrub:.92}})
  }
  const shell=$('watchHere');let nextStep=null,pushed=false;
+ function advance(dest){
+  if(disposed)return;
+  if(typeof dest==='string'){rememberY();location.hash=dest}else jump(dest)
+ }
  function shut(go,fromHistory=false){
   if(!shell.open)return;
   const v=shell.querySelector('video');if(v)unload(v)
@@ -6601,56 +6635,78 @@ function setupRoute({deck,city,reduced,end}){
    // Starting a smooth scroll before history traversal completes lets the browser cancel it.
    if(dest!==null){
     let timer=0;
-    const resume=()=>{clearTimeout(timer);window.removeEventListener('popstate',resume);requestAnimationFrame(()=>{if(!disposed&&!shell.open)jump(dest)})};
+    const resume=()=>{clearTimeout(timer);window.removeEventListener('popstate',resume);requestAnimationFrame(()=>{if(!disposed&&!shell.open)advance(dest)})};
     window.addEventListener('popstate',resume,{once:true});timer=setTimeout(resume,420)
    }
    history.back()
-  }else if(dest!==null)requestAnimationFrame(()=>jump(dest))
+  }else if(dest!==null)requestAnimationFrame(()=>advance(dest))
  }
  function pop(){if(shell.open&&!history.state?.tripLayer)shut(false,true)}
  window.addEventListener('popstate',pop);
  shell.oncancel=e=>{e.preventDefault();shut(false)};
  function openSection(which,button){
   const game=which==='ride',first=which==='first',media=first||which==='opening'?film:cfg.detour;
-  const sec=first?s.cue:0;
+  const reader=which==='read',excerpt=first&&!direct;
+  const sec=first&&!direct?s.cue:0;
+  if(reader){
+   homeFocus=button;nextStep=3;
+   shell.className='readHere';
+   shell.innerHTML=`<div class="playerBar"><strong id="inPlaceName">${st.name} · 民生</strong>
+    <a href="${key}.html" target="_blank" rel="noopener">完整导览 ${arrow}</a><button id="shutHere" aria-label="关闭，回到本站">${icon('close')}</button></div>
+    <div class="hereMedia"><iframe title="${st.name}的街坊生活与出站路线" src="${key}.html?reader=1#life"></iframe></div>
+    <div class="hereFoot"><button class="passLink" id="nextStop">下一站 · ${guidePlaces[s.next].stop} ${arrow}</button><button id="resumeStory" class="stationBtn">看换乘动画 ${arrow}</button></div>`;
+   document.documentElement.classList.add('inTrip');shell.showModal();
+   try{history.pushState({...history.state,tripLayer:true},'');pushed=true}catch{}
+   $('shutHere').onclick=()=>shut(false);
+   $('nextStop').onclick=()=>{nextStep='#along-'+s.next;shut(true)};
+   $('resumeStory').onclick=()=>shut(true);
+   return
+  }
   const source=game?(key==='overview'?cfg.game:stopURL(links6[key],key==='kengkou'?'ride':'land')):media.src;
-  const label=game?'地铁漫游 · '+(key==='overview'?'广州地铁 1 号线':key==='kengkou'?'途经坑口':st.stop+'站'):media.title;
+  const label=excerpt?st.stop+'站 · 动画选段':game?'地铁漫游 · '+(key==='overview'?'广州地铁 1 号线':key==='kengkou'?'途经坑口':st.stop+'站'):media.title;
   homeFocus=button;
   nextStep=game?2:first||which==='opening'?1:panels.length;
   shell.className=game?'playHere':'filmHere';
-  const note=game?s.tip:sec?'从 '+clock(sec)+' 进入，片长 01:30':'无声动画 · 画面含字幕';
+  const note=game?s.tip:excerpt?st.name+' · '+Math.round(s.range[1]-s.range[0])+' 秒':'无声动画 · 画面含字幕';
   shell.innerHTML=`<div class="playerBar"><strong id="inPlaceName">${label}</strong>
   <a href="${source}" target="_blank" rel="noopener">${game?'单独打开':'高清原片'} ${arrow}</a><button id="shutHere" aria-label="关闭，回到原位置">${icon('close')}</button></div>
   <div class="hereMedia">${game?'<span id="gameHint">正在连接游戏…</span><iframe title="1 号线城市记忆游戏" allow="fullscreen; autoplay" allowfullscreen></iframe>':'<video controls playsinline webkit-playsinline preload="metadata" aria-label="'+label+'"></video>'}</div>
-  <div class="hereFoot"><div><p id="hereNote">${note}${game&&key!=='overview'?'<a target="_blank" rel="noopener" href="'+cfg.game+'">游戏首页 ↗</a>':''}</p>${sec?'<button id="startHere">从头播放</button>':''}</div><button class="stationBtn" id="resumeStory">${game?(direct?'去体育西路':'走进'+st.name):first||which==='opening'?'去乘车':'看沿线实拍'} ${arrow}</button></div>`;
+  <div class="hereFoot"><div><p id="hereNote">${note}${game&&key!=='overview'?'<a target="_blank" rel="noopener" href="'+cfg.game+'">游戏首页 ↗</a>':''}</p>${sec?'<button id="startHere">'+(excerpt?'看完整动画':'从头播放')+'</button>':''}</div><button class="stationBtn" id="resumeStory">${game?(direct?'去体育西路':'读'+st.name+'故事'):first||which==='opening'?'进车厢':'看沿线实拍'} ${arrow}</button></div>`;
   document.documentElement.classList.add('inTrip');shell.showModal();
   try{history.pushState({...history.state,tripLayer:true},'');pushed=true}catch{}
   $('shutHere').onclick=()=>shut(false);$('resumeStory').onclick=()=>shut(true);
   if(game){
    const f=shell.querySelector('iframe');f.onload=()=>{$('gameHint')?.remove()};f.src=source;
   }else{
-   const v=shell.querySelector('video');let offset=sec;
+   const v=shell.querySelector('video');let offset=excerpt?0:sec,playingExcerpt=excerpt;
    const light=({'line1-90s.mp4':'line1-web.mp4','detour-90s.mp4':'detour-web.mp4'})[source];
    const caption=$('hereNote'),originalNote='无声动画 · 画面含字幕';
    v.poster=which==='opening'?'shot-line.webp':first?map.poster:cross.poster;
    caption.textContent='正在加载动画…';
    v.controls=false;v.muted=!!light;
    const play=()=>v.play().catch(()=>{if(v.isConnected){v.controls=true;caption.textContent='点播放键，继续观看。'}});
-   v.onplaying=()=>{v.controls=true;caption.textContent=offset?note:originalNote};
+   v.onplaying=()=>{v.controls=true;caption.textContent=playingExcerpt||offset?note:originalNote};
    v.onloadedmetadata=()=>{if(offset&&offset<v.duration)v.currentTime=offset};
-   v.onended=()=>{if($('hereNote'))$('hereNote').textContent='看完了，继续这趟旅程。'};
+   v.onended=()=>{if(v.isConnected)caption.textContent=playingExcerpt?'下一步，进车厢。':'看完了，继续这趟旅程。'};
    v.onerror=()=>{if(v.isConnected)$('hereNote').textContent='播放遇到问题，可以单独打开或继续旅程。'};
-   if(sec)$('startHere').onclick=()=>{offset=0;if(!v.hasAttribute('src')){caption.textContent='正在加载片头…';return}v.currentTime=0;caption.textContent=originalNote;play()};
+   if(sec)$('startHere').onclick=()=>{
+    offset=0;
+    if(playingExcerpt){
+     playingExcerpt=false;$('startHere').hidden=true;
+     $('inPlaceName').textContent=media.title;
+     v.src=light||source;caption.textContent=originalNote;play();return
+    }if(!v.hasAttribute('src')){caption.textContent='正在加载片头…';return}v.currentTime=0;caption.textContent=originalNote;play()};
    const attach=url=>{v.src=url;play()};
-   if(light)readyFile(v,light+'?v=small1',attach,source,percent=>{caption.textContent='正在加载动画　'+percent+'%'});else attach(source)
+   if(excerpt){attach(map._objectSrc||map.currentSrc||map.dataset.file)}
+   else if(light)readyFile(v,light+'?v=small1',attach,source,percent=>{caption.textContent='正在加载动画　'+percent+'%'});else attach(source)
   }
  }
- deck.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=e=>{e.preventDefault();openSection(btn.dataset.open,btn)});
+ deck.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=e=>{if(btn.tagName==='A'&&(e.metaKey||e.ctrlKey||e.shiftKey))return;e.preventDefault();openSection(btn.dataset.open,btn)});
  function cleanup(){
-  disposed=true;interior.dispose();window.removeEventListener('popstate',pop);shut(false,true);
+  disposed=true;artMotion?.kill();interior.dispose();window.removeEventListener('popstate',pop);shut(false,true);
   [map,cross].forEach(unload);clips.clear()
  }
- return {trackStop,animate,cleanup,refresh,warm:interior.warm,get within(){return state.p>=.68}}
+ return {trackStop,animate,cleanup,refresh,jump,warm:interior.warm,get within(){return state.p>=.68}}
 }
 
 
@@ -6658,17 +6714,25 @@ const arrow='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/
 const down='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>';
 const playMark='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4.95C6 3.56 7.5 2.9 8.6 3.57l11.1 7.02a1.66 1.66 0 0 1 0 2.82L8.6 20.43C7.5 21.1 6 20.44 6 19.05z" fill="currentColor" stroke="none"/></svg>';
 const wholeLine=()=>!Object.prototype.hasOwnProperty.call(guidePlaces,location.hash.replace(/^#along-/,''));
-const stopHooks={kengkou:'正月廿六，街坊为什么要回来吃生菜？',xiguan:'一户西关人家，为什么要开三道门？',dongshan:'逵园楼顶的「1922」，帮人找回了什么？',tianhe:'扶梯就在眼前，为什么还要绕路？'};
+const stopHooks={
+ kengkou:'过了元宵，为什么还要回村团聚？',
+ xiguan:'关上了门，风从哪里进来？',
+ dongshan:'楼顶的「1922」帮谁认了路？',
+ tianhe:'比赛散场，谁还留在体育中心？'
+};
+let goHomeStage=()=>{};
 const filmPreview=(key,tag,pic,title,desc)=>`<a class="filmTile" href="#${key}"><div><img src="${pic}" alt="" loading="lazy" width="768" height="432"><span>${playMark} 01:30</span></div><span class="category">${tag}</span><h3>${title}</h3><p>${desc}</p></a>`;
 const twoFilms=()=>filmPreview('film','沿线往事','shot-line.webp',film.title,'从最初的五座车站，看一条黄线怎样连成一张网。')+filmPreview('detour','站内观察','shot-around.webp',cfg.detour.title,'跟着黄衣乘客，找出体育西路绕行的原因。');
 let leaveExperience=()=>{};
 function home(){
- const keys=Object.keys(guidePlaces),all=wholeLine();
+ const keys=Object.keys(guidePlaces);
  const stopLinks=keys.map((k,i)=>{
   const st=guidePlaces[k],active=location.hash==='#along-'+k;
-  return `<a class="pickStop" data-ride="${st.stop}站" href="#along-${k}" ${active?'aria-current="location"':''} aria-label="${st.stop}站，走进${st.name}" style="--order:${i}">
-   ${all?`<img data-slice="${k}" alt="" src="${covers[k]}" decoding="async">`:''}
-   <span class="nodeWords"><span class="stationInk"><small>${st.code}</small>${st.name}</span>${all?`<span class="subStop">${st.stop}站 ${arrow}</span>`:''}</span><i></i>
+  return `<a class="pickStop" data-stop="${k}" href="#along-${k}" ${active?'aria-current="location"':''} aria-label="${st.stop}站 · ${st.name}，${stopHooks[k]}" style="--order:${i}">
+   <span class="townPhoto"><img data-slice="${k}" alt="" src="${covers[k]}" decoding="async"></span>
+   <span class="stopNo"><b>${st.code}</b>${st.stop}站</span>
+   <span class="nodeWords"><strong>${st.name}</strong><span>${stopHooks[k]}</span></span>
+   <span class="nodeArrow">${arrow}</span><i aria-hidden="true"></i>
   </a>`
  }).join('');
  return `<div id="experience" class="${routePlan().direct?'express':''}">
@@ -6691,14 +6755,13 @@ function home(){
   <div class="historyRail"><span>西塱</span><div class="unit">${Array.from({length:16},(_,i)=>'<i style="--i:'+i+'"></i>').join('')}</div><span id="terminus">黄沙</span><small id="railDetail">首段通车 · 5 站</small></div>
  </div>
  <button id="skipJourney" class="skipJourney" ><span>看全线总览</span>${down}</button>
- <section class="city ${all?'lineOverview':'stopOverview'}" id="city" role="region" aria-label="${all?'一号线沿线总览':'出站以后'}" inert>
- ${all?'':`<div class="cityImages">${keys.map(key=>`<img data-img="${key}" alt="${guidePlaces[key].hero}" decoding="async">`).join('')}</div>`}
- <nav class="stationStrip" aria-label="沿线四个街区">${stopLinks}${all?'':'<span aria-hidden="true" class="alongTrack"></span><span aria-hidden="true" class="alongRunner"></span>'}</nav>
- <div class="entryText">
-  <div class="sayWhere"><p id="where"></p><h2 id="destination"></h2><p id="ask"></p></div>
-  <div class="goExplore"><button class="cleanLight" id="followStory" data-jump="0">${all?'看全线故事':'看本站故事'} ${down}</button><a href="#streets" class="streetAccess">民生 ${arrow}</a></div>
- </div>
- ${all?'':`<div class="cityRoute"><div class="credits"><a id="stationCredit"></a></div><a class="backToLine" href="#overview">${arrow} 全线总览</a></div>`}
+ <section class="city lineOverview" id="city" aria-label="民生 · 一号线沿线总览" inert>
+  <div class="atlasIntro">
+   <div><p id="where"><b>1</b> 西塱 <span aria-hidden="true"></span> 广州东站</p>
+   <h2 id="destination">想在哪一站下车？</h2></div>
+   <a id="followStory" class="throughLine" href="#line">看全线故事 ${down}</a>
+  </div>
+  <nav class="stationStrip" aria-label="选一站看动画、玩游戏、读民生故事">${stopLinks}<span aria-hidden="true" class="alongTrack"><b></b></span></nav>
  </section>
  ${tripMarkup()}
  </div>
@@ -6724,7 +6787,7 @@ function journeyPoint(bands=journeyBands(),y=window.scrollY){
 function pointY(spot,bands=journeyBands()){
  return Math.round(mix(bands[spot.index],bands[spot.index+1],spot.ratio))
 }
-function mountHome(fromStop,priorPhoto){
+function mountHome(fromStop,choosing){
  const deck=$('experience'),platform=$('platform'),c=$('travel'),city=$('city'),journey=$('journey'),opening=$('opening'),skip=$('skipJourney');
  const then=$('then'),now=$('now'),dots=[...deck.querySelectorAll('.unit i')],caption=$('railDetail'),terminus=$('terminus'),intro=$('historyLayer'),unit=deck.querySelector('.unit');
  const reduced=reduceMotion()||!window.ScrollTrigger||!window.gsap;
@@ -6732,64 +6795,30 @@ function mountHome(fromStop,priorPhoto){
  let selected='overview',state={progress:0},disposed=false,mm=null;
  const place=location.hash.replace(/^#along-/,'');if(keys.includes(place))selected=place;
  function present(key){
-  selected=key;const st=guidePlaces[key];routeStory.trackStop(key);
-  if(key==='overview'){
-   $('where').innerHTML='<b>1</b> 西塱 <span class="lineEnds">→</span> 广州东站';
-   $('destination').textContent='想在哪一站下车？';
-   $('ask').textContent='选一站走进街区，或往下滑，跟黄车走完全线。';
-   for(const img of deck.querySelectorAll('[data-slice]')){
-    if(navigator.connection?.saveData)break;
-    const full=new Image();full.decoding='async';full.fetchPriority='low';
-    full.onload=async()=>{try{await full.decode()}catch{return}if(!disposed&&img.isConnected)img.src=full.src};
-    full.src=img.dataset.slice+'-cover.jpg'
-   }
-   return
+  selected=key;routeStory.trackStop(key);
+  if(guidePlaces[key])document.title=guidePlaces[key].stop+'站 · '+guidePlaces[key].name+'｜下一站，广州';
+  if(!navigator.connection?.saveData)for(const img of city.querySelectorAll('[data-slice]')){
+   const full=new Image();full.decoding='async';full.fetchPriority='low';
+   full.onload=async()=>{try{await full.decode?.()}catch{return}if(!disposed&&img.isConnected)img.src=full.src};
+   full.src=img.dataset.slice+'-cover.jpg'
   }
-
-  const strip=city.querySelector('.stationStrip');
-  const target=keys.indexOf(key)/(keys.length-1);
-  const origin=keys.includes(fromStop)?keys.indexOf(fromStop)/(keys.length-1):0;
-  city.style.setProperty('--stop',target);
-  if(!reduced){
-   const timing={duration:820,easing:'cubic-bezier(.24,.75,.16,1)'};
-   strip.querySelector('.alongTrack').animate?.([{transform:'scaleX('+origin+')'},{transform:'scaleX('+target+')'}],timing);
-   strip.querySelector('.alongRunner').animate?.([{transform:'translateX('+origin*100+'%)'},{transform:'translateX('+target*100+'%)'}],timing);
-   if(priorPhoto&&key!==fromStop){
-    const out=new Image();out.src=priorPhoto;out.alt='';out.className='departing';
-    city.querySelector('.cityImages').appendChild(out);
-    const fade=out.animate?.([{opacity:1},{opacity:0}],{duration:620,easing:'ease-in-out'});
-    if(fade)fade.onfinish=()=>out.remove();else out.remove()
-   }
+  const end=keys.includes(key)?(keys.indexOf(key)+.5)/4:1;
+  const origin=keys.includes(fromStop)?(keys.indexOf(fromStop)+.5)/4:0;
+  city.style.setProperty('--lineEnd',end);
+  if(choosing&&!reduced&&origin!==end){
+    const rail=city.querySelector('.alongTrack');
+    const compact=matchMedia('(max-width:740px) and (min-height:490px)').matches;
+    const axis=compact?'Y':'X';
+    rail.animate?.([origin,end].map(t=>({transform:'scale'+axis+'('+t+')'})),{duration:580,easing:'cubic-bezier(.19,.78,.18,1)'})
   }
-  for(let img of deck.querySelectorAll('[data-img]')){
-   let active=img.dataset.img===key;
-   if(active&&!img.src){
-    // Keep the thumbnail visible until the entire photograph has decoded.
-    img.src=covers[key];
-    if(!navigator.connection?.saveData){
-     const full=new Image();full.decoding='async';
-     full.onload=async()=>{
-      try{await full.decode?.()}catch{return}
-      if(!disposed&&img.isConnected){img.src=full.src;img.dataset.resolution='full'}
-     };
-     full.src=key+'-cover.jpg'
-    }
-   }
-   img.classList.toggle('featured',active);img.setAttribute('aria-hidden',String(!active))
-  }
-  $('where').innerHTML='<b>1 <i></i> '+st.code+'</b>'+st.stop+'站　·　'+st.area;
-  $('destination').textContent=st.name;
-  $('ask').textContent=stopHooks[key];
-  skip.querySelector('span').textContent='跟黄车去'+st.stop;
-  const detail=deck.querySelector('.streetAccess');detail.href=key+'.html';detail.innerHTML='读民生故事 '+arrow;
-  $('stationCredit').href=key+'.html#credits';$('stationCredit').textContent=st.author+' · '+st.licence;
-  if(!reduced&&(fromStop||city.inert===false))deck.querySelector('.sayWhere').animate?.([{opacity:.65,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
-  
  }
  const endLocation=()=>Math.max(0,journey.offsetHeight-platform.clientHeight-$('runway').offsetHeight);
  deck.classList.toggle('calm',reduced);
+ if(!reduced&&!choosing&&keys.includes(fromStop)&&keys.includes(selected)&&selected!==fromStop){
+  $('routeStage').dataset.previous=guidePlaces[fromStop].stop+'站'
+ }
  const routeStory=setupRoute({deck,city,reduced,end:endLocation});
- present(selected);
+ present(selected);goHomeStage=routeStory.jump;
  function visible(node,alpha,dy=0){
   node.style.opacity=alpha.toFixed(4);node.style.visibility=alpha<.002?'hidden':'visible';
   if(dy)node.style.transform='translate3d(0,'+dy.toFixed(2)+'px,0)';else node.style.transform=''
@@ -6831,7 +6860,7 @@ function mountHome(fromStop,priorPhoto){
   city.style.visibility=p<.64?'hidden':'visible';
   if(p<.995)carView(c,p);
   
-  if(focusAtArrival&&p>=.985){focusAtArrival=false;$('followStory').focus({preventScroll:true})}
+  if(focusAtArrival&&p>=.985){focusAtArrival=false;city.tabIndex=-1;city.focus({preventScroll:true})}
  }
  function resize(){displaySize(c);if(reduced)carView(c,0);else schedule()}
  let detach=studio.attach(()=>{
@@ -6847,12 +6876,14 @@ function mountHome(fromStop,priorPhoto){
   else{focusAtArrival=true;window.scrollTo({top:endLocation()+1,behavior:'smooth'})}
  };
  $('toTop').onclick=backUp;
- if((place===selected&&selected!=='overview')||location.hash==='#overview'){
-   requestAnimationFrame(()=>{if(disposed||window.scrollY>1||history.state?.journeyY)return;
-    if(reduced)city.scrollIntoView({block:'start'});else{
-     scrollTo(0,endLocation()+1);
-     ScrollTrigger.update();ScrollTrigger.getById('line')?.getTween()?.progress(1);
-     city.inert=false
+ if(selected!=='overview'||location.hash==='#overview'||location.hash==='#line'){
+   requestAnimationFrame(()=>{
+    if(disposed||window.scrollY>1||history.state?.journeyY)return;
+    const startHere=selected!=='overview'||location.hash==='#line';
+    if(startHere&&(!choosing||reduced))routeStory.jump(0,true);
+    else{
+     routeStory.jump(-1,true);
+     if(startHere)requestAnimationFrame(()=>{if(!disposed)routeStory.jump(0)})
     }
    })
  }
@@ -6886,7 +6917,7 @@ function mountHome(fromStop,priorPhoto){
  window.addEventListener('scroll',track,{passive:true});
  const observer=new ResizeObserver(reframe);observer.observe(c);
  leaveExperience=()=>{
-  disposed=true;cancelAnimationFrame(scheduled);routeStory.cleanup();observer.disconnect();window.removeEventListener('scroll',track);
+  disposed=true;goHomeStage=()=>{};cancelAnimationFrame(scheduled);routeStory.cleanup();observer.disconnect();window.removeEventListener('scroll',track);
   detach();if(mm)mm.revert();leaveExperience=()=>{}
  }
 }
@@ -6906,7 +6937,7 @@ function about(){
  '<div class="takes" aria-label="黄车模型的三个镜头">'+[0,3,7].map((i,n)=>'<figure><img src="cabin-'+i+'.webp" alt="列车建模过程中的镜头"><figcaption>'+['车头','车身','车门'][n]+'</figcaption></figure>').join('')+'</div>'+
  '<div class="made"><h2>一列黄车，怎么开进网页？</h2><p>我们用 Blender 搭出列车外观，把镜头从车头移到门边，渲染成 121 帧画面。你往下滑，镜头就往前走。进入车厢后，Three.js 实时绘制座椅、站名牌和正在打开的车门。</p>'+
  (roles.length?'<h2>小组成员</h2><dl>'+roles.map(([role,person])=>'<dt>'+textNode(role)+'</dt><dd>'+textNode(person)+'</dd>').join('')+'</dl>':'')+
- '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#streets">民生 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
+ '<p class="sourceNote">街区导览的资料出处及摄影署名，见各篇文末。</p><div class="realEnd"><a href="#overview">民生 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div></div>','wide aboutWork')
 }
 // Original vector plates for the six stops. All coordinates are local to the medallion.
 function plate6(id){
@@ -7041,7 +7072,7 @@ function walkPage(){
    <div class="walkNote">
     <p class="walkSmall">回看线索</p>
     <details id="fieldAnswer"><summary>翻开线索</summary><p id="walkBack"></p></details>
-    <div class="sixLinks"><a id="walkGuide"></a><a href="#streets">民生</a></div>
+    <div class="sixLinks"><a id="walkGuide"></a><a href="#overview">民生</a></div>
    </div>
    <div class="nextWalk"><button id="goNextSix"></button><a href="#ride" id="fullWalk">打开游戏首页</a></div>
   </div>
@@ -7254,7 +7285,7 @@ function mountInterface(page,resume){
   if(page==='home'){
    root.querySelectorAll('.titleLetter').forEach((el,i)=>enterPart(el,.04+i*.055,18))
   }else{
-   const parts=root.querySelectorAll('.districtTop,.districtCardWrap,.filmIntro>h1,.filmTile,.realCover,.realBar,.realPhotos button,.aboutTop,.takes,.made');
+   const parts=root.querySelectorAll('.filmIntro>h1,.filmTile,.realCover,.realBar,.realPhotos button,.aboutTop,.takes,.made');
    parts.forEach((el,i)=>enterPart(el,.042*i,15))
   }
  }
@@ -7270,21 +7301,8 @@ function mountInterface(page,resume){
   const obs=window.ResizeObserver?new ResizeObserver(adjust):null;obs?.observe(tabs);
   adjust();interfaceCleanups.push(()=>{mut.disconnect();obs?.disconnect()})
  }
- const track=root.querySelector('.districtTracks');
- if(track){
-  const cards=Array.from(track.querySelectorAll('.districtStory'));
-  const space=n=>{
-   if(n===-1||reduceMotion()){track.style.removeProperty('--columns');return}
-   track.style.setProperty('--columns',cards.map((c,i)=>i===n?'1.22fr':'1fr').join(' '))
-  };
-  cards.forEach((el,i)=>{
-   el.onpointerenter=e=>{if(e.pointerType==='mouse')space(i)};
-   el.onfocus=()=>space(i)
-  });
-  track.onpointerleave=()=>space(-1);
-  track.onfocusout=e=>{if(!track.contains(e.relatedTarget))space(-1)}
- }
 }
+
 "use strict";
 const $=id=>document.getElementById(id), cfg=window.GZ_MEDIA, storeKey="gz-memory-01";
 const icons={
@@ -7375,10 +7393,10 @@ if(requested!==null)play()
 }
 
 let page='',tm;
-const sections=[['动画','films'],['游戏','game'],['纪实','doc'],['民生','streets']];
+const sections=[['动画','films'],['游戏','game'],['纪实','doc'],['民生','overview']];
 function layout(){
  const former=$('topnav')?.querySelector('[aria-current]');const previous=former?.getBoundingClientRect();
- const active=({intro:'films',film:'films',detour:'films',ride:'game',streets:'streets',documentary:'doc'})[page]||page;
+ const active=page==='home'&&/^#(overview|line$|along-)/.test(location.hash)?'overview':({intro:'films',film:'films',detour:'films',ride:'game',documentary:'doc'})[page]||page;
  $('header').innerHTML='<a class="logo" href="#home" aria-label="城市记忆首页">'+icon('train')+'<div><b>城市记忆</b></div></a><nav id="topnav" aria-label="作品">'+sections.map(([nm,key])=>'<a href="#'+key+'"'+(active===key?' aria-current="page"':'')+'>'+nm+'</a>').join('')+'<i class="navLens" aria-hidden="true"></i></nav>'
  mountLens(previous);
 }
@@ -7400,28 +7418,7 @@ return frame('<div class="bar"><h1>'+heading+'</h1>'+btn('全屏播放','full','
 function game(){
 if(page==='game'&&cfg.game)return walkPage();
 if(page==='ride'&&cfg.game)return frame('<div class="bar"><h1><a class="leaveRide" href="#game" aria-label="选择游戏站台">‹ </a>1 号线 · 城市记忆</h1><div class="gamebar">'+btn('全屏','full','link','expand')+'<a id="outside" class="link" target="_blank" rel="noopener">单独打开</a></div></div><div class="framebox"><span id="loadtip" class="chip">正在连接游戏…</span><iframe id="embed" allow="fullscreen; autoplay" title="广州地铁游戏"></iframe></div><div class="bar"><p class="tiny">离线模式下，打卡仅存本机。电脑上按 Esc 退出全屏或释放鼠标。</p>'+'<div class="gamebar">'+go('换乘动画','detour','link','play')+go('选择站台','game','primary','train')+'</div>'+'</div>','game');
-return frame('<div>'+label('地铁漫游','LINE 1')+title('从西塱站上车。','从西塱出发，看一条黄线怎样穿过广州。')+actions(cfg.game?go('进入游戏','ride','primary','train'):'',go('直接选街区','streets',cfg.game?'ghost':'primary','map'),go('体育西路为什么绕行？','detour','link','play'))+'<p class="sub">'+(cfg.game?'游戏需联网加载，建议手机横屏体验。离线模式下，打卡记录只保存在本机。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
-function streets(){
- const questions={
-  kengkou:'正月廿六，为何回村吃生菜？',
-  xiguan:'西关大屋，为什么要开三道门？',
-  dongshan:'楼顶的「1922」帮谁认了路？',
-  tianhe:'运动员村，后来成了谁的家？'
- };
- const stories=Object.entries(guidePlaces).map(([k,s])=>`
-  <div class="districtCardWrap"><a class="districtStory" href="${k}.html" aria-label="${s.stop}站，走进${s.name}民生故事">
-   <img src="${k}-cover.jpg" alt="${s.hero}" style="background-image:url(${covers[k]})">
-   <div class="address"><span>${s.code}</span>${s.stop}站</div>
-   <div class="storyWords"><h2>${s.name}</h2><p>${questions[k]}</p></div>
-   <span class="readNext" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
-  </a></div>`).join('');
- return `<section class="neighborhoods" aria-label="民生">
- <div class="districtTop"><div><p class="streetRoute"><b>1</b> 广州地铁 1 号线</p><h1>民生</h1></div>
- <p class="streetLead">走出地铁，看看广州人怎么过日子。</p></div>
- <div class="districtTracks">${stories}</div>
- <div class="streetFoot"><span>实景摄影署名与资料来源见各篇文末。</span><a href="#game">去六站漫游 ${arrow}</a></div>
- </section>`
-}
+return frame('<div>'+label('地铁漫游','LINE 1')+title('从西塱站上车。','从西塱出发，看一条黄线怎样穿过广州。')+actions(cfg.game?go('进入游戏','ride','primary','train'):'',go('直接选街区','overview',cfg.game?'ghost':'primary','map'),go('体育西路为什么绕行？','detour','link','play'))+'<p class="sub">'+(cfg.game?'游戏需联网加载，建议手机横屏体验。离线模式下，打卡记录只保存在本机。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
 function message(t){clearTimeout(tm);$('toast').textContent=t;$('toast').classList.add('on');tm=setTimeout(()=>$('toast').classList.remove('on'),2500)}
 function popup(title,html){
 let d=$('modal');d.innerHTML='<div class="bar"><h2>'+title+'</h2><button aria-label="关闭" data-do="close">'+icon('close')+'</button></div>'+html;if(!d.open)d.showModal()
@@ -7435,8 +7432,8 @@ function rememberY(){
 }
 function render(fromHistory){
 const oldStrip=document.querySelector('#city .stationStrip');
-const fromStop=oldStrip?.querySelector('[aria-current]')?.getAttribute('href')?.slice(7);
-const priorPhoto=fromStop?document.querySelector('#city img.featured')?.src:null;
+const fromStop=oldStrip?.querySelector('[aria-current]')?.dataset.stop;
+const choosing=!!oldStrip&&!document.getElementById('city').inert&&Math.abs(oldStrip.getBoundingClientRect().top)<innerHeight*.7;
 clearInterface();leaveExperience();leaveWalk();
 
 if($('modal').open)$('modal').close();
@@ -7448,15 +7445,15 @@ const legacy=page.replace(/-story$/,'').replace(/^stamp-/,'');
 if(Object.prototype.hasOwnProperty.call(guidePlaces,legacy)){
  location.replace(legacy+'.html');return
 }
-const redirected=({archive:'doc',finish:'home',write:'home',ticket:'home',collected:'streets',intro:'film',documentary:cfg.documentary.src?'documentary':'doc'})[page];
+const redirected=({archive:'doc',finish:'home',write:'home',ticket:'home',collected:'overview',streets:'overview',intro:'film',documentary:cfg.documentary.src?'documentary':'doc'})[page];
 if(typeof redirected==='string'&&page!==redirected){
  page=redirected;history.replaceState(null,'','#'+page)
 }
-if(page==='overview')page='home';
-const pages={home,film:movie,detour:movie,doc:reportage,documentary:movie,game,ride:game,streets,films,about};
+if(page==='overview'||page==='line')page='home';
+const pages={home,film:movie,detour:movie,doc:reportage,documentary:movie,game,ride:game,films,about};
 if(page.startsWith('along-')&&Object.prototype.hasOwnProperty.call(guidePlaces,page.slice(6)))page='home';
 if(!Object.prototype.hasOwnProperty.call(pages,page))page='home';
-document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':page==='streets'?'民生｜下一站，广州':'下一站，广州｜地铁 1 号线';
+document.title=page==='detour'?cfg.detour.title+'｜下一站，广州':page==='film'?film.title+'｜下一站，广州':location.hash==='#overview'?'民生｜下一站，广州':'下一站，广州｜地铁 1 号线';
 document.body.dataset.section=page;
 document.body.classList.toggle('isHome',page==='home');
 document.body.classList.toggle('isSix',page==='game');
@@ -7468,7 +7465,7 @@ if(pageName[page])document.title=pageName[page]+'｜下一站，广州';
 layout();$('app').innerHTML=pages[page]();
 let resumeY=page==='home'&&(fromHistory||performance.getEntriesByType('navigation')[0]?.type==='back_forward')?Number(history.state?.journeyY)||0:0;
 if(page==='home'){
- scrollTo(0,resumeY);mountHome(fromStop,priorPhoto);
+ scrollTo(0,resumeY);mountHome(fromStop,choosing);
  if(resumeY&&history.state?.journeyPoint&&history.state.journeyWidth!==innerWidth){
   resumeY=pointY(history.state.journeyPoint);
   scrollTo(0,resumeY);
@@ -7496,9 +7493,11 @@ if(target.tagName==='A'){
  if(target.hasAttribute('download')||target.dataset.open||target.hasAttribute('data-jump'))return;
  rememberY();
  if($('modal').open)$('modal').close();
- if(page==='streets'&&target.getAttribute('href')==='#streets'){e.preventDefault();scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'});return}
+ if(page==='home'&&target.getAttribute('href')===location.hash&&/^#(along-|overview|line$)/.test(location.hash)){
+   e.preventDefault();goHomeStage(location.hash==='#overview'?-1:0);return
+ }
   if(page==='game'&&target.getAttribute('href')==='#game'){e.preventDefault();scrollTo(0,0);return}
- if(target.getAttribute('href')==='#home'&&page==='home'&&!location.hash.startsWith('#along-')&&location.hash!=='#overview'){e.preventDefault();window.scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'})}
+ if(target.getAttribute('href')==='#home'&&page==='home'&&(!location.hash||location.hash==='#home')){e.preventDefault();window.scrollTo({top:0,behavior:reduceMotion()?'instant':'smooth'})}
  return
 }
 let action=target.dataset.do;if(!action)return;
