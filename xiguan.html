@@ -420,6 +420,8 @@ if(m.showModal){
 (()=>{
  const film=document.querySelector('.localFilm'),v=film.querySelector('video'),buttons=[...film.querySelectorAll('[data-cue]')],roll=film.querySelector('.rollClip'),hint=film.querySelector('[role=status]');
  let from=null,until=90,active=null,raf;
+ const alternate=v.canPlayType('video/webm; codecs="vp9"')?v.getAttribute('src').replace('.mp4','.webm'):'';
+ if(alternate&&!v.canPlayType('video/mp4; codecs="avc1.64001f"'))v.src=alternate;
  v.controls=false;v.addEventListener('click',()=>{if(!v.controls)roll.click()});
  const info='无声动画 · 画面含字幕';
  function seek(){
@@ -449,7 +451,15 @@ if(m.showModal){
   }
  };
  v.onended=()=>{mark(null);active=null;roll.hidden=false;hint.textContent='放映结束 · 继续往下读'};
- v.onerror=()=>{hint.textContent='加载失败，点选段重试';roll.hidden=false};
+ v.onerror=()=>{
+  if(alternate&&v.getAttribute('src')!==alternate){
+   from=v.currentTime||from||Number(active?.dataset.cue)||0;
+   v.src=alternate;hint.textContent='正在切换播放格式…';
+   v.play().catch(()=>{if(!v.error){hint.textContent='点击继续观看';roll.hidden=false}});
+   return
+  }
+  hint.textContent='加载失败，点选段重试';roll.hidden=false
+ };
  roll.onclick=()=>watch(active||buttons[0]);
  buttons.forEach(b=>b.onclick=()=>watch(b));
  window.addEventListener('pagehide',()=>v.pause())
