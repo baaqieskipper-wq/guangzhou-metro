@@ -1913,6 +1913,246 @@ body[data-section=network] .cinema .theatreHead>div{min-width:0}
 /* A decoded frame replaces the in-page poster. Keep it across native video seeks. */
 #experience #run .projection video,#experience #run .projection video.hasShot{opacity:0}
 #run .projection .shotPaint{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+
+/* Guangzhou Line 1. An accent marks an action, a station or the active chapter. */
+:root{--rail-accent:#ffd144;--rail-ink:#17140b;--rail-ease:cubic-bezier(.2,.75,.2,1);--rail-stroke:1px solid #ffffff26;--rail-glass:linear-gradient(145deg,#ffffff0a,transparent 54%),#171719d6}
+#header .logo{gap:10px}
+#header .logo svg{color:var(--rail-accent)}
+body[data-section] #header #topnav{background:var(--rail-glass);border:var(--rail-stroke);box-shadow:inset 0 1px 0 #ffffff0e}
+body[data-section] #header #topnav .navLens{background:#ffffff14;box-shadow:inset 0 1px 0 #ffffff15;border-color:#ffffff1f}
+body[data-section] #header #topnav a[aria-current]{color:#ffda70;font-weight:610}
+#header .workIndex[open] nav{animation:menuIn .24s var(--rail-ease) both;transform-origin:right top}
+#header .workIndex summary svg{transition:transform .23s var(--rail-ease)}
+#header .workIndex nav a{gap:12px}
+#header .workIndex nav a:hover,#header .workIndex nav a:focus-visible{color:var(--rail-accent)}
+@keyframes menuIn{from{transform:translateY(-5px) scale(.96);opacity:0}}
+#app :is(a,button):focus-visible,#header :is(a,summary):focus-visible{outline:2px solid #ffda5e;outline-offset:4px}
+#app :where(.stationBtn,.chapter,#sixPlay,.dialect button,.throughLine,.shortcuts a,.rollClip){position:relative}
+#app :is(.stationBtn,#skipJourney,.throughLine,.rideScale button,.shortcuts a,.chapter,#sixPlay,.dialect button,.rollClip){overflow:hidden;isolation:isolate;touch-action:manipulation}
+#app .tapWave{display:block!important;position:absolute!important;border-radius:50%;pointer-events:none;z-index:6;inset:auto;transform-origin:center;clip-path:none!important;max-width:none;background:currentColor;mix-blend-mode:normal}
+#app #skipJourney .tapWave{position:absolute!important;clip-path:none!important}
+#app .tapWave:before,#app .tapWave:after{display:none}
+#experience .runLine{gap:.67em;letter-spacing:.025em;font-weight:470;line-height:1.45}
+#experience .runLine .termini{display:inline-flex;align-items:center;color:#f6f6f8;gap:.88em;margin-left:.52em}
+.termini i{display:inline-block;position:relative;width:clamp(54px,5.4vw,100px);height:2px;border-radius:3px;background:#ffd04b99}
+.termini i:before,.termini i:after{content:'';position:absolute;left:-3px;top:-2px;width:6px;height:6px;background:var(--rail-accent);border-radius:50%}
+.termini i:after{left:calc(100% - 3px);animation:driveLine 2.3s .6s var(--rail-ease) both}
+@keyframes driveLine{0%{left:-3px}40%{box-shadow:0 0 9px 3px #ffdc6d88}100%{left:calc(100% - 3px)}}
+#experience .leadTitle h1 .pauseGlyph{color:var(--rail-accent);-webkit-text-fill-color:currentColor;background-image:none}
+#experience .leadTitle h1 .titleLetter:not(.pauseGlyph){background-image:linear-gradient(175deg,#fff 30%,#ececef 94%)}
+#experience .welcomeActions p.works{color:#e6e6e8;font-weight:430;line-height:1.62;text-wrap:balance}
+#experience .welcomeActions .startRow{gap:12px}
+#experience .welcomeActions .startRow #skipJourney{background:linear-gradient(126deg,#ffdc62,#ffcb2f 70%);color:var(--rail-ink);padding-inline:25px;gap:12px;box-shadow:inset 0 1px 1px #ffffff75,0 6px 19px #fcbd0010;transition:box-shadow .3s,background-color .3s}
+#experience .welcomeActions .startRow #skipJourney:hover{box-shadow:inset 0 1px 1px #ffffff85,0 2px 22px #fcbd002e}
+#experience .startRow #skipJourney svg{transition:transform .33s var(--rail-ease)}
+#experience .startRow #skipJourney:hover svg{transform:translateY(2px)}
+#experience .startRow .shortcuts{position:relative;display:flex;align-items:center;gap:0;border-radius:40px;background:var(--rail-glass);border:var(--rail-stroke);box-shadow:inset 0 1px #ffffff0a}
+#experience .startRow .shortcuts a{position:relative;border-radius:36px;padding:0 19px;gap:8px;min-height:46px;transition:background-color .26s,color .26s}
+#experience .startRow .shortcuts a:hover{background:#ffffff0c;color:#fff}
+#experience .startRow .shortcuts a+a:before{content:'';height:14px;width:1px;position:absolute;left:0;top:calc(50% - 7px);background:#ffffff35}
+#experience .startRow .shortcuts a svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.66;transition:color .3s}
+#experience .startRow .shortcuts a:hover svg{color:var(--rail-accent);transform:none}
+#experience .startRow .shortcuts a:first-child svg{width:1.15em}
+#experience .welcomeActions .docLaunch{margin-left:.55em}
+@media(min-width:741px) and (min-height:650px){
+ #experience .opening .welcomeActions{bottom:4.8%;gap:clamp(17px,2.6svh,31px)}
+ #experience .welcomeActions p.works br{display:none}
+ #experience .welcomeActions p.works{font-size:clamp(16px,1.38vw,24px);letter-spacing:.01em}
+}
+@media(max-width:740px) and (min-height:611px){
+ #experience .opening .welcomeActions{bottom:max(3.8%,env(safe-area-inset-bottom));gap:1.8svh}
+ #experience .welcomeActions .startRow{gap:9px;flex-direction:row;max-width:96vw}
+ #experience .welcomeActions .startRow #skipJourney{min-width:0;padding:0 4.4vw;gap:1.8vw;min-height:46px}
+ #experience .startRow .shortcuts a{padding-inline:3.35vw;min-height:44px;gap:1.35vw;font-size:clamp(12px,3.5vw,16px)}
+ #experience .welcomeActions .startRow #skipJourney span{font-size:clamp(13px,3.95vw,17px)}
+ #experience .startRow .shortcuts a+a:before{height:12px}
+ #experience .welcomeActions p.works{font-size:clamp(14px,3.8vw,18px)}
+}
+@media(max-height:610px){
+ #experience .startRow .shortcuts a{padding-inline:12px;min-height:38px;font-size:13px;gap:6px}
+ #experience .startRow .shortcuts a svg{display:none}
+ #experience .welcomeActions .startRow{gap:8px}
+}
+@media(max-height:610px) and (max-width:355px){
+ #experience .startRow .shortcuts a{padding-inline:9px}
+}
+/* Four stations share the same track. Only the photo frames expand. */
+#city .stopNo b{display:grid;place-items:center;color:#141107;background:var(--rail-accent);width:1.9em;height:1.9em;border-radius:50%;font-size:.88em}
+#city .stopNo{font-weight:560;gap:.62em}
+#city .pickStop{min-width:0}
+#city .pickStop:focus-visible{outline-offset:-4px}
+#city .nodeArrow{transition:background .26s,color .26s,translate .3s var(--rail-ease);border-color:#ffffff3d;backdrop-filter:blur(9px)}
+#city .nodeArrow svg{stroke-width:1.8;rotate:-42deg;transition:rotate .38s var(--rail-ease)}
+#city .pickStop:is(:hover,:focus-visible) .nodeArrow{background:var(--rail-accent);color:var(--rail-ink);border-color:#fff2}
+#city .pickStop:is(:hover,:focus-visible) .nodeArrow svg{rotate:0deg}
+#city .pickStop:is(:hover,:focus-visible) i{background:#15120a;box-shadow:0 0 0 5px #fcd35135,0 0 20px #fbd85888;border-color:var(--rail-accent);scale:1.25;transform-origin:0 0}
+#city .nodeWords>span{color:#f4f4f4}
+#city .nodeWords,#city .stopNo{transition:translate .48s var(--rail-ease)}
+#city .pickStop i{transition:scale .35s var(--rail-ease),box-shadow .35s}
+#city .throughLine{gap:10px;background:var(--rail-glass);border:var(--rail-stroke)}
+#city .throughLine svg{color:var(--rail-accent)}
+@media(min-width:1050px) and (min-height:590px) and (hover:hover) and (pointer:fine){
+ #city .stationStrip{grid-template-columns:1fr 1fr 1fr 1fr;transition:grid-template-columns .55s var(--rail-ease)}
+ #city .stationStrip:has(.pickStop:nth-child(1):is(:hover,:focus-visible)){grid-template-columns:1.29fr 1fr 1fr 1fr}
+ #city .stationStrip:has(.pickStop:nth-child(2):is(:hover,:focus-visible)){grid-template-columns:1fr 1.29fr 1fr 1fr}
+ #city .stationStrip:has(.pickStop:nth-child(3):is(:hover,:focus-visible)){grid-template-columns:1fr 1fr 1.29fr 1fr}
+ #city .stationStrip:has(.pickStop:nth-child(4):is(:hover,:focus-visible)){grid-template-columns:1fr 1fr 1fr 1.29fr}
+ #city .townPhoto img{transition:filter .42s,scale .66s var(--rail-ease)}
+ #city .pickStop:is(:hover,:focus-visible) img{scale:1.035}
+ #city .pickStop:is(:hover,:focus-visible) :is(.nodeWords,.stopNo){translate:0 -6px}
+ #city .stationStrip:has(.pickStop:is(:hover,:focus-visible)) .pickStop:not(:is(:hover,:focus-visible)) img{filter:saturate(.72) brightness(.80)}
+}
+@media(max-width:740px) and (min-height:490px){
+ #city .townPhoto:before{background:linear-gradient(90deg,#000d,rgba(0,0,0,.54) 48%,#01020416 95%),linear-gradient(0deg,#0004,transparent)}
+ #city .nodeWords>span{font-size:clamp(12px,3.32vw,16px)}
+ #city .pickStop:active .nodeArrow{background:var(--rail-accent);color:#17140b}
+ #city .pickStop .townPhoto{transition:filter .2s}
+ #city .pickStop:active .townPhoto{filter:brightness(1.22)}
+}
+
+/* One indicator moves between chapter stops. Its position follows the existing scroll state. */
+#experience #routeStage .rideScale{border:1px solid #ffffff27;padding:4px;background:linear-gradient(130deg,#ffffff0e,transparent 62%),#111214df;box-shadow:0 8px 34px #0004,inset 0 1px #ffffff08;isolation:isolate}
+#experience #routeStage .rideScale button{display:flex;align-items:center;flex-direction:row;gap:8px;justify-content:center;min-height:43px;padding:0 18px;min-width:100px;font-size:14px;font-weight:500;line-height:1.1;transition:color .24s;overflow:hidden}
+#experience #routeStage .rideScale button svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.75;fill:none;flex:none;stroke-linecap:round;stroke-linejoin:round}
+#experience #routeStage .rideScale button[aria-current=step]{color:#ffde7c;background:none;font-weight:610}
+#experience #routeStage .rideScale button:not([aria-current=step]){color:#c7c7cc}
+#experience #routeStage .rideScale button:not([aria-current=step]):hover{color:#fff}
+#experience #routeStage .rideScale button:after{display:none}
+#experience #routeStage .rideScale .stepMarker{pointer-events:none;position:absolute;left:0;top:4px;bottom:4px;z-index:-1;border-radius:40px;background:linear-gradient(140deg,#ffd55224,#ffd76a13);box-shadow:inset 0 0 0 1px #ffe1a141,inset 0 1px #ffffff1c;transition:transform .42s cubic-bezier(.2,.86,.28,1),width .42s var(--rail-ease),opacity .2s}
+#experience .passWords .stepLabel{color:var(--rail-accent);font-weight:540;font-size:clamp(13px,1.12vw,17px);line-height:1.4;letter-spacing:.09em;display:flex;align-items:center;gap:12px;margin:0 0 clamp(16px,2.6svh,30px)}
+.stepLabel:before{content:'';display:inline-block;width:2.1em;height:2px;background:var(--rail-accent);border-radius:2px;transform-origin:0 50%}
+.passage[aria-hidden=false] .stepLabel:before{animation:railIn .52s var(--rail-ease) both}
+@keyframes railIn{from{transform:scaleX(.08)}to{transform:scaleX(1)}}
+#experience .passWords h2{letter-spacing:-.035em}
+#experience .passWords p{color:#d3d3d6;line-height:1.65;text-wrap:pretty}
+#experience .passWords .stationBtn,#districts .sixActions .stationBtn,#watchHere .hereFoot .stationBtn{background:var(--rail-accent);color:var(--rail-ink);box-shadow:inset 0 1px 1px #fff7;gap:.6em}
+#experience .passWords .stationBtn:hover,#districts .sixActions .stationBtn:hover,#watchHere .hereFoot .stationBtn:hover{background:#ffdf79;box-shadow:0 5px 24px #ffcf4221,inset 0 1px 1px #fff9}
+#experience .passWords .stationBtn:active,#districts .sixActions .stationBtn:active{transform:scale(.975)}
+#experience .passLink svg,#districts #playWalk svg{transition:translate .3s var(--rail-ease)}
+#experience .passLink:hover svg,#districts #playWalk:hover svg{translate:3px 0}
+#run .projection figcaption{color:#c6c6cd;font-variant-numeric:tabular-nums}
+#run .projection figcaption span:last-child{color:#fff;font-weight:520}
+#run .projection i{background:var(--rail-accent)}
+#run .projection button{outline:1px solid #ffffff28;outline-offset:-1px;box-shadow:0 18px 58px #0003}
+#run .projection figcaption{cursor:pointer}
+#run .projection .clipLabel{display:inline-flex;align-items:center;gap:.48em;transition:color .2s}
+#run .projection .clipLabel svg{width:1em;height:1em;color:var(--rail-accent);transition:translate .24s var(--rail-ease)}
+#run .projection:is(:hover,:focus-within) .clipLabel{color:white}
+#run .projection:is(:hover,:focus-within) .clipLabel svg{translate:1px 0}
+#watchHere .playerBar{border-bottom:1px solid #ffffff0c}
+#watchHere .hereFoot{border-top:1px solid #ffffff0c}
+#watchHere .playerBar a:hover,#watchHere #startHere:hover{color:var(--rail-accent)}
+#watchHere #shutHere{transition:transform .3s var(--rail-ease),background .25s}
+#watchHere #shutHere:hover{transform:rotate(8deg);background:#ffffff26}
+@media(max-width:740px){
+ #experience #routeStage .rideScale{max-width:calc(100vw - 20px)}
+ #experience #routeStage .rideScale button{min-width:clamp(69px,21.3vw,98px);padding-inline:clamp(8px,2.05vw,15px);gap:5px;font-size:clamp(12px,3.35vw,15px);min-height:42px}
+ #experience #routeStage .rideScale button svg{width:15px;height:15px}
+ #experience .passWords .stepLabel{font-size:12px;gap:9px;margin-bottom:1.4svh}
+ #experience .passWords p{line-height:1.58}
+}
+@media(max-width:365px),(max-height:480px){
+ #experience #routeStage .rideScale button{font-size:12px;min-width:clamp(62px,21vw,94px);padding-inline:6px;gap:5px;min-height:36px}
+ #experience #routeStage .rideScale button svg{width:14px;height:14px}
+}
+@media(max-height:720px) and (max-width:740px),(max-height:543px){
+ #experience .passWords .stepLabel{display:none}
+ #experience .passWords p{line-height:1.45}
+}
+@media(max-height:480px){
+ #experience #routeStage .rideScale{bottom:max(1%,env(safe-area-inset-bottom));padding:2px}
+ #experience #routeStage .rideScale .stepMarker{top:2px;bottom:2px}
+ #experience #routeStage .rideScale button{min-height:30px}
+}
+/* The film shelf keeps the train-line reading order. */
+#app .filmIntro>.eyebrow,#app .moviePair .filmTile .category{font-size:clamp(13px,1vw,16px);font-weight:540;color:#ffda6b;letter-spacing:.035em;display:flex;align-items:center;gap:10px}
+#app .filmIntro>.eyebrow:before{content:'';display:inline-block;width:26px;height:2px;background:currentColor}
+#app .moviePair .filmTile .category{position:relative;margin:24px 0 0;border-radius:0;background:none;line-height:1.35;padding:0}
+#app .filmHub .moviePair .category:before{content:'';background:#17140b;width:10px;height:10px;border-radius:50%;border:2px solid var(--rail-accent);box-sizing:border-box}
+#app .filmHub .filmTile:is(:hover,:focus-visible) .category:before{background:var(--rail-accent);box-shadow:0 0 0 4px #ffda7033}
+#app .filmHub .moviePair .filmTile h3{margin:10px 0 0;font-size:clamp(20px,1.78vw,36px);letter-spacing:-.02em}
+#app .filmHub .moviePair .filmTile p{color:#b9b9bf;margin-top:10px;text-wrap:pretty}
+#app .moviePair .filmTile{perspective:1050px}
+#app .moviePair .filmTile .reelArt{transition:transform .42s var(--rail-ease),box-shadow .45s;transform-origin:center}
+#app .moviePair .filmTile.litArt .reelArt{transform:rotateX(var(--turnX,0deg)) rotateY(var(--turnY,0deg)) translateY(-4px);box-shadow:0 18px 48px #0007}
+#app .reelArt>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+#app .reelArt>video.showFilm{opacity:1}
+#app .reelArt>span{z-index:2}
+#app .reelArt:after,#app .realPhotos button:after,#app .townPhoto:after,#run .projection button:after{content:'';pointer-events:none;position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 55% 67% at var(--mx,50%) var(--my,50%),#fff6ce26,transparent);transition:opacity .38s}
+#app .litArt .reelArt:after,#app .realPhotos button.litArt:after,#app .litArt .townPhoto:after,#run .projection button.litArt:after{opacity:1}
+#app .realPhotos button{position:relative}
+#app .realPhotos button:focus-visible,#app .moviePair .filmTile:focus-visible,#run .projection button:focus-visible{outline:2px solid var(--rail-accent);outline-offset:4px}
+#app .filmTile:is(:hover,:focus-visible) .reelArt>span{background:#ffd24a;color:#15120d}
+#app .chapter[aria-current=true]{color:var(--rail-accent)}
+#districts .sixLine button{transition:color .24s}
+#districts .sixLine button:is(:hover,:focus-visible){color:var(--rail-accent)}
+#districts .sixLine button[aria-pressed=true] i{animation:stopArrive .56s var(--rail-ease)}
+@keyframes stopArrive{0%{scale:.78}55%{scale:1.2}100%{scale:1}}
+@media(max-width:680px){
+ #app .filmHub .moviePair{gap:34px}
+ #app .moviePair .filmTile .category{margin-top:16px}
+ #app .filmHub .moviePair .filmTile h3,#app .filmHub .moviePair .filmTile p{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ #experience .termini i:after,#header .workIndex nav,#app .stepLabel:before,#app .sixLine button[aria-pressed=true] i{animation:none}
+ #app #city .stationStrip,#app .rideScale .stepMarker,#app #city .pickStop *,#app .clipLabel svg{transition:none}
+ #app #city .stationStrip{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce) and (max-width:740px) and (min-height:490px){
+ #app #city .stationStrip{grid-template-columns:1fr}
+}
+
+/* The photo viewer uses the same sheet, controls and rail as the journey. */
+#experience .welcomeActions .startRow #skipJourney{position:relative;inset:auto}
+#app .filmHub .moviePair .filmTile .category{width:100%;font-size:14px}
+#app .filmHub .moviePair .filmTile p{font-size:clamp(15px,1.15vw,20px)}
+#app .reelArt video{pointer-events:none}
+#app .filmTile .reelArt{background-position:center;background-size:cover}
+#app .filmTile .reelArt>span{pointer-events:none;transition:background-color .3s}
+#app .filmTile .reelArt>span svg{fill:currentColor}
+#app .realPhotos button>i{position:absolute;right:13px;top:13px;border-radius:50%;border:1px solid #ffffff29;background:#0005;backdrop-filter:blur(12px);width:31px;height:31px;display:grid;place-items:center;transition:background .3s,color .3s}
+#app .realPhotos button>i svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.8;fill:none}
+#app .realPhotos button:is(:hover,:focus-visible)>i{background:#ffda69;color:#17140b}
+body[data-section] #app :is(.reportage,.aboutWork){padding-inline:0}
+#app .realIntro div p{text-wrap:pretty}
+#modal.galleryView{width:min(840px,94vw);max-width:none;margin:auto;padding:clamp(15px,2.1vw,26px);background:#101012;color:white;border:1px solid #ffffff24;border-radius:24px;box-shadow:0 24px 96px #0009;max-height:94svh;overscroll-behavior:contain}
+#modal.galleryView::backdrop{background:#010103db;backdrop-filter:blur(12px)}
+body:has(#modal.galleryView[open]){overflow:hidden}
+#modal.galleryView .shotHead,#modal.galleryView .slideBar{display:flex;align-items:center;gap:12px;justify-content:space-between}
+#modal.galleryView .shotHead{font-size:14px;letter-spacing:.035em;margin-bottom:14px}
+#modal.galleryView .shotHead span{display:flex;align-items:center;gap:10px}
+#modal.galleryView .shotHead span:before{content:'';width:9px;height:9px;border-radius:50%;background:var(--rail-accent)}
+#modal.galleryView figure{margin:0}
+#modal.galleryView .stillImage{display:grid;place-items:center;height:clamp(175px,48svh,542px);border-radius:12px;background:#050506;overflow:hidden;touch-action:pan-y pinch-zoom}
+#modal.galleryView .stillImage img{width:100%;height:100%;min-height:0;max-height:100%;margin:0;object-fit:contain;display:block;border:0;border-radius:0;user-select:none}
+#modal.galleryView h2{margin:20px 0 8px;line-height:1.22;font-size:clamp(23px,2.22vw,34px);letter-spacing:-.02em}
+#modal.galleryView p{font-size:clamp(14px,1.2vw,18px);margin:0;color:#c5c5c9;line-height:1.7;min-height:3.4em;text-wrap:pretty}
+#modal.galleryView button{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:50%;background:#ffffff0d;border:var(--rail-stroke);padding:0;color:#fff;cursor:pointer}
+#modal.galleryView button:hover,#modal.galleryView button:focus-visible{color:#17140b;background:var(--rail-accent)}
+#modal.galleryView button svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;fill:none}
+#modal.galleryView [data-direction="-1"] svg{rotate:180deg}
+#modal.galleryView .slideBar{margin-top:18px;gap:9px}
+.slideIndex{font:550 14px/1.5 Arial,sans-serif;letter-spacing:.04em;color:#f4f4f6;white-space:nowrap}
+.slideRail{height:2px;background:#fff2;flex:1;margin:0 12px}
+.slideRail i{display:block;height:100%;background:var(--rail-accent);transform-origin:left;transition:transform .37s var(--rail-ease)}
+@media(max-width:680px){
+ #modal.galleryView .stillImage{height:min(41svh,93vw)}
+ #modal.galleryView p{min-height:5.1em}
+ #app .realPhotos button>i{right:9px;top:9px;width:28px;height:28px}
+ #app .realCover{min-height:clamp(290px,40svh,430px)}
+ #app .filmIntro .moviePair{margin-top:24px}
+ #app .filmHub .moviePair .filmTile .category{font-size:13px}
+}
+@media(max-height:500px) and (min-width:660px){
+ #modal.galleryView .shotHead{margin-bottom:10px}
+ #modal.galleryView figure{display:grid;grid-template-columns:52% 1fr;gap:16px;align-items:center}
+ #modal.galleryView .stillImage{height:44svh;min-height:120px}
+ #modal.galleryView .slideBar{margin-top:10px}
+ #modal.galleryView h2{margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){
+ #app #experience #routeStage .rideScale .stepMarker,#app .chapter,#app .stationBtn,#modal .slideRail i{transition:none}
+}
 </style>
 <script>// Share one in-flight train request with the renderer. Deep links don't fetch it.
 window.startSmall=matchMedia('(max-width: 740px), (pointer:coarse)').matches||!!navigator.connection?.saveData;
@@ -2998,17 +3238,17 @@ function tripMarkup(){
  <div id="routeStage" class="${direct?'directRoute':'localRoute'}">
   <section class="passage mapPass" id="mapPass">
    <div class="runFrame">
-    <div class="passWords"><h2 id="mapHead"></h2><p id="mapLead"></p>
+    <div class="passWords"><div class="stepLabel">${direct?'全线动画':'沿线动画'}</div><h2 id="mapHead"></h2><p id="mapLead"></p>
      <div class="passActions"><button class="stationBtn" data-open="first" aria-label="从这里开始看动画">${playMark} ${direct?'看线网篇':'看本站动画'}</button><button class="passLink" data-jump="1">进车厢 ${arrow}</button></div>
     </div>
     <figure class="projection"><button data-open="first" aria-label="播放当前动画片段"><video id="mapClip" muted preload="none" playsinline webkit-playsinline disablepictureinpicture></video></button>
-     <figcaption><span>${direct?'从一条线到一张网':'一条线读懂广州'}</span><span id="mapSec"></span></figcaption><i></i></figure>
+     <figcaption><span class="clipLabel">${playMark}${direct?'从一条线到一张网':'一条线读懂广州'}</span><span id="mapSec"></span></figcaption><i></i></figure>
    </div>
    <svg class="mapWire" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-5 36H460Q492 36 512 56L572 116Q593 137 625 137H1460"/><circle cx="268" cy="36" r="9"/><circle cx="942" cy="137" r="9"/></svg>
   </section>
   <section class="passage ridePass" id="ridePass">
    <canvas aria-hidden="true" class="cab3d"></canvas><div class="gameSill" aria-hidden="true"><div></div><div></div></div>
-   <div class="rideText passWords"><h2 id="rideHead"></h2><p id="taskLead"></p><div class="passActions">
+   <div class="rideText passWords"><div class="stepLabel">地铁漫游</div><h2 id="rideHead"></h2><p id="taskLead"></p><div class="passActions">
     <button class="stationBtn" data-open="ride">${icon('train')} 进入游戏</button>
     ${direct?`<a class="passLink" id="waysToPlay" href="#game-XL">六站漫游 ${arrow}</a>`:`<button class="passLink" data-jump="2">下车读民生 ${arrow}</button>`}
    </div></div>
@@ -3016,14 +3256,14 @@ function tripMarkup(){
   ${direct?'':`  <section class="passage craftPass" id="craftPass">
    <div class="runFrame">
     <button id="objectView" class="objectView" aria-pressed="false"></button>
-    <div class="passWords"><h2 id="streetHead"></h2><p id="streetLead"></p><div class="passActions">
+    <div class="passWords"><div class="stepLabel">街坊故事</div><h2 id="streetHead"></h2><p id="streetLead"></p><div class="passActions">
      <a id="walkFull" data-open="read" class="stationBtn">读民生故事 ${arrow}</a><button class="passLink" id="uncover"></button></div>
     </div>
    </div>
   </section>`}
   ${bridge?joinStops(location.hash.slice(7)):`<section class="passage changePass" id="changePass">
-   <div class="runFrame"><figure class="projection"><button data-open="second" aria-label="播放换乘动画"><video id="crossClip" muted preload="none" playsinline webkit-playsinline  disablepictureinpicture></video></button><figcaption><span>为什么要绕路？</span><span id="crossSec">00:25</span></figcaption><i></i></figure>
-   <div class="passWords"><h2 id="transferHead"></h2><p id="transferLead"></p>
+   <div class="runFrame"><figure class="projection"><button data-open="second" aria-label="播放换乘动画"><video id="crossClip" muted preload="none" playsinline webkit-playsinline  disablepictureinpicture></video></button><figcaption><span class="clipLabel">${playMark}为什么要绕路？</span><span id="crossSec">00:25</span></figcaption><i></i></figure>
+   <div class="passWords"><div class="stepLabel">换乘观察</div><h2 id="transferHead"></h2><p id="transferLead"></p>
     <div class="passActions"><button class="stationBtn" data-open="second">${playMark} 看换乘动画</button><button class="passLink" data-jump="${sectionNames.length}">沿线实拍 ${arrow}</button></div>
    </div></div>
   </section>`}
@@ -3034,7 +3274,7 @@ function tripMarkup(){
     <nav aria-label="全部作品"><a href="#films">动画短片</a><a href="#game">六站漫游</a><a href="#overview">沿线民生</a><a href="#doc">纪实影像</a><a href="#about">幕后创作</a><a href="#home">返回首页</a></nav>
    </details>
   </div>
-  <nav class="rideScale" aria-label="本站旅程"><div class="scaleTrack"><b></b></div>${sectionNames.map((n,i)=>'<button data-jump="'+i+'"><i></i>'+n+'</button>').join('')}</nav>
+  <nav class="rideScale" aria-label="本站旅程"><div class="scaleTrack"><b></b></div><span class="stepMarker" aria-hidden="true"></span>${sectionNames.map((n,i)=>'<button data-jump="'+i+'">'+icon((direct?['play','train','switchLine']:['play','train','read',bridge?'forward':'switchLine'])[i])+'<span>'+n+'</span></button>').join('')}</nav>
  </div>
  </div>`
 }
@@ -3385,7 +3625,7 @@ function setupRoute({deck,city,reduced,end}){
     <div class="hereMedia"><iframe title="${st.name}的街坊生活与出站路线" src="${key}.html?reader=1#life"></iframe></div>
     <div class="hereFoot"><div class="readClue"><small>${bridge?'下一段故事':'体育西路站 · 换乘'}</small><p>${bridge?bridge.detail:'几步就到，为何要绕？'}</p></div>
      <button id="${bridge?'nextStop':'resumeStory'}" class="stationBtn">${bridge?bridge.link:'看换乘动画'} ${arrow}</button></div>`;
-   document.documentElement.classList.add('inTrip');shell.showModal();
+   document.documentElement.classList.add('inTrip');shell.showModal();openFrom(button,shell);
    try{history.pushState({...history.state,tripLayer:true},'');pushed=true}catch{}
    watchReader(shell.querySelector('iframe'),shell.querySelector('.playerBar a'));
    $('shutHere').onclick=()=>shut(false);
@@ -3402,7 +3642,7 @@ function setupRoute({deck,city,reduced,end}){
   <a href="${source}" target="_blank" rel="noopener">${game?'单独打开':'高清版'} ${arrow}</a><button id="shutHere" aria-label="关闭，回到原位置">${icon('close')}</button></div>
   <div class="hereMedia">${game?'<span id="gameHint">正在连接游戏…</span><iframe title="1 号线城市记忆游戏" allow="fullscreen; autoplay" allowfullscreen></iframe>':'<video controls playsinline webkit-playsinline preload="metadata" aria-label="'+label+'"></video>'}</div>
   <div class="hereFoot"><div><p id="hereNote">${note}${game&&key!=='overview'?'<a target="_blank" rel="noopener" href="'+cfg.game+'">游戏首页 ↗</a>':''}</p>${sec?'<button id="startHere">'+(excerpt?'看完整动画':'从头播放')+'</button>':''}</div><button class="stationBtn" id="resumeStory">${game?(direct?'去体育西路':'读'+st.name+'故事'):first||which==='opening'?'进车厢':'看沿线实拍'} ${arrow}</button></div>`;
-  document.documentElement.classList.add('inTrip');shell.showModal();
+  document.documentElement.classList.add('inTrip');shell.showModal();openFrom(button,shell);
   try{history.pushState({...history.state,tripLayer:true},'');pushed=true}catch{}
   $('shutHere').onclick=()=>shut(false);$('resumeStory').onclick=()=>shut(true);
   if(game){
@@ -3452,6 +3692,7 @@ function setupRoute({deck,city,reduced,end}){
    }else attach(current())
   }
  }
+ deck.querySelectorAll('.projection figcaption').forEach(cap=>{cap.onclick=()=>cap.previousElementSibling.click()});
  deck.querySelectorAll('[data-open]').forEach(btn=>btn.onclick=e=>{if(btn.tagName==='A'&&(e.metaKey||e.ctrlKey||e.shiftKey))return;e.preventDefault();openSection(btn.dataset.open,btn)});
  function onReconnect(){
   for(const v of [map,cross])if(v?._unavailable&&!disposed)loadShot(v)
@@ -3477,8 +3718,8 @@ const stopHooks={
 };
 let goHomeStage=()=>{};
 function networkHeading(text){return text.replace(/，(.+)$/, '，<wbr><span class="phrase">$1</span>')}
-const filmPreview=(key,tag,pic,title,desc)=>`<a class="filmTile" href="#${key}"><div><img src="${pic}" alt="" loading="lazy" width="768" height="432"><span>${playMark} 01:30</span></div><span class="category">${tag}</span><h3>${key==='network'?networkHeading(title):title}</h3><p>${desc}</p></a>`;
-const allFilms=()=>filmPreview('film','沿线往事','shot-line.webp',film.title,'从最初的五座车站，看一条黄线怎样连成一张网。')+filmPreview('network','线网变迁',cfg.network.poster,cfg.network.title,'同样从芳村到广州南站，2010 年和 2025 年的走法有什么不同？')+filmPreview('detour','站内观察','shot-around.webp',cfg.detour.title,'跟着黄衣乘客，找出体育西路绕行的原因。');
+const filmPreview=(key,tag,pic,title,desc)=>`<a class="filmTile" href="#${key}"><div class="reelArt" data-feature="${key}"><img src="${pic}" alt="" loading="lazy" width="768" height="432"><span>${playMark} 01:30</span></div><span class="category">${tag}</span><h3>${key==='network'?networkHeading(title):title}</h3><p>${desc}</p></a>`;
+const allFilms=()=>filmPreview('film','沿线往事','shot-line.webp',film.title,'从西塱到黄沙，重走广州地铁的第一程。')+filmPreview('network','线网变迁',cfg.network.poster,cfg.network.title,'同样从芳村到广州南站，2010 年和 2025 年的走法有什么不同？')+filmPreview('detour','站内观察','shot-around.webp',cfg.detour.title,'跟着黄衣乘客，找出体育西路绕行的原因。');
 let leaveExperience=()=>{};
 function home(){
  const keys=Object.keys(guidePlaces);
@@ -3488,7 +3729,7 @@ function home(){
    <span class="townPhoto"><img data-slice="${k}" alt="" decoding="async"></span>
    <span class="stopNo"><b>${st.code}</b>${st.stop}站</span>
    <span class="nodeWords"><strong>${st.name}</strong><span>${stopHooks[k]}</span></span>
-   <span class="nodeArrow">${arrow}</span><i aria-hidden="true"></i>
+   <span class="nodeArrow">${icon('forward')}</span><i aria-hidden="true"></i>
   </a>`
  }).join('');
  return `<div id="experience" class="${routePlan().direct?'express':''}">
@@ -3500,13 +3741,13 @@ function home(){
  </div>
  <div class="opening" id="opening">
   <div class="leadTitle">
-   <div class="runLine"><b aria-label="广州地铁一号线">1</b> 广州地铁　西塱 <svg aria-hidden="true" viewBox="0 0 52 12"><path d="M1 6h49m-5-5 5 5-5 5"/></svg> 广州东站</div>
+   <div class="runLine"><b aria-label="广州地铁一号线">1</b><span>广州地铁</span><span class="termini">西塱<i aria-hidden="true"></i>广州东站</span></div>
    <h1 aria-label="下一站，广州">${Array.from('下一站，广州',(letter,i)=>'<span aria-hidden="true" class="titleLetter'+(i===3?' pauseGlyph':'')+'">'+letter+'</span>').join('')}</h1>
   </div>
   <div class="welcomeActions">
-    <p class="works">一条地铁线，十六座车站。<br>${cfg.documentary.src?'<a class="docLaunch" href="#documentary">纪录片《'+textNode(docName())+'》'+arrow+'</a>':'每一次开门，都通往一种广州生活。'}</p>
+    <p class="works">一条黄线，十六座车站。<br>${cfg.documentary.src?'<a class="docLaunch" href="#documentary">纪录片《'+textNode(docName())+'》'+arrow+'</a>':'车门打开，广州人的日常就在眼前。'}</p>
     <div class="startRow"><button id="skipJourney" class="skipJourney"><span>开始旅程</span>${down}</button>
-     <div class="shortcuts"><a class="playStart" data-open="opening" href="#film">${playMark} 看动画</a><a href="#ride" class="seeStops">进入游戏 ${arrow}</a></div>
+     <div class="shortcuts"><a class="playStart" data-open="opening" href="#film">${icon('play')} 看动画</a><a href="#ride" class="seeStops">${icon('pad')} 进入游戏</a></div>
     </div>
   </div>
  </div>
@@ -3724,7 +3965,7 @@ const textNode=t=>String(t).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'
 function reportage(){
  const d=cfg.documentary,ready=!!d.src;
  return frame('<div class="realCover"><img class="realBackdrop" src="'+textNode(d.poster||'station.webp')+'" alt=""><div class="realIntro"><p><i></i> '+(ready?'纪录片':'纪录片待映')+'</p><h1>'+textNode(docName())+'</h1><div>'+(ready?go('播放纪录片','documentary','primary','play'):'<p>从西塱站的楼梯往下走。站台尽头，黄车要来了。</p>')+'</div></div></div>'+
- '<div class="realBar"><h2>沿线实拍</h2><span>广州地铁 1 号线</span></div><div class="realPhotos">'+photos.map(([file,name,tag],i)=>'<button data-do="photo'+i+'" aria-label="放大照片，'+name+'"><img src="'+file+'.webp" alt=""><span>'+name+'</span></button>').join('')+'</div><div class="realEnd"><a href="#about">幕后创作 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div>','wide reportage')
+ '<div class="realBar"><h2>沿线实拍</h2><span>广州地铁 1 号线</span></div><div class="realPhotos">'+photos.map(([file,name,tag],i)=>'<button data-do="photo'+i+'" aria-label="放大照片，'+name+'"><img src="'+file+'.webp" alt=""><span>'+name+'</span><i aria-hidden="true">'+icon('expand')+'</i></button>').join('')+'</div><div class="realEnd"><a href="#about">幕后创作 '+arrow+'</a><a href="#home">回到首页 '+arrow+'</a></div>','wide reportage')
 }
 function about(){
  const roles=(cfg.credits||[]).filter(pair=>Array.isArray(pair)&&pair[0]&&pair[1]);
@@ -4099,9 +4340,139 @@ function mountInterface(page,resume){
  }
 }
 
+// Local interface motion, independent of the train's scroll clock.
+function openFrom(trigger,shell){
+ if(reduceMotion()||!shell.animate||!trigger)return;
+ const stage=trigger.closest('.passage');
+ const screen=stage?.querySelector('.projection button');
+ const from=(screen||trigger).getBoundingClientRect();
+ const to=shell.getBoundingClientRect();
+ if(!to.width||!from.width)return;
+ const clampX=x=>bounded(x-to.left,0,to.width),clampY=y=>bounded(y-to.top,0,to.height);
+ const clip=[clampY(from.top),to.width-clampX(from.right),to.height-clampY(from.bottom),clampX(from.left)];
+ if(clip[0]+clip[2]>=to.height||clip[1]+clip[3]>=to.width)return;
+ shell.animate([{clipPath:'inset('+clip.join('px ')+'px round 20px)',opacity:.65},{clipPath:'inset(0px 0px 0px 0px round 0px)',opacity:1}],
+ {duration:screen?390:320,easing:'cubic-bezier(.21,.78,.23,1)'})
+}
+function mountSurface(){
+ const root=$('app'),ctl=new AbortController(),signal=ctl.signal;
+ const fine=matchMedia('(hover:hover) and (pointer:fine)');
+ const listen=(target,name,handler,options={})=>target?.addEventListener(name,handler,{...options,signal});
+ interfaceCleanups.push(()=>ctl.abort());
+ const nav=root.querySelector('.rideScale');
+ if(nav){
+  const mark=nav.querySelector('.stepMarker'),buttons=[...nav.querySelectorAll('button')];
+  let scheduled=0;
+  function sync(){
+   scheduled=0;
+   const item=nav.querySelector('[aria-current=step]');
+   if(!item||!item.offsetWidth){mark.style.opacity=0;return}
+   mark.style.width=item.offsetWidth+'px';
+   mark.style.transform='translate3d('+item.offsetLeft+'px,0,0)';mark.style.opacity=1
+  }
+  function queue(){if(!scheduled)scheduled=requestAnimationFrame(sync)}
+  const obs=new MutationObserver(queue);obs.observe(nav,{attributes:true,subtree:true,attributeFilter:['aria-current']});
+  const size=window.ResizeObserver?new ResizeObserver(queue):null;
+  size?.observe(nav);buttons.forEach(el=>size?.observe(el));sync();
+  listen(nav,'keydown',e=>{
+   const at=buttons.indexOf(e.target);
+   if(at<0||e.altKey||e.metaKey||e.ctrlKey)return;
+   const n=({ArrowLeft:at-1,ArrowRight:at+1,Home:0,End:buttons.length-1})[e.key];
+   if(n==null)return;
+   e.preventDefault();const next=buttons[(n+buttons.length)%buttons.length];next.click();next.focus({preventScroll:true})
+  });
+  interfaceCleanups.push(()=>{obs.disconnect();size?.disconnect();cancelAnimationFrame(scheduled)})
+ }
+ const menu=document.querySelector('#header .workIndex');
+ if(menu){
+  listen(document,'keydown',e=>{if(menu.open&&e.key==='Escape'){menu.open=false;menu.querySelector('summary').focus({preventScroll:true})}});
+  listen(document,'pointerdown',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false},{passive:true})
+ }
+ // Keep all button semantics and native touch scrolling, including in a dialog.
+ function pulse(e){
+  if(reduceMotion()||!Element.prototype.animate||e.button>0)return;
+  const b=e.target.closest('.stationBtn,#skipJourney,.throughLine,.rideScale button,.startRow .shortcuts a,.chapter,#sixPlay,.dialect button,.rollClip');
+  if(!b||b.disabled||b.closest('[inert]'))return;
+  const box=b.getBoundingClientRect();
+  if(!box.width)return;
+  const x=e.type==='keydown'?box.width/2:e.clientX-box.left,y=e.type==='keydown'?box.height/2:e.clientY-box.top;
+  const wave=document.createElement('span');wave.className='tapWave';wave.setAttribute('aria-hidden','true');
+  const dia=2*Math.hypot(Math.max(x,box.width-x),Math.max(y,box.height-y));
+  Object.assign(wave.style,{left:x-dia/2+'px',top:y-dia/2+'px',width:dia+'px',height:dia+'px'});
+  b.append(wave);
+  const a=wave.animate([{transform:'scale(.03)',opacity:.26},{transform:'scale(1)',opacity:0}],{duration:530,easing:'cubic-bezier(.22,.58,.42,1)'});
+  a.onfinish=a.oncancel=()=>wave.remove()
+ }
+ listen(root,'pointerdown',pulse,{passive:true});
+ listen(root,'keydown',e=>{if(!e.repeat&&(e.key==='Enter'||e.key===' '))pulse(e)});
+ // Tilt the artwork, leaving text and the hit area still.
+ let raf=0,active=null,point=null;
+ function tick(){
+  raf=0;
+  if(!active||!point)return;
+  const r=active.getBoundingClientRect();if(!r.width||!r.height)return;
+  const x=bounded((point[0]-r.left)/r.width),y=bounded((point[1]-r.top)/r.height);
+  active.style.setProperty('--mx',(x*100).toFixed(1)+'%');active.style.setProperty('--my',(y*100).toFixed(1)+'%');
+  active.style.setProperty('--turnY',((x-.5)*5).toFixed(2)+'deg');active.style.setProperty('--turnX',((.5-y)*5).toFixed(2)+'deg')
+ }
+ function leave(){
+  if(!active)return;
+  active.classList.remove('litArt');
+  for(const k of ['--turnX','--turnY','--mx','--my'])active.style.removeProperty(k);
+  active=null;point=null;cancelAnimationFrame(raf);raf=0
+ }
+ root.querySelectorAll('.pickStop,.filmTile,.realPhotos button,.projection button').forEach(tile=>{
+  listen(tile,'pointermove',e=>{
+   if(e.pointerType!=='mouse'||!fine.matches||reduceMotion())return;
+   if(active!==tile){leave();active=tile;tile.classList.add('litArt')}
+   point=[e.clientX,e.clientY];if(!raf)raf=requestAnimationFrame(tick)
+  },{passive:true});
+  listen(tile,'pointerleave',leave);listen(tile,'pointercancel',leave)
+ });
+ interfaceCleanups.push(leave);
+ // One quiet film preview on deliberate hover or keyboard focus.
+ let timer=0,reel=null;
+ function cancel(){clearTimeout(timer);if(reel){reel.pause();reel.removeAttribute('src');reel.load();reel.remove();reel=null}}
+ root.querySelectorAll('.filmTile').forEach(tile=>{
+  const art=tile.querySelector('.reelArt'),file=({film:'kengkou',detour:'change',network:'network'})[art.dataset.feature];
+  const cover=art.querySelector('img'),still=localShots[cover.getAttribute('src')];
+  if(still){
+   art.style.backgroundImage='url("'+still+'")';
+   listen(cover,'error',()=>{cover.hidden=true});
+   if(cover.complete&&!cover.naturalWidth)cover.hidden=true
+  }
+  function preview(){
+   if(reduceMotion()||navigator.connection?.saveData||!fine.matches||/2g|3g/.test(navigator.connection?.effectiveType||''))return;
+   cancel();timer=setTimeout(()=>{
+    if(!tile.isConnected||(!tile.matches(':hover')&&!tile.matches(':focus-visible')))return;
+    const v=reel=document.createElement('video');v.muted=true;v.playsInline=true;v.loop=true;v.setAttribute('aria-hidden','true');
+    v.onplaying=()=>{if(reel===v)v.classList.add('showFilm')};
+    const files=mediaChoices('preview-'+file+'.mp4');
+    art.append(v);
+    async function start(){
+     for(const src of files){
+      if(reel!==v)return;
+      try{v.src=src;await v.play();return}catch{}
+     }
+     if(reel===v)cancel()
+    }
+    start()
+   },300)
+  }
+  listen(tile,'pointerenter',e=>{if(e.pointerType==='mouse')preview()});listen(tile,'pointerleave',cancel);
+  listen(tile,'focus',()=>{if(tile.matches(':focus-visible'))preview()});listen(tile,'blur',cancel)
+ });
+ listen(document,'visibilitychange',()=>{if(document.hidden){cancel();leave()}});
+ interfaceCleanups.push(cancel)
+}
 "use strict";
 const $=id=>document.getElementById(id), cfg=window.GZ_MEDIA, storeKey="gz-memory-01";
 const icons={
+pad:'<path d="M8 5.5h8c3.5 0 4.5 3.1 5.2 7.1l.7 4c.5 3.4-2.7 4-4.5 1.8l-2.6-3h-5.6l-2.6 3c-1.8 2.2-5 1.6-4.5-1.8l.7-4C3.5 8.6 4.5 5.5 8 5.5Z"/><path d="M6 10.7h4M8 8.7v4M15 11.6h.3M17.5 9.4h.3"/>',
+read:'<path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/>',
+forward:'<path d="M3 12h17m-7-7 7 7-7 7"/>',
+switchLine:'<path d="M3 7h18l-4-4M21 17H3l4 4"/>',
+
 train:'<rect x="4" y="2" width="16" height="17" rx="5"/><rect x="7" y="6" width="10" height="6" rx="1"/><path d="M7 15h1m8 0h1M9 19l-3 3m9-3 3 3M10 4h4"/>',
 ticket:'<path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4zM15 5v2m0 4v2m0 4v2"/>',
 pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
@@ -4224,10 +4595,42 @@ if(page==='game'&&cfg.game)return walkPage();
 if(page==='ride'&&cfg.game)return frame('<div class="bar"><h1><a class="leaveRide" href="#game" aria-label="选择游戏站台">‹ </a>1 号线 · 城市记忆</h1><div class="gamebar">'+btn('全屏','full','link','expand')+'<a id="outside" class="link" target="_blank" rel="noopener">单独打开</a></div></div><div class="framebox"><span id="loadtip" class="chip">正在连接游戏…</span><iframe id="embed" allow="fullscreen; autoplay" title="广州地铁游戏"></iframe></div><div class="bar"><p class="tiny">离线模式下，打卡仅存本机。电脑上按 Esc 退出全屏或释放鼠标。</p>'+'<div class="gamebar">'+go('沿线民生','overview','link','map')+go('选择站台','game','primary','train')+'</div>'+'</div>','game');
 return frame('<div>'+label('地铁漫游','LINE 1')+title('从西塱站上车。','从西塱出发，看一条黄线怎样穿过广州。')+actions(cfg.game?go('进入游戏','ride','primary','train'):'',go('直接选街区','overview',cfg.game?'ghost':'primary','map'),go('体育西路为什么绕行？','detour','link','play'))+'<p class="sub">'+(cfg.game?'游戏需联网加载，建议手机横屏体验。离线模式下，打卡记录只保存在本机。':'游戏准备中，街区导览已开放。')+'</p></div>'+photo(1),'split')}
 function message(t){clearTimeout(tm);$('toast').textContent=t;$('toast').classList.add('on');tm=setTimeout(()=>$('toast').classList.remove('on'),2500)}
-function popup(title,html){
-let d=$('modal');d.innerHTML='<div class="bar"><h2>'+title+'</h2><button aria-label="关闭" data-do="close">'+icon('close')+'</button></div>'+html;if(!d.open)d.showModal()
+function showPhoto(i){
+ const d=$('modal'),opened=d.open;
+ if(!opened){
+  d.className='galleryView';d.setAttribute('aria-labelledby','photoTitle');
+  d.innerHTML='<div class="shotHead"><span>沿线实拍</span><button aria-label="关闭照片" data-do="close">'+icon('close')+'</button></div><figure><div class="stillImage"></div><figcaption aria-live="polite" aria-atomic="true"><h2 id="photoTitle"></h2><p></p></figcaption></figure><div class="slideBar"><span class="slideIndex"></span><div class="slideRail" aria-hidden="true"><i></i></div><button data-direction="-1" aria-label="上一张照片">'+icon('forward')+'</button><button data-direction="1" aria-label="下一张照片">'+icon('forward')+'</button></div>';
+  d.onkeydown=e=>{
+   if(!['ArrowLeft','ArrowRight'].includes(e.key)||e.altKey||e.metaKey)return;
+   e.preventDefault();d.querySelector('[data-direction="'+(e.key==='ArrowLeft'?-1:1)+'"]').click()
+  };
+  let origin;
+  const area=d.querySelector('.stillImage');
+  area.onpointerdown=e=>{if(e.isPrimary){origin=e;area.setPointerCapture?.(e.pointerId)}};
+  area.onpointerup=e=>{
+   if(!origin||!e.isPrimary)return;
+   const dx=e.clientX-origin.clientX,dy=e.clientY-origin.clientY;origin=null;
+   if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.4)d.querySelector('[data-direction="'+(dx<0?1:-1)+'"]').click()
+  };
+  area.onpointercancel=()=>{origin=null};
+  d.onclose=()=>{if(!d.open){d.onkeydown=null;d.removeAttribute('aria-labelledby');d.className='';d.replaceChildren()}}
+ }
+ const count=photos.length,[src,name,tag,description]=photos[i];
+ const dir=(Number(d.dataset.index)+1)%count===i?1:-1;
+ d.dataset.index=i;
+ for(const b of d.querySelectorAll('[data-direction]'))b.dataset.do='photo'+(i+Number(b.dataset.direction)+count)%count;
+ d.querySelector('.slideIndex').textContent=String(i+1).padStart(2,'0')+' / '+String(count).padStart(2,'0');
+ d.querySelector('.slideRail i').style.transform='scaleX('+((i+1)/count)+')';
+ d.querySelector('#photoTitle').textContent=name;
+ d.querySelector('figcaption p').textContent=description;
+ const pic=new Image();pic.src=''+src+'.webp';pic.alt=name+' · '+tag;pic.draggable=false;
+ d.querySelector('.stillImage').replaceChildren(pic);
+ if(!opened){
+  d.showModal();openFrom(document.querySelector('.realPhotos [data-do="photo'+i+'"]'),d)
+ }else if(!reduceMotion()&&pic.animate){
+  pic.animate([{opacity:.5,transform:'translateX('+dir*16+'px)'},{opacity:1,transform:'translateX(0)'}],{duration:280,easing:'cubic-bezier(.2,.75,.2,1)'})
+ }
 }
-function showPhoto(i){let [p,n,t,txt]=photos[i];popup(n,'<img src="'+p+'.webp" alt="'+n+'"><p class="lead">'+txt+'</p>'+actions(btn('继续旅程','close'),btn('下一张','photo'+(i+1)%4,'ghost')))}
 function navigate(to){if(location.hash==='#'+to)render();else location.hash=to}
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 function rememberY(){
@@ -4291,7 +4694,7 @@ v.onloadedmetadata=()=>{try{let sec=Number(localStorage.getItem(storeKey+v.src))
 v.ontimeupdate=()=>{try{localStorage.setItem(storeKey+v.src,Math.floor(v.currentTime))}catch{}};
 }
 }
-scrollTo(0,resumeY);$('app').focus({preventScroll:true});mountInterface(page,resumeY)
+scrollTo(0,resumeY);$('app').focus({preventScroll:true});mountInterface(page,resumeY);mountSurface()
 }
 document.addEventListener('click',async e=>{
 const target=e.target.closest('button,a');if(!target)return;
@@ -4324,7 +4727,10 @@ if(m.tagName==='IFRAME'){
 if(m.tagName==='VIDEO'&&$('roll')&&!$('roll').hidden)$('roll').click();if(m.requestFullscreen)m.requestFullscreen().catch(()=>message('当前浏览器无法进入全屏'));else if(m.webkitEnterFullscreen){try{m.webkitEnterFullscreen()}catch{message('请使用播放器的全屏按钮')}}else message('请使用浏览器的全屏功能');break}
 }
 });
-$('modal').onclick=e=>{if(e.target===$('modal')&&!e.target.querySelector(':hover'))$('modal').close()};
+$('modal').onclick=e=>{if(e.target===$('modal')){
+ const r=e.target.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()
+}};
 window.addEventListener('hashchange',render);render();
 </script><template id="font-license">Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)
 
